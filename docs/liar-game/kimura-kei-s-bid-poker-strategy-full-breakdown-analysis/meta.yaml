@@ -6,7 +6,11 @@ title: Kimura Kei's Bid Poker strategy FULL BREAKDOWN analysis
 alt_titles:
 - Kimura Kei's Bid Poker Strategy
 - Kimura Kei Bid Poker Strategy
-authors: []
+authors:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: submission
 series:
 - liar-game
 characters:
@@ -22,18 +26,18 @@ parts:
     google_id: 1gg_gejMfgr4ks2CLMSAPE0Vl4xMAbwvnKAory_Ah-PQ
   capture:
     status: complete
-    date: '2026-11-15'
-    pages: 17
-    words: 5419
+    date: '2026-11-28'
+    pages: 20
+    words: 6020
     files:
     - format: pdf
       name: document.pdf
-      bytes: 427586
-      sha256: 61e289414c4374aacd96b88bd52d3b3443652019dd4e69e6cdb4ad434cf143ce
+      bytes: 460456
+      sha256: 99b51b5cbecfdac5b2b5672c9608f45dbe7310efdebd6f52ff88374d8011c262
     - format: docx
       name: document.docx
-      bytes: 209847
-      sha256: c1556b6e77c79b4799e419f60bc01de736ced14442c35a99070671b495d3fd4f
+      bytes: 212765
+      sha256: bb4b61a82b6f1025416403847f468dd9530e720cafa6695189ca2bba08771b98
     text:
       file: text.txt
       method: google-export
@@ -51,5 +55,4 @@ found_in:
 added: '2026-11-15'
 review:
   status: auto
-  check:
-  - authors
+  check: []

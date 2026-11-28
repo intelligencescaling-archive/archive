@@ -1,266 +1,337 @@
 r/IntelligenceScaling - Kimura Kei's Bid Poker strategy FULL BREAKDOWN analysis
 
-expanded upon https://docs.google.com/document/d/1uDIKfBp6ve-NqcbcIk8eR_IvrIDPyNPSlMUPXSzrjXY/edit?tab=t.0#heading=h.9u7mzqlx59hd
-As soon as the lots were revealed, Kimura had already mapped out a sophisticated strategy, looking beyond the value of individual pairs and immediately analyzing the combinations that could be formed across multiple lots.
-P1: Every revealed lot contains at least one pair. Lot C contains a pair of Aces, while Lot A contains a pair of 10s.
-P2: Lot C contains the strongest pair among the revealed lots, making it the most attractive choice if players evaluate the lots solely according to the value of their existing pairs.
-P3: Lots B and D contain additional 10s, while Lot A already contains a pair of 10s.
-P4: Lot B contains 10-J-K, while Lot C contains 9-Q. Cards from Lots B and C therefore form 9-10-J-Q-K, a straight.
-C1: Based on P1 through P4, Kimura identifies two potential routes: collecting all four 10s by securing Lot A and the lots containing the remaining 10s, or combining Lots B and C to form a straight.
+expanded upon
+https://docs.google.com/document/d/1uDIKfBp6ve-NqcbcIk8eR_IvrIDPyNPSlMUPXSzrjXY/edit?tab=t.0#heading=h.9u7mzqlx59hd
+As soon as the lots were revealed, Kimura had already mapped out a sophisticated strategy. Rather than evaluating each lot solely by the strength of its individual cards, she immediately considered how cards from multiple lots could be combined to form stronger hands.
+P1: Every revealed lot contains at least one pair. Lot A contains a pair of 10s, while Lot C contains a pair of Aces.
+P2: Lot C therefore has the strongest existing pair among the revealed lots.
+P3: Lots B and D contain additional 10s, complementing the pair of 10s in Lot A.
+P4: Lot B contains 10-J-K, while Lot C contains 9-Q. Together, these cards provide the sequence 9-10-J-Q-K required to form a straight.
+C1: Kimura identifies two distinct strategic possibilities: collecting the four 10s to form four-of-a-kind, or combining the cards in Lots B and C to form a straight.
 Contextual insight
-Kimura immediately recognizes that Lot C is the most attractive choice under conventional pair-based evaluation because a pair of Aces is naturally stronger than a pair of 10s. However, she also identifies a more valuable long-term possibility: collecting all four 10s to form four-of-a-kind.
-At the same time, Kimura notices that Lots B and C contain the cards necessary to construct a straight. Rather than drawing attention to this alternative combination, she deliberately encourages Saeki to focus on Lot A.
-P5: Kimura tells Mikamoto that Lot A is the best lot while deliberately making sure Saeki can hear her.
-P6: Saeki knows that Lot A contains a pair of 10s, while the other 10s are in Lots B and D.
-C2: Based on P3, P5, and P6, Kimura recognizes that Saeki is likely to associate Lot A with the possibility of collecting all four 10s.
+Kimura immediately recognizes that Lot C is the most attractive choice under conventional pair-based evaluation. A pair of Aces is naturally stronger than a pair of 10s.
+However, she does not evaluate the lots independently. Instead, she considers how their cards could be combined across multiple acquisitions.
+One possibility is to collect all four 10s, using Lot A as the foundation for four-of-a-kind. The alternative is to acquire Lots B and C, whose cards collectively provide the necessary sequence for a straight.
+The distinction is important: Kimura recognizes that the apparently strongest individual lot is not necessarily the most strategically valuable combination.
+Rather than allowing Saeki to notice both possibilities, she decides to manipulate his initial assessment.
+P5: Kimura tells Mikamoto that Lot A is the best lot while deliberately making sure Saeki can overhear her.
+P6: Saeki knows that Lot A contains a pair of 10s and that the remaining 10s are distributed between Lots B and D.
+C2: Kimura anticipates that Saeki will associate Lot A with the possibility of collecting all four 10s and will consequently become interested in securing it.
 Contextual insight
-Kimura deliberately calls Lot A the best lot because she expects Saeki to recognize its importance to the four-of-a-kind route and become interested in it.
-By making Saeki believe that Lot A is particularly valuable, Kimura diverts his attention away from the alternative combination involving Lots B and C.
-This creates a deliberate information imbalance: Saeki is encouraged to pursue the combination Kimura wants him to notice, while Kimura remains free to pursue the straight.
+Kimura deliberately presents Lot A as the best choice because she expects Saeki to recognize its potential connection to four-of-a-kind.
+Her statement is therefore not simply an expression of preference. It is an attempt to influence how Saeki interprets the available information.
+By directing his attention toward Lot A, she encourages him to concentrate on collecting the remaining 10s rather than examining the alternative combination involving Lots B and C.
+This creates an information advantage: Saeki is encouraged to pursue the strategic possibility Kimura wants him to notice, while Kimura retains her own interest in the straight.
 Key traits: Manipulation, deception, strategic thinking, foresight.
-Trial-Round Selection
+Trial-round lot selection
 P7: The trial round lasts only three minutes.
-P8: Nao proposes cooperation with 1:48 remaining.
-C3: Based on P7 and P8, Kimura recognizes that the players have very little time to independently analyze the lots before they must make their decisions.
+P8: Nao proposes cooperation when only 1 minute and 48 seconds remain.
+C3: Kimura recognizes that the remaining time is insufficient for players to conduct an extensive reassessment of every lot and its potential combinations before making their selections.
 Contextual insight
 Unlike the main round, which provides considerably more time for strategic planning, the trial round forces players to make decisions quickly.
-Nao's sudden cooperation proposal interrupts the players' opportunity to carefully compare the lots and evaluate their potential combinations.
-Saeki therefore has less opportunity to reconsider his initial impressions. Kimura anticipates that he will rely on the information she deliberately planted earlier, particularly her suggestion that Lot A is the best choice.
+Nao's unexpected cooperation proposal introduces another matter requiring the players' attention. Instead of concentrating exclusively on evaluating the lots, they must now consider how the proposed arrangement will affect their selections.
+Kimura can exploit this interruption because Saeki has already been exposed to her deliberately planted suggestion that Lot A is the best choice.
+Under time pressure, Saeki is more likely to rely on his existing impression than to reconsider every possible combination.
+Kimura's earlier deception therefore has an additional advantage: it establishes a preference that can influence Saeki even when he has little time to evaluate the situation independently.
 P9: Mikamoto competes with Saeki for Lot A.
-C4: Based on P5, P8, and P9, Kimura recognizes that creating competition for Lot A will reinforce Saeki's interest in securing it.
+C4: Kimura anticipates that competition for Lot A will reinforce Saeki's desire to secure the lot rather than reconsider its relative value.
 Contextual insight
-Kimura's attempt to make Lot A appear especially valuable succeeds: Saeki and Mikamoto become occupied competing for the lot she deliberately highlighted.
-The competition creates additional psychological pressure. Saeki becomes increasingly concerned that Mikamoto might take Lot A before he can secure it.
-Rather than reconsidering the strategic value of the remaining lots, Saeki becomes more determined to obtain the lot he already believes is important.
-Kimura therefore manipulates both his initial perception and his subsequent behavior. The competition for Lot A reinforces the importance she previously assigned to it.
-P10: Lot D is the weakest lot, and Nao voluntarily takes it as the person proposing cooperation.
+Kimura's attempt to make Lot A appear particularly valuable succeeds in directing Saeki's attention toward it.
+The competition with Mikamoto creates additional psychological pressure. Saeki must now consider the possibility that someone else will obtain the lot before he can secure it.
+This encourages him to prioritize immediate acquisition over further strategic evaluation.
+Instead of examining the potential of Lots B and C, Saeki becomes increasingly committed to obtaining the lot he already believes is important.
+Kimura thus influences both his initial perception and his subsequent behavior. The competition reinforces the importance she deliberately assigned to Lot A.
+P10: Lot D is the weakest lot, and Nao voluntarily takes it in accordance with her position as the person who proposed cooperation.
 Contextual insight
-Nao's acceptance of Lot D gives the appearance of a cooperative structure while leaving Kimura free to pursue the combinations most useful to her group.
-The remaining lots are distributed conveniently: Saeki and Mikamoto compete for Lot A, while Kimura and Mikamoto can pursue the other valuable combinations without attracting the same level of suspicion.
+Nao's decision to accept Lot D gives the arrangement an appearance of cooperation without creating an additional bidding conflict over a desirable lot.
+Meanwhile, Saeki and Mikamoto are occupied with Lot A, leaving the remaining valuable lots available for Kimura's group to pursue.
+This outcome is convenient for Kimura because her deception has directed Saeki's attention toward a lot that competes with her own strategic interests.
 Key traits: Manipulation, strategic thinking, tactical planning, psychological insight, deception.
-Trial-Round Bidding
-P11: Players begin with 30 coins, must pay 10 coins at the end of the round, and first place receives 10 coins.
-P12: The first-place reward is only 10 coins, while every player must surrender 10 coins at the end of the round.
-P13: Saeki attempts to keep his expenditure within a relatively conservative range because he considers the relationship between the bidding cost and the potential reward.
+Trial-round bidding
+P11: Every player begins with 30 coins and must surrender 10 coins at the end of the round.
+P12: First place receives a reward of 10 coins.
+P13: Saeki attempts to maintain relatively conservative bids because he considers the relationship between the cost of acquiring a lot and the potential reward.
 P14: Saeki bids on Lot B to prevent Kimura from obtaining it.
 P15: Saeki bids 6 coins for Lot B, while Kimura bids 8 coins and wins it. Mikamoto wins Lot C.
-C5: Based on P14 and P15, Kimura recognizes that Saeki is willing to spend coins specifically to deny her access to Lot B.
-C6: Based on C1, P11, and P15, Kimura recognizes that Lot B contributes to one of the combinations she identified earlier, making it worth spending 8 of her 30 coins to secure it.
-C7: Based on P11 through P13, Kimura recognizes that Saeki is unlikely to bid excessively because spending an amount approaching or exceeding the 10-coin reward would undermine the perceived value of winning a lot.
+C5: Kimura recognizes that Saeki is willing to spend coins specifically to prevent her from obtaining Lot B.
+C6: Given that Lot B contributes to the straight she identified earlier, Kimura considers an 8-coin expenditure worthwhile despite its impact on her remaining resources.
 Contextual insight
-Kimura understands that Saeki's decision is constrained by his perception of the appropriate cost of winning.
-Saeki's 6-coin bid represents an attempt to remain competitive while keeping his expenditure below the perceived value of the reward.
-The difference between bidding 5 and 6 coins is also psychologically meaningful. Six coins provides a greater sense of security while still appearing relatively conservative.
-Kimura exploits this limitation by bidding 8 coins. She recognizes that Saeki is trying to maintain a balance between winning the lot and preserving his resources, whereas she is willing to spend more because Lot B contributes directly to her previously identified straight.
-Mikamoto similarly secures Lot C, allowing the group to obtain both components of the combination.
+Kimura understands that Saeki's bidding decisions are constrained by his perception of an appropriate expenditure.
+The first-place reward is only 10 coins, and every player must surrender another 10 coins at the end of the round. Consequently, spending an amount approaching or exceeding the reward would undermine the perceived value of winning.
+Saeki's 6-coin bid reflects his attempt to remain competitive without committing too much of his limited resources.
+The difference between bidding 5 and 6 coins also has a psychological dimension. Six coins offers a greater sense of security while remaining below the perceived value of the reward.
+Kimura exploits this limitation by bidding 8 coins. She is willing to exceed Saeki's preferred expenditure because Lot B contributes directly to the straight she has already identified.
+Mikamoto's acquisition of Lot C also provides the other component of that combination.
+The important distinction is that Saeki evaluates the bid partly through its immediate economic cost, whereas Kimura evaluates it according to the strategic value of the combination she is attempting to complete.
 Key traits: Psychological insight, strategic thinking, tactical planning, reading opponents, manipulation.
-Selective Cooperation
-P16: Kimura tells Saeki that he should have cooperated with Nao and taken her King of Diamonds.
-P17: Kimura cooperates with Nao and tells her not to bid on the King of Diamonds.
+Selective cooperation with Nao
+P16: Kimura tells Saeki that he should have cooperated with Nao and obtained her King of Diamonds.
+P17: Kimura herself cooperates with Nao and tells her not to bid on the King of Diamonds.
 Contextual insight
-Kimura uses cooperation selectively to obtain a useful card without entering another direct bidding conflict, while simultaneously making Saeki's refusal to cooperate appear to be the reason he missed the opportunity.
-Her statement to Saeki is also a deliberate psychological maneuver. She presents herself as someone who understands the advantages of cooperation, even though she is primarily interested in exploiting it for her own benefit.
-Cooperation Act
-P18: Nao continues advocating cooperation, but only ten lots will ultimately appear, leaving one of the eleven players without a lot. Nao therefore voluntarily withdraws.
+Kimura uses cooperation selectively.
+Her statement to Saeki presents cooperation as an opportunity he failed to recognize, while her own arrangement with Nao allows her to obtain a useful card without entering another direct bidding conflict.
+More importantly, she establishes the impression that she understands and appreciates the advantages of cooperation.
+This becomes relevant in the main round, where she will use the idea of cooperation on a much larger scale.
+Her willingness to cooperate should not be confused with an intention to follow the arrangement faithfully. She treats cooperation as a strategic instrument that can be adopted whenever it benefits her.
+Main Round
+Establishing the cooperative arrangement
+P18: Eleven players participate, but only ten lots will ultimately appear. Nao voluntarily withdraws because the number of lots is insufficient for everyone.
 P19: Kimura points out that Nao, despite finishing last in the trial round, gained 12 coins.
 P20: Kimura suggests that players could cooperate by contributing only one coin toward acquiring lots.
-C8: Based on P18 through P20, Kimura recognizes that emphasizing the low individual cost of cooperation can make the arrangement attractive even to players who are otherwise suspicious of one another.
-P21: Harimoto proposes that everyone stand in a circle and hold their boards so that their bidding can be mutually monitored.
-P22: Kimura and Harimoto support the cooperation proposal, reinforcing the impression that their group is participating in the collective arrangement.
-P23: Baldy has been spreading the claim that Harimoto's group and Akiyama's group have cooperated with each other.
-P24: Kimura and Harimoto's support for cooperation helps reinforce the perception that a larger alliance exists among the players.
-C9: Based on P21 through P24, Kimura recognizes that the perception of an existing alliance can discourage individual players from openly challenging the cooperative arrangement because they risk becoming isolated.
+C7: Kimura recognizes that presenting cooperation as a low-cost arrangement can make it attractive to players who would otherwise hesitate to trust one another.
 Contextual insight
-Kimura understands that cooperation is not merely an economic arrangement but also a psychological mechanism that can influence how other players perceive their choices.
-Nao's withdrawal resolves the problem of having fewer lots than players, allowing the cooperation proposal to continue without requiring another player to be excluded openly. Kimura then uses Nao's trial-round earnings to demonstrate that cooperation can be profitable even for someone who finishes last. By suggesting that everyone could contribute just one coin, she makes the arrangement appear inexpensive and relatively safe.
-Kimura also exploits Baldy’s existing resentment toward Akiyama's group, stemming from Musical Chairs. Knowing that this grudge could serve her interests, she approached Baldy before the trial round even began and recruited him as an accomplice. Once the dealing catalogue for the trial round was revealed, Baldy began discreetly carrying out his role by spreading the claim that Harimoto's group and Akiyama's group had cooperated.
-This fabricated alliance narrative creates the impression that a larger coalition already exists, making players reluctant to challenge the established arrangement for fear of becoming isolated. Kimura and Harimoto's support for cooperation further reinforces this perception, making the proposed arrangement appear legitimate and widely accepted.
-Harimoto's suggestion that everyone stand in a circle and hold their boards adds another layer to the deception by creating an illusion of mutual accountability. Everyone appears capable of monitoring everyone else, fostering the belief that cheating would be difficult.
-However, Kimura understands that this monitoring arrangement does not guarantee genuine transparency. The hidden fingerprint mechanism allows her to manipulate the bidding process while maintaining the appearance of universal cooperation.
+Kimura understands that cooperation must appear economically attractive before players will consider participating.
+Nao's withdrawal resolves the immediate problem of having fewer lots than players. It also prevents the proposed arrangement from being undermined by an openly excluded participant.
+Kimura then uses Nao's trial-round earnings to demonstrate that even someone who finishes last can benefit financially.
+By suggesting that each player contribute only one coin, she makes cooperation appear inexpensive and relatively safe.
+The proposal is designed to reduce the perceived risks of participation while encouraging players to accept a collective arrangement.
+P21: Harimoto proposes that everyone stand in a circle and hold their bidding boards so that their actions can be mutually monitored.
+P22: Kimura and Harimoto publicly support the proposal for cooperation.
+P23: Baldy spreads the claim that Harimoto's group and Akiyama's group have cooperated with one another.
+C8: Kimura recognizes that portraying the cooperation arrangement as part of a larger, already established alliance can discourage individual players from challenging it, as they may fear becoming isolated or placing themselves at a disadvantage against a supposedly coordinated group.
+Contextual insight
+Kimura understands that cooperation is not merely an economic arrangement but also a psychological mechanism that influences how players perceive their available choices.
+She exploits Baldy's existing resentment toward Akiyama's group, which originated during Musical Chairs. Recognizing that this animosity could serve her interests, Kimura recruits Baldy as an accomplice before the trial round begins. Baldy subsequently helps spread the claim that Harimoto's group and Akiyama's group have cooperated with one another.
+This fabricated alliance narrative creates the impression that a much larger coalition already exists among the players. Consequently, anyone considering challenging the proposed arrangement may fear becoming isolated or placing themselves at a disadvantage against an apparently coordinated group.
+Kimura and Harimoto's public support for cooperation further reinforces this perception, making the arrangement appear legitimate and widely accepted rather than something orchestrated for their private benefit.
+Harimoto's suggestion that everyone stand in a circle and hold their bidding boards adds another layer to the deception. The arrangement creates an illusion of mutual accountability, encouraging players to believe that everyone's actions can be monitored and that cheating would therefore be difficult.
+However, the apparent transparency conceals a fundamental weakness: the relationship between the boards' registered identities, their physical holders, and the person actually operating them. Because Kimura has already established a way to manipulate the bidding process through the fingerprint mechanism, she can exploit the arrangement while everyone else believes they are participating under equal conditions.
 Key traits: Manipulation, deception, strategic thinking, psychological insight, tactical planning, foresight.
-Two-Board Mechanism
-P25: Harimoto possesses a board bearing his name, and Kimura's fingerprint was registered on it beforehand.
-P26: Kimura possesses a board bearing her own name, and her fingerprint is also registered on it. This board was initially held by Harimoto and is later given to Mikamoto.
-P27: The board bearing Harimoto's name is initially held by Kimura, while the board bearing Kimura's name is initially held by Harimoto.
-C10: Based on P25 through P27, Kimura recognizes that her fingerprint is registered on both boards, despite the boards bearing different players' names.
-P28: Harimoto appears as the winner of Lot A without visibly performing a bidding action.
-P29: Harimoto claims that his spiritual power caused the board to operate automatically.
-P30: Harimoto gives Lot B to Shimoharada and hands his board to Mikamoto.
-P31: Harimoto's name nevertheless appears on the bidding board during Lot B, despite Harimoto no longer physically holding that board.
-C11: Based on P28 through P31, Kimura recognizes that the identity displayed as the bidder is not necessarily tied to the person physically holding the board.
-C12: Based on C10 and C11, Kimura recognizes that she can potentially operate either registered board while making the bidding action appear under the identity associated with that board.
+The two-board mechanism
+P24: Harimoto possesses a board bearing his name, and Kimura's fingerprint has already been registered on it.
+P25: Kimura possesses a board bearing her own name, and her fingerprint is also registered on it.
+P26: The board bearing Harimoto's name is initially held by Kimura, while the board bearing Kimura's name is initially held by Harimoto.
+C9: Kimura has access to two bidding boards on which her fingerprint is registered, despite their different registered identities.
 Contextual insight
-The crucial distinction is between the board's registered identity, its physical holder, and the person actually operating it.
-Kimura initially holds the board bearing Harimoto's name, while Harimoto holds the board bearing Kimura's name. Harimoto subsequently gives Kimura's board to Mikamoto.
-Because Kimura's fingerprint is registered on both boards, she can potentially operate either one.
-This allows her to make bids appear under Harimoto's name without Harimoto actually performing the bidding action.
-P32: Kimura can separate Harimoto from the other players while leaving him with the board bearing his name.
-P33: Mikamoto holds the board bearing Kimura's name.
-P34: The other players do not know the complete history of the two boards.
-C13: Based on P32 through P34 and C10, Kimura recognizes that she can potentially operate either registered board even when its physical holder and displayed identity are different.
+The important distinction is between three separate things:
+* The identity registered on a board.
+* The person physically holding the board.
+* The person whose fingerprint is authorized to operate it.
+Kimura's fingerprint is registered on both boards, even though they bear different names.
+Consequently, the identity displayed on a board does not necessarily establish who is physically operating it.
+This arrangement gives Kimura an opportunity to conceal her participation behind another player's registered identity.
+P27: Harimoto appears as the winner of Lot A without visibly performing a bidding action.
+P28: Harimoto claims that his spiritual power caused the board to operate automatically.
+P29: Harimoto gives Lot B to Shimoharada and subsequently hands his board to Mikamoto.
+P30: Harimoto's name nevertheless appears on the bidding board during Lot B, despite Harimoto no longer physically holding that board.
+C10: The identity displayed as the bidder is not necessarily the identity of the person physically operating the board.
+C11: Combined with the earlier fingerprint arrangement, this allows Kimura to operate a board under Harimoto's registered identity without Harimoto personally performing the bidding action.
 Contextual insight
-The board arrangement gives Kimura a way to secretly determine which member of her group appears to be making a bid while concealing her own involvement.
-She can leave Harimoto physically separated from the other players, making it appear that he cannot interfere with the bidding process.
-Meanwhile, Mikamoto holds the board bearing Kimura's name. Because the other players do not know the complete history of the boards, they cannot easily recognize the true relationship between the physical holders and the registered identities.
-Kimura therefore has an opportunity to maintain a hidden means of influencing the bidding process even while appearing to participate in the cooperative arrangement.
-Kimura's Economic Objective
-P35: An unranked player loses 150 million, which is redistributed as 100 million to first place, 40 million to second place, and 10 million to third place.
-P36: One lot alone is insufficient to form a valid hand.
-C14: Based on P35 and P36, Kimura recognizes that players who fail to form valid hands become sources of additional money for the players who qualify.
-P37: Kimura, Abe, Mikamoto, and Harimoto form a coordinated group capable of exchanging cards internally.
-C15: Based on P37, Kimura recognizes that the four members can redistribute cards internally after acquiring lots, allowing a card obtained by one member to be transferred to another member who needs it.
-P38: Harimoto is intended to secure at least two lots and rank highly, while Kimura, Abe, and Mikamoto can complete their hands through internal exchanges.
-C16: Based on P37 and P38, Kimura recognizes that the group can concentrate valuable lots with Harimoto and later redistribute the cards among its members so that several members can complete valid hands.
-P39: Harimoto taking multiple lots can leave other players without enough cards to form valid hands.
-C17: Based on P35, P36, P38, and P39, Kimura recognizes that Harimoto's acquisition of multiple lots can simultaneously strengthen her group and deprive outsiders of cards required to qualify.
+The bidding results reveal that the board's displayed identity and its physical holder are not necessarily connected.
+Harimoto's explanation about spiritual power provides a convenient distraction, while his subsequent transfer of the board to Mikamoto makes the discrepancy more difficult for the other players to understand.
+Kimura can therefore exploit the separation between registered identity and physical possession.
+Rather than relying on Harimoto to perform the bidding, she can use the board associated with his identity herself.
+This is the central advantage of the two-board arrangement: Kimura can influence the bidding process while concealing which member of the group is actually responsible.
+P31: Harimoto can be physically separated from the other players while retaining the board bearing his name.
+P32: Mikamoto holds the board bearing Kimura's name.
+P33: The other players do not know the complete history of the two boards or the fact that Kimura's fingerprint is registered on both.
+C12: Because the other players cannot accurately connect the boards' physical holders with their registered identities, they cannot reliably identify Kimura as the person operating the board under Harimoto's name.
 Contextual insight
-Kimura's objective is not merely to maximize the strength of her group's hands. She also wants her group to qualify while increasing the number of outsiders who remain unranked, because each additional unranked player increases the amount redistributed among the qualifying players.
-The most important advantage of Kimura's group is its internal coordination.
-Unlike the other players, the four members can transfer cards and resources between themselves without treating every transaction as an independent competitive exchange.
-They can therefore concentrate valuable lots with Harimoto and redistribute the cards afterward, allowing multiple members to complete valid hands.
-P40: The group's strategy depends on maintaining cooperation among the other players for as long as possible.
+The arrangement provides Kimura with a way to conceal her involvement even when the boards are physically distributed among different members of her group.
+Harimoto can remain separated from the other players while the board bearing his name remains available for bidding.
+Meanwhile, Mikamoto holds the board bearing Kimura's name.
+Since the other players do not know the complete history of the boards, they have little reason to suspect that the person operating the board under Harimoto's identity is actually Kimura.
+The mechanism therefore allows Kimura to retain a hidden means of influencing the bidding process while publicly supporting the appearance of universal cooperation.
+Kimura's economic objective
+P34: An unranked player loses 150 million, which is redistributed as follows: 100 million to first place, 40 million to second place, and 10 million to third place.
+P35: Acquiring only one lot is insufficient to form a valid hand.
+C13: Kimura recognizes that players who fail to complete valid hands can contribute additional money to the qualifying players through redistribution.
 Contextual insight
-Preserving the appearance of cooperation is strategically valuable because it delays open competition and gives Kimura's group more opportunities to acquire and redistribute cards before outsiders realize they are being exploited.
-If Harimoto openly takes multiple lots, the other players may realize that the arrangement is unfair and abandon cooperation.
-P41: Kimura can voluntarily surrender a lot that she could otherwise contest.
+Kimura's objective is not simply to maximize the strength of her group's hands.
+She also wants to increase the number of outsiders who remain unranked because every additional unranked player increases the amount redistributed among the qualifying players.
+The rules therefore create an incentive to prevent outsiders from completing valid hands while ensuring that members of her own group qualify.
+P36: Kimura, Abe, Mikamoto, and Harimoto form a coordinated group capable of exchanging cards internally.
+P37: Harimoto is intended to acquire multiple lots and achieve a high ranking, while Kimura, Abe, and Mikamoto can complete their hands through internal exchanges.
+C14: Kimura recognizes that her group can concentrate valuable acquisitions with Harimoto and subsequently redistribute cards internally, allowing multiple members to complete valid hands.
 Contextual insight
-Kimura does not need to win every valuable lot. She can surrender individual lots whenever doing so preserves the cooperative structure and advances her group's larger objective.
-For example, Kimura could deliberately refrain from contesting a lot to maintain the appearance that everyone is receiving a fair opportunity.
-Her willingness to sacrifice an individual acquisition is not a weakness. It is part of a broader strategy in which the group's overall success takes priority over any single member's immediate gains.
-Akiyama Breaks the Plan
-P42: Harimoto is expected to secure Lots A and B and potentially acquire additional lots.
-P43: Akiyama intervenes and exposes Kimura's board-manipulation mechanism.
-C18: Based on P43 and C12, Kimura recognizes that once the board-manipulation mechanism is exposed, her ability to secretly place bids under Harimoto's name is compromised.
-P44: The players abandon the cooperative arrangement and shift toward open competition.
-Contextual transition
-Kimura can no longer rely on hidden board manipulation or the previous appearance of universal cooperation.
-Her original plan depended on controlling the bidding process while maintaining the illusion that everyone was participating under the same rules.
-Once Akiyama exposes the mechanism, that advantage disappears.
-The players begin competing openly, forcing Kimura to change her approach. Instead of primarily controlling the game through the cooperative group structure, she must now manipulate individual players, their exchanges, and their available resources.
-First Card-Exchange Round — Securing Harimoto's Position
-P45: Kimura helps Harimoto reach first place.
-P46: Kimura still needs valid hands for herself, Abe, and Mikamoto.
-C19: Based on P45 and P46, Kimura recognizes that securing Harimoto's first-place position is only an intermediate objective because she, Abe, and Mikamoto still need valid hands.
+The principal advantage of Kimura's group is its internal coordination.
+Unlike independent players, the four members can exchange cards and redistribute resources according to the needs of the group.
+This means that an acquisition does not necessarily have to benefit the member who initially obtains it.
+Harimoto can concentrate valuable lots, while the other members complete their hands through subsequent exchanges.
+The group can therefore operate as a coordinated economic unit rather than four independent competitors.
+P38: Harimoto's acquisition of multiple lots can leave other players without sufficient cards to form valid hands.
+C15: Kimura recognizes that concentrating acquisitions within her group can simultaneously strengthen its members and deprive outsiders of the cards they need to qualify.
 Contextual insight
-Kimura's immediate priority is to ensure that Harimoto secures first place, but she understands that this alone does not guarantee the group's overall success.
+Kimura's strategy combines two objectives: ensuring that her group qualifies and increasing the number of players who fail to qualify.
+The more effectively the group concentrates valuable cards, the fewer opportunities outsiders have to complete valid hands.
+This is particularly advantageous because the redistribution system rewards the highest-ranking players when additional participants remain unranked.
+Preserving the appearance of cooperation
+P39: The group's intended strategy requires the other players to continue participating in the cooperative arrangement.
+P40: Kimura can voluntarily surrender a lot that she could otherwise contest.
+C16: Kimura recognizes that sacrificing an individual acquisition can be worthwhile when doing so preserves the cooperative arrangement and advances the group's overall objective.
+Contextual insight
+Kimura does not need to win every valuable lot herself.
+In fact, openly acquiring too many lots could expose the imbalance in the arrangement and encourage the other players to abandon cooperation.
+She therefore has an incentive to maintain the appearance that everyone is receiving a fair opportunity.
+For example, Kimura can deliberately refrain from contesting a lot to prevent the other players from becoming suspicious.
+Her willingness to sacrifice an individual acquisition is not a weakness. It is a strategic decision in which the group's overall success takes priority over any single member's immediate gain.
+The two-board mechanism also gives her a way to retain influence without appearing to be an active participant in every bidding decision.
+Key traits: Manipulation, deception, strategic thinking, psychological insight, tactical planning, foresight.
+Akiyama exposes the mechanism
+P41: Harimoto is expected to secure Lots A and B and potentially acquire additional lots.
+P42: Akiyama exposes the board-manipulation mechanism.
+C17: Kimura recognizes that the exposure compromises her ability to secretly place bids under Harimoto's registered identity.
+P43: The players abandon the cooperative arrangement and shift toward open competition.
+Contextual insight
+Kimura's original strategy depends on two interconnected advantages: secretly controlling the bidding process and maintaining the appearance that everyone is participating under the same cooperative arrangement.
+Akiyama's intervention compromises the first advantage and consequently undermines the second.
+Once the other players understand that the bidding boards can be manipulated, the supposed transparency of the cooperative arrangement loses its credibility.
+Kimura can no longer rely on the same hidden mechanism to control the distribution of lots.
+She must now operate in a more competitive environment, where her group's coordination remains valuable but can no longer be concealed behind the original arrangement.
+The focus of her strategy therefore shifts from manipulating the collective bidding structure to manipulating individual players, their exchanges, and their available resources.
+First Card-Exchange Round
+P44: Kimura helps Harimoto secure first place.
+P45: Kimura, Abe, and Mikamoto still need to complete valid hands.
+C18: Kimura recognizes that securing Harimoto's first-place position is only an intermediate objective because the other three members still need to qualify.
+Contextual insight
+Kimura's immediate priority is to ensure that Harimoto achieves first place.
+However, she understands that this alone does not guarantee the group's overall success.
 She must still find a way for herself, Abe, and Mikamoto to complete valid hands.
-The game has shifted into a more competitive environment, so the group can no longer rely on the same unrestricted cooperation it previously enjoyed.
-P47: Kimura tells Mikamoto that even if outsiders agree to exchange cards by contributing 20 coins each, their group can bid more.
-C20: Based on P47 and the group's coordinated resources, Kimura recognizes that the group's combined resources allow it to overpower exchanges financed through ordinary cooperation among outsiders.
+The game has now shifted toward individual exchanges, so the group can no longer rely on the unrestricted cooperation it previously enjoyed.
+P46: Kimura tells Mikamoto that even if outsiders agree to exchange cards by contributing 20 coins each, her group can collectively offer more.
+C19: Given the group's coordinated resources, Kimura recognizes that it can outbid ordinary cooperative arrangements between independent players.
 Contextual insight
-Kimura does not need to interfere with every outsider exchange immediately.
-The group can allow outsiders to form exchanges and intervene when a particular exchange threatens one of its members' qualification or allows an outsider to qualify.
-Because the four members coordinate their resources, they can collectively outbid ordinary cooperative arrangements between independent players.
-Second Card-Exchange Round — Kawai as an Information Source
-P48: Kawai approaches Kimura for help.
-P49: Kawai tells Kimura that Saeki and Taninaka are attempting to cooperate while each suspects the other of betrayal.
-P50: Saeki and Taninaka ultimately agree to put 71 coins toward the cards being exchanged.
-C21: Based on P48 through P50, Kimura obtains information about the outsiders' attempted cooperation and the resources they are willing to commit to it.
-P51: Kimura orders Kawai to monitor the remaining players and promises him five cards if he performs well.
+Kimura understands that the group's combined resources provide an advantage over exchanges financed by outsiders.
+She does not necessarily need to disrupt every transaction immediately.
+Instead, the group can allow outsiders to negotiate and intervene when a particular exchange threatens one of its members or allows an outsider to complete a valid hand.
+The distinction is that independent players must consider their own resources and interests, whereas Kimura's group can coordinate its expenditures around a shared objective.
+Contextual transition
+Having secured Harimoto's position, Kimura now needs information about the remaining players.
+Rather than attempting to anticipate every possible exchange independently, she looks for opportunities to obtain information from people who are directly involved in the negotiations.
+This leads to her interaction with Kawai.
+Second Card-Exchange Round
+P47: Kawai approaches Kimura for help.
+P48: Kawai tells Kimura that Saeki and Taninaka are attempting to cooperate, although each suspects the other of intending to betray him.
+P49: Saeki and Taninaka ultimately agree to contribute 71 coins toward their exchange.
+C20: Kimura obtains information about the outsiders' attempted cooperation, their mutual distrust, and the resources they are willing to commit.
+P50: Kimura instructs Kawai to monitor the remaining players and promises him five cards if he performs well.
 Contextual insight
 Kimura recognizes that Kawai can provide valuable information about the other players' intentions, available resources, and potential exchanges.
-She therefore turns him into an information source by promising him five cards in exchange for monitoring the remaining players.
-The information about Saeki and Taninaka is particularly useful because it reveals another obstacle preventing outsiders from cooperating effectively: neither player trusts the other enough to commit resources without fearing betrayal.
-Their agreement to contribute 71 coins each reflects an attempt to balance these concerns.
-The amount is large enough to discourage either player from abandoning the exchange for a relatively small immediate gain, but not so large that it becomes an overwhelmingly attractive target for someone else.
-Kimura can use this information to anticipate subsequent exchanges and identify opportunities to disrupt them.
-Third Card-Exchange Round — Preventing Taninaka and Shimoharada from Cooperating
-P52: After the exchange with Saeki fails, Taninaka needs another partner.
-P53: Shimoharada is a potential partner, but the proposed exchange would leave Taninaka with only four cards.
-C22: Based on P52 and P53, Kimura recognizes that even a successful exchange between Taninaka and Shimoharada would leave Taninaka one card short of forming a valid hand.
-P54: Shimoharada has 240 coins.
-P55: One possible arrangement requires Shimoharada to bid 100 coins for Taninaka's card.
-P56: Taninaka has 332 coins and owes 180 million.
-P57: Receiving 100 coins would give Taninaka 432 coins before the relevant deductions.
-P58: Shimoharada would have only 40 coins after spending 100 coins and paying the additional 100-coin deduction.
-P59: Taninaka's card is useful to Shimoharada because Shimoharada can use it to complete his own hand.
-P60: Shimoharada recognizes that Taninaka's card is not particularly valuable to the other players because their existing hands do not require it.
-P61: If nobody else needs Taninaka's card, Shimoharada may be able to obtain it through a relatively inexpensive bid.
-C23: Based on P54 through P59 and C22, Kimura recognizes that the proposed exchange gives Shimoharada a reason to participate, but the required payment would consume most of his resources while Taninaka would still remain one card short of qualifying.
-C24: Based on P53, P54, P55, P58, P59, and P60, Kimura recognizes that the proposed exchange has a structural weakness: Shimoharada must commit a substantial amount of his resources to obtain Taninaka's card, even though its limited competitive demand could allow him to acquire it more cheaply.
-P62: Kimura sends Kawai to approach Taninaka.
-P63: Kawai points out the weakness in Taninaka's proposed arrangement with Shimoharada.
-P64: The prospective agreement between Taninaka and Shimoharada collapses.
+She therefore turns him into an information source by promising him five cards in return for monitoring the remaining players.
+The information about Saeki and Taninaka is particularly useful because it reveals an obstacle that repeatedly prevents outsiders from cooperating effectively: neither player trusts the other enough to commit resources without fearing betrayal.
+Their agreement to contribute 71 coins reflects an attempt to balance these concerns.
+The amount must be sufficient to discourage either player from abandoning the exchange for a relatively small immediate gain, but it must also remain within an acceptable expenditure.
+Kimura can use this information to anticipate subsequent exchanges and identify opportunities to undermine them.
+Key traits: Information gathering, strategic thinking, psychological insight, reading opponents, manipulation.
+Third Card-Exchange Round
+P51: The exchange between Saeki and Taninaka fails, leaving Taninaka in need of another partner.
+P52: Shimoharada is a potential partner, but the proposed exchange would leave Taninaka with only four cards.
+C21: Kimura recognizes that even if Taninaka successfully exchanges cards with Shimoharada, he will still lack the minimum number of cards required to complete a valid hand.
+P53: Shimoharada has 240 coins.
+P54: One possible arrangement requires Shimoharada to bid 100 coins for Taninaka's card.
+P55: Taninaka has 332 coins and owes 180 million.
+P56: Receiving 100 coins would increase Taninaka's available resources to 432 coins before the relevant deductions.
+P57: Shimoharada would have only 40 coins remaining after spending 100 coins on the card and paying the additional 100-coin deduction.
+P58: Taninaka's card is useful to Shimoharada because it can help complete his own hand.
+P59: The other players have little reason to compete for Taninaka's card because their existing hands do not require it.
+C22: Kimura recognizes that Shimoharada has an incentive to obtain Taninaka's card but that its limited competitive demand could allow him to acquire it more cheaply than the proposed arrangement requires.
 Contextual insight
-Kimura understands that Taninaka's proposed arrangement is financially unattractive for Shimoharada.
-Although Shimoharada has a reason to obtain Taninaka's card, the proposed payment would leave him with only 40 coins after the relevant deductions.
-Furthermore, Taninaka would still have only four cards and would therefore remain unable to qualify.
-There is another weakness: Shimoharada recognizes that nobody else particularly needs Taninaka's card. Since it has little competitive demand, Shimoharada could potentially acquire it at a much lower price.
-Kimura understands these weaknesses and sends Kawai to expose them to Taninaka.
-By making Taninaka aware that Shimoharada has little reason to accept the proposed arrangement, Kimura destroys the trust necessary for their cooperation.
+Kimura understands that Taninaka's proposed arrangement has two significant weaknesses.
+First, Shimoharada must commit a substantial proportion of his available resources to obtain the card. Spending 100 coins and subsequently surrendering another 100 would leave him with only 40 coins.
+Second, Taninaka would still have only four cards and would therefore remain unable to qualify.
+There is also a weakness in the proposed price.
+Although Taninaka's card is useful to Shimoharada, the other players have little reason to compete for it. Shimoharada can therefore reasonably question whether he needs to spend 100 coins when the card could potentially be acquired for considerably less.
+Kimura recognizes that the arrangement is vulnerable because the proposed expenditure is disproportionate to the benefit Shimoharada receives.
+Exploiting the weakness
+P60: Kimura sends Kawai to approach Taninaka.
+P61: Kawai points out the financial and strategic weaknesses in Taninaka's proposed arrangement with Shimoharada.
+P62: The prospective agreement between Taninaka and Shimoharada collapses.
+Contextual insight
+Kimura does not need to negotiate directly with Taninaka.
+Instead, she uses Kawai to communicate the weaknesses she has identified.
+By making Taninaka reconsider the value of the proposed transaction, Kawai undermines the trust necessary for the agreement to proceed.
+The important point is that Kimura recognizes the psychological consequences of exposing a financial weakness.
+Once Taninaka realizes that Shimoharada may be paying substantially more than necessary, he has less reason to trust the proposed arrangement.
+Kimura therefore disrupts the exchange by changing Taninaka's perception of its fairness and profitability.
 Key traits: Psychological insight, reading opponents, tactical planning, understanding emotional incentives.
 Eliminating Multiple Outsiders
-P65: Kimura spends 357 coins preventing Taninaka, Saeki, Shimoharada, and Baldy from completing valid hands.
-P66: Kimura needs at least four outsiders to remain unranked for the group's expenditure to produce the intended profit.
-C25: Based on P65 and P66, Kimura's 357-coin expenditure is strategically worthwhile only if all four targeted outsiders remain unranked, because otherwise the resulting redistribution is reduced.
-C26: Based on P35, P65, P66, and the anticipated 440-million redistribution, Kimura recognizes that spending 357 coins to prevent four outsiders from qualifying can produce a redistribution of 440 million, resulting in a potential net gain of 83 million before considering subsequent transactions.
+P63: Kimura spends 357 coins preventing Taninaka, Saeki, Shimoharada, and Baldy from completing valid hands.
+P64: Kimura's intended financial outcome requires at least four outsiders to remain unranked.
+C23: Kimura considers the 357-coin expenditure worthwhile only if it successfully prevents all four targeted outsiders from qualifying.
+P65: If all four targeted outsiders remain unranked, the group receives the anticipated 440-million redistribution.
+C24: Under that outcome, the 440-million redistribution exceeds the 357-coin expenditure by 83 million, before accounting for subsequent transactions.
 Contextual insight
-Kimura deliberately accepts a substantial immediate expenditure because eliminating several competitors at once can increase the group's eventual share of the redistribution.
-If all four targeted players remain unranked, the group receives the intended 440-million redistribution.
-After accounting for the 357-million expenditure, the potential net gain is 83 million.
-However, Kimura's strategy does not end with this calculation. She recognizes that she can extract additional resources from opponents who desperately need cards, allowing her group to increase its eventual earnings.
-She is therefore not simply trying to defeat four competitors. She is manipulating the entire economic structure of the game to maximize her group's return.
-Fourth Card-Exchange Round — Creating False Expectations About Discarding
-P67: The upcoming fifth exchange is the final opportunity for players who still lack sufficient cards.
-P68: Kimura uses Kawai to make the players believe that several people have decided to discard all their cards.
-P69: Some players have only four cards and cannot qualify anyway.
-C27: Based on P68 and P69, Kimura recognizes that the false claim is credible because several players genuinely have too few cards to qualify and therefore appear capable of abandoning their hands.
-P70: In reality, nobody discards.
+Kimura deliberately accepts a substantial immediate expenditure because preventing several competitors from qualifying can increase her group's eventual share of the redistribution.
+The intended calculation is straightforward:
+* Expected redistribution: 440 million.
+* Expenditure: 357 coins.
+* Potential difference: 83 million, assuming the figures are being compared on the same monetary scale.
+The important condition is that all four targeted players must remain unranked.
+If even one of them qualifies, the anticipated redistribution changes and the economic value of the expenditure decreases.
+Kimura is therefore not simply trying to defeat four individual competitors. She is manipulating the economic structure of the game to maximize the resources available to her group.
+Her strategy also depends on the fact that she can subsequently extract additional resources from opponents who desperately need cards.
+Contextual transition
+After disrupting the most immediate exchanges, Kimura must consider the final opportunity available to players who still lack valid hands.
+The remaining players are increasingly desperate because the number of opportunities to acquire cards is rapidly diminishing.
+Kimura anticipates that this desperation will make them more willing to accept unfavorable arrangements.
+She therefore prepares another deception before the final exchange.
+Fourth Card-Exchange Round
+P66: The upcoming fifth exchange is the final opportunity for players who still lack sufficient cards.
+P67: Some players have only four cards and cannot qualify without obtaining additional cards.
+P68: Kimura uses Kawai to spread the claim that several players have decided to discard all their cards.
+P69: Nobody actually discards their cards.
+C25: Kimura recognizes that the false claim is sufficiently plausible to influence the other players because some genuinely have too few cards to qualify.
 Contextual insight
 Kimura understands that the final exchange represents the last opportunity for players who still lack sufficient cards.
-At this point, many players are desperate and more willing than ever to compromise or cooperate if doing so gives them a chance to qualify.
-Kimura anticipates this and uses Kawai to spread misinformation suggesting that several players have decided to discard all their cards.
-The deception is convincing because some players genuinely have only four cards and cannot qualify anyway. From their perspective, abandoning their hands might appear to be a reasonable decision.
+At this stage, many players are desperate and increasingly willing to compromise if doing so gives them a chance to qualify.
+Kimura exploits this situation by using Kawai to spread misinformation suggesting that several players have decided to discard their entire hands.
+The deception is credible because some players genuinely have only four cards. From their perspective, abandoning their existing hands might appear to be a reasonable decision if it creates another opportunity to obtain cards.
 However, nobody actually discards.
-Kimura's misinformation causes the other players to make decisions based on the expectation that additional lots will become available.
-This allows her to influence their resource allocation and expectations without actually giving them the cards they anticipate receiving.
+Kimura's objective is to influence the other players' expectations about the availability of cards and consequently affect how they allocate their remaining resources.
+The deception is particularly useful because it creates the impression that additional opportunities may become available without requiring Kimura's group to surrender anything.
 Key traits: Tactical planning, psychological manipulation, deception, strategic foresight.
-Preparation for the Fifth and Final Card-Exchange Round — Turning Taninaka into Capital
-P71: Taninaka faces the risk of losing and needs another opportunity to complete his hand.
-P72: Kimura offers Taninaka the Jack of Spades on the condition that he bids 285 coins for it.
-C28: Based on P71 and P72, Kimura recognizes that Taninaka's need to qualify gives her an opportunity to extract 285 coins in exchange for the card he requires.
-P73: Kimura has already spent 357 coins preventing four opponents from qualifying.
-P74: If all four opponents fail to qualify, Kimura's group receives 440 million through redistribution.
-C29: Based on P73 and P74, Kimura recognizes that the potential 440-million redistribution can justify the earlier 357-coin expenditure if all four targeted opponents remain unranked.
-P75: Taninaka's 285-coin payment provides Kimura with additional resources immediately before the final bidding sequence.
-P76: If Taninaka remains unranked, the group retains the redistribution associated with his failure to qualify.
-P77: If Taninaka successfully qualifies through Kimura's offer, the resulting redistribution changes compared with the outcome in which he remains unranked.
-C30: Based on P71, P72, P74, P75, and P77, Kimura recognizes that Taninaka's desperation allows her to extract a substantial payment while potentially improving the group's financial outcome through his qualification.
+Preparation for the Fifth and Final Card-Exchange Round
+P70: Taninaka faces the risk of remaining unranked and needs another opportunity to complete his hand.
+P71: Kimura offers Taninaka the Jack of Spades on the condition that he bids 285 coins for it.
+C26: Kimura recognizes that Taninaka's need to qualify gives her an opportunity to extract 285 coins in exchange for a card he requires.
+P72: Kimura has already spent 357 coins preventing four opponents from qualifying.
+P73: If all four targeted opponents remain unranked, her group receives the anticipated 440-million redistribution.
+C27: Kimura recognizes that the potential redistribution can justify the earlier expenditure, provided the targeted opponents remain unranked.
+P74: Taninaka's payment of 285 coins provides Kimura with additional resources immediately before the final bidding sequence.
+P75: If Taninaka remains unranked, the group retains the redistribution associated with his failure to qualify.
+P76: If Taninaka qualifies through Kimura's offer, the redistribution changes compared with the outcome in which he remains unranked.
+C28: Kimura recognizes that Taninaka's desperation can be converted into an immediate financial payment, while his eventual qualification can also alter the group's redistribution.
 Contextual insight
 Kimura's offer to Taninaka serves two purposes.
 First, it gives him an opportunity to obtain the card he needs to complete his hand.
 Second, it provides Kimura with 285 coins immediately before the final bidding sequence.
-The timing is particularly important because Kimura has already spent 357 coins preventing four opponents from qualifying.
-By selling J♠ to Taninaka, she can replenish her resources and potentially alter the financial outcome of the game.
-The transaction is therefore not simply an isolated exchange. It is part of a larger economic strategy in which Kimura converts an opponent's desperation into resources that can be used against another opponent.
-C31: Based on the original redistribution calculations and the additional resources generated through Taninaka's transaction, Kimura recognizes that the financial value of her strategy can increase substantially if she successfully manipulates the final exchange.
-Fifth and Final Card-Exchange Round — Using Kawai as Bait
-P78: Mikamoto can discard Q♥, 4♥, 2♦, and 10♠ as one lot.
-P79: Abe can discard 4♣ as another lot.
-P80: Kawai has 300 coins.
-P81: Obtaining both lots would give Kawai five cards and a pair of 4s, enough to qualify.
-C32: Based on P78 through P81, Kimura recognizes that Kawai's qualification depends on obtaining both lots, making the second lot strategically important to him and giving Kimura leverage over his 300-coin reserve.
-P82: Kimura instructs Kawai to bid 290 coins on Mikamoto's lot, leaving him with only 10 coins for the subsequent bid on Abe's 4♣.
-P83: Taninaka is expected to spend 285 coins on J♠.
-C33: Based on P82 and P83, Kimura expects Kawai to spend 290 coins on Mikamoto's lot while Taninaka spends 285 coins on J♠, leaving Kawai with only 10 coins for the subsequent bid.
-P84: The remaining players have little reason to compete aggressively for 4♣ because it does not meaningfully improve their hands.
-C34: Based on P84, Kimura expects Kawai to face little serious competition for 4♣ from the remaining players.
-P85: Kimura warns Kawai that bidding less than 290 on Mikamoto's lot will cause her group to increase its bid for 4♣.
-P86: Kawai needs 4♣, together with Mikamoto's lot, to complete his proposed qualifying hand.
+The timing is important because Kimura has already committed 357 coins to preventing four opponents from qualifying.
+By selling J♠ to Taninaka, she can replenish her available resources and potentially change the financial outcome of the game.
+The transaction is therefore not an isolated exchange. It is part of a larger strategy in which Kimura converts an opponent's desperation into resources that can be used in the subsequent bidding process.
+She also retains control over the price because Taninaka's lack of alternatives makes him more willing to accept the arrangement.
+Key traits: Strategic thinking, financial calculation, manipulation, foresight, exploitation of incentives.
+Fifth and Final Card-Exchange Round
+P77: Mikamoto can discard Q♥, 4♥, 2♦, and 10♠ as one lot.
+P78: Abe can discard 4♣ as another lot.
+P79: Kawai has 300 coins.
+P80: Obtaining both lots would give Kawai five cards and a pair of 4s, allowing him to complete a valid hand.
+C29: Kimura recognizes that Kawai's qualification depends on acquiring both lots, making the second lot particularly important to him.
 Contextual insight
-Kimura creates a false dilemma for Kawai.
-She makes him believe that he must spend the full 290 coins on Mikamoto's lot to preserve his opportunity to obtain 4♣.
-The reasoning appears convincing because the remaining players have little reason to compete for 4♣, while Taninaka is expected to spend 285 coins on J♠.
+Kimura identifies an opportunity to exploit Kawai's desire to qualify.
+The two discarded lots provide the cards necessary for Kawai to complete a valid hand, but he must obtain both of them.
+This gives Kimura leverage over his available resources because Kawai cannot achieve his objective by acquiring only the first lot.
+P81: Kimura instructs Kawai to bid 290 coins on Mikamoto's lot, leaving him with only 10 coins for the subsequent bid on Abe's 4♣.
+P82: Taninaka is expected to spend 285 coins on J♠.
+P83: The remaining players have little reason to compete aggressively for 4♣ because it does not meaningfully improve their existing hands.
+P84: Kimura warns Kawai that bidding less than 290 coins on Mikamoto's lot will cause her group to increase its bid for 4♣.
+P85: Kawai needs both Mikamoto's lot and Abe's 4♣ to complete his proposed qualifying hand.
+C30: Kimura recognizes that Kawai can be induced to commit almost all his resources to the first lot by making him believe that doing so is necessary to preserve his opportunity to obtain the second.
+Contextual insight
+Kimura creates a false sense of security for Kawai.
+She makes him believe that he must spend the full 290 coins on Mikamoto's lot to prevent her group from competing aggressively for Abe's 4♣.
+The reasoning appears convincing because the remaining players have little reason to contest 4♣, while Taninaka is expected to spend 285 coins on J♠.
 Kawai therefore believes that he can safely obtain the second lot with his remaining 10 coins.
 Kimura deliberately exploits this expectation, encouraging him to commit almost all his available resources to the first lot.
-From Kawai's perspective, the arrangement appears to be an opportunity to qualify. From Kimura's perspective, it is a trap designed to leave him unable to compete for the final card.
+From Kawai's perspective, the arrangement appears to be an opportunity to qualify.
+From Kimura's perspective, it is a trap designed to leave him unable to compete for the final card.
 Key traits: Deception, manipulation, tactical planning, psychological insight, foresight.
-Kimura's Actual Objective
-P87: Kimura previously has no coins available for the final sequence.
-P88: Taninaka pays Kimura 285 coins for J♠.
-C35: Based on P87 and P88, Kimura obtains the 285 coins necessary to enter the final bidding sequence with resources available to contest 4♣.
-P89: Kimura bids 285 coins for 4♣ after Kawai has spent 290 coins on Mikamoto's lot.
-C36: Based on P82, P86, P88, and P89, Kawai's 290-coin expenditure leaves him with only 10 coins, while the 285 coins obtained from Taninaka allow Kimura to take 4♣ and prevent Kawai from completing his proposed qualifying hand.
+Kimura's actual objective
+P86: Kimura initially has no coins available for the final bidding sequence.
+P87: Taninaka pays Kimura 285 coins for J♠.
+C31: Kimura obtains the resources necessary to participate in the subsequent bidding sequence.
+P88: Kawai spends 290 coins acquiring Mikamoto's lot.
+P89: Kimura bids 285 coins for Abe's 4♣.
+C32: Kimura recognizes that Kawai's expenditure of 290 coins leaves him with only 10 coins, while her payment from Taninaka gives her sufficient resources to outbid him for 4♣.
 Contextual insight
 Kimura's apparent intention is to help Kawai qualify by allowing him to obtain both lots.
 However, this is not her actual objective.
@@ -270,31 +341,36 @@ Meanwhile, Kimura obtains 285 coins from Taninaka's purchase of J♠.
 She then uses those coins to bid on Abe's 4♣, taking the final card Kawai needs.
 This accomplishes several objectives simultaneously:
 * Kawai loses the opportunity to complete a valid hand.
-* Kimura's group receives the 290 coins Kawai pays for Mikamoto's lot.
+* Mikamoto receives the 290 coins Kawai pays for his lot.
 * Abe receives 285 coins from Kimura's successful bid.
 * Kimura obtains additional resources through Taninaka's transaction.
-* The group preserves its advantage while depriving another opponent of the opportunity to qualify.
-Kimura has effectively turned Kawai's attempt to qualify into a mechanism for extracting his resources and preventing his success.
-Kimura's Intended Final Sequence
-The intended bidding sequence is:
-Lot A: J♠
+* The group maintains its economic advantage while depriving another opponent of the opportunity to qualify.
+Kimura has effectively turned Kawai's attempt to complete a valid hand into a mechanism for extracting his resources and preventing his success.
+Kimura's intended final bidding sequence
+The intended sequence is:
+Lot A — J♠
 * Taninaka bids 285 coins.
 * Taninaka wins the card.
 * Kimura receives 285 coins.
-Lot B: Q♥, 4♥, 2♦, 10♠
+Lot B — Q♥, 4♥, 2♦, 10♠
 * Kawai bids 290 coins.
 * Kawai wins the lot.
 * Mikamoto receives 290 coins.
-Lot C: 4♣
+Lot C — 4♣
 * Kimura bids 285 coins.
 * Kimura wins the card.
 * Abe receives 285 coins.
 The sequence simultaneously redistributes resources within Kimura's group and prevents Kawai from completing his proposed qualifying hand.
-Akiyama's Counterstrategy
-The fifth and final card-exchange round is ultimately the point at which Akiyama's counterstrategy overturns Kimura Kei's control.
-Akiyama has already calculated that by discarding A♦ and having Taninaka bid all 332 coins, he can increase his available resources from 596 coins to 928 coins.
-This gives him enough resources to secure both lots he needs without allowing Kimura’s group to interfere.
-His counterstrategy therefore enables him to take first place while saving the other players from Kimura's intended exploitation.
+Contextual transition
+Kimura's strategy is designed around controlling the order in which opponents commit their resources.
+Taninaka's desperation provides her with the capital needed for the final bidding sequence. Kawai's desire to qualify then allows her to direct his expenditure toward a lot that leaves him financially vulnerable.
+Finally, she uses the resources obtained from Taninaka to secure the card Kawai needs.
+The entire arrangement depends on making each opponent believe that his immediate transaction serves his own interests, while the combined outcome serves Kimura's group.
+Akiyama's counterstrategy
+The fifth and final card-exchange round is ultimately where Akiyama overturns Kimura's control.
+P90: Akiyama has 596 coins available.
+P91: By discarding A♦ and having Taninaka bid all 332 coins, Akiyama can increase his available resources to 928 coins.
+C33: Akiyama recognizes that the resulting 928-coin reserve gives him sufficient resources to secure both lots he needs without being outbid by Kimura's group.
 Canon statement/insight
 Kimura had understood from the beginning that Bid Poker is fundamentally a majority-rule game: the winning strategy is to form a team, pool the most coins, prevent opponents from outbidding the team, and collectively build strong hands.
 However, she believed that this strategy was impossible to implement reliably because the player controlling the collective money could betray the others for personal gain. Kimura therefore believed that only her tightly bound group could overcome this problem through faith and trust.

@@ -5,7 +5,11 @@ category: doc
 title: Akiyama's Contraband Day2 Card-Signal Misdirection HIDDEN FEAT comprehensive in-depth ANALYSIS
 alt_titles:
 - Akiyama Contraband Day2 Card-Signal Misdirection | Hidden Feat
-authors: []
+authors:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: submission
 series:
 - liar-game
 characters:
@@ -51,5 +55,4 @@ found_in:
 added: '2026-11-15'
 review:
   status: auto
-  check:
-  - authors
+  check: []

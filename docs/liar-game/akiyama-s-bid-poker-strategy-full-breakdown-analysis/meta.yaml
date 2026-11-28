@@ -5,7 +5,11 @@ category: doc
 title: Akiyama's Bid Poker strategy FULL BREAKDOWN analysis
 alt_titles:
 - Akiyama Bid Poker Strategy Full Breakdown analysis
-authors: []
+authors:
+- name: Cridemord
+  reddit: Cridemord
+  id: tokho
+  source: submission
 series:
 - liar-game
 characters:
@@ -50,5 +54,4 @@ found_in:
 added: '2026-11-15'
 review:
   status: auto
-  check:
-  - authors
+  check: []

@@ -6,7 +6,11 @@ title: Yokoya's Pandemic Game Mock Round strategy FULL BREAKDOWN analysis & OVER
 alt_titles:
 - Yokoya's Pandemic Game Mock Round Strategy
 - Yokoya Pandemic Game Mock Round Strategy
-authors: []
+authors:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: submission
 series:
 - liar-game
 characters:
@@ -23,18 +27,18 @@ parts:
     google_id: 1EX9RwcoAOvm8VXEtuIPu2NwBKX6sUwWdeMGLUWQr-Os
   capture:
     status: complete
-    date: '2026-11-15'
-    pages: 7
-    words: 1876
+    date: '2026-11-28'
+    pages: 9
+    words: 2484
     files:
     - format: pdf
       name: document.pdf
-      bytes: 307324
-      sha256: a121d0a3bbb4f01940cda459d1e0188c530b85f557407bb1cb6b007596ea13db
+      bytes: 329941
+      sha256: 9e48172f8a895d072e7355539ec8e22525b19df9477650319065426f8203b267
     - format: docx
       name: document.docx
-      bytes: 193590
-      sha256: dfe4d9b5cbe67f0ecf8cf6b902922fe390c57c635ef96dc33b0adb6fcc9888e6
+      bytes: 195366
+      sha256: bf306c1dc027022b88b03f37153afd94ae5c9abf683365a4b40b3dbfaf1f8010
     text:
       file: text.txt
       method: google-export
@@ -52,5 +56,4 @@ found_in:
 added: '2026-11-15'
 review:
   status: auto
-  check:
-  - authors
+  check: []
