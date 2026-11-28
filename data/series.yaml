@@ -855,6 +855,12 @@
   name: Prodigy
   origin_language: en
   origin_medium: comic
+- id: project-eden-s-garden
+  name: 'Project: Eden''s Garden'
+  aliases:
+  - Project Eden's Garden
+  origin_language: en
+  origin_medium: game
 - id: project-hail-mary
   name: Project Hail Mary
   origin_language: en
