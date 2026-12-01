@@ -8,7 +8,7 @@ P2: Yokoya begins the mock round with the INFECTED status.
 P3: A player who remains INFECTED cannot occupy one of the three NORMAL positions.
 C1: Remaining INFECTED until the end would prevent Yokoya from achieving his objective. He therefore needs to exploit his initial INFECTED status while finding a way to become NORMAL before the final ranking.
 Contextual insight
-Yokoya's initial INFECTED status is the starting point of his reasoning. Rather than simply attempting to avoid infection or immediately seeking a cure, he recognizes that his status can be exploited as a means of manipulating the game's infection mechanics.
+Yokoya's initial INFECTED status is the starting point of his reasoning. Rather than immediately attempting to seek a cure simply to rid himself of the infection, he recognizes that his status can be exploited as a means of manipulating the game's infection mechanics.
 His objective consequently has two interconnected requirements: use his INFECTED status to create a favorable infection outcome and ultimately return to NORMAL before the mock round ends.
 Identifying the apparent infection limit
 P4: The ordinary contact sequence determines the order in which players make their prescribed contacts and, consequently, their subsequent contact opportunities.

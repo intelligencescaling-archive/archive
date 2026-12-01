@@ -5,6 +5,7 @@ category: doc
 title: Introducing Methodology Scaling
 alt_titles:
 - Methodology scaling
+- 2023 Metho
 authors: []
 series: []
 characters: []
@@ -19,18 +20,18 @@ parts:
     google_id: 1XeFYr3LkVMeaegTpZQfBqifntdODOYzI9laOO1W_mZU
   capture:
     status: complete
-    date: '2026-11-15'
+    date: '2026-12-01'
     pages: 3
     words: 1266
     files:
     - format: pdf
       name: document.pdf
-      bytes: 67153
-      sha256: c4e6cd37fc907f02d9140386a0015c061b4d49b5d0f5b86acfafbc5f3c6652a3
+      bytes: 67134
+      sha256: ca4cd671b7c93bee50b707f28bf5a926101824902e1865745a84ed927295a814
     - format: docx
       name: document.docx
       bytes: 10527
-      sha256: b799bb61230ca37bc74c165df368695f36efe23a28cd253627729ccbbca44112
+      sha256: f9ca7f6f16469d163cd6296c170492cc1b5c91b1f796a8a8c03cb0b9f9b01dad
     text:
       file: text.txt
       method: google-export

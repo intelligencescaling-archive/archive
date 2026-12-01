@@ -6,8 +6,8 @@ Inference - Y
 Foresight - T
 
 Misdirection - T(>=)
-Bluffing - T
-Deception - T
+Bluffing - >=<
+Deception - T(>=)
 
 Strategy - Y(>=)
 Planning - T
@@ -21,7 +21,7 @@ Versatility - Y(>=)
 Higher Strengths - T
 Countering - T
 
-Tokuchi ext diff Yokoya
+Tokuchi ext diff(-) Yokoya
 
 MISCELLEANOUS: T’s overglazed coz of aura.
 ayanokouji_vs_downsizing_contraband_yokoya

@@ -10,6 +10,15 @@ authors:
   reddit: Cridemord
   id: tokho
   source: submission
+- name: Alert-Researcher7788
+  reddit: Alert-Researcher7788
+  id: alert-researcher7788
+  source: doc-text
+shared_by:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: reddit-post
 series:
 - liar-game
 characters:
@@ -25,18 +34,18 @@ parts:
     google_id: 1RfYI9SFg2DvG_7G6igSO2Z6rghIBhJo8Tl5qV3WLxkk
   capture:
     status: complete
-    date: '2026-11-15'
+    date: '2026-12-01'
     pages: 7
-    words: 2665
+    words: 2666
     files:
     - format: pdf
       name: document.pdf
-      bytes: 250837
-      sha256: c50c8c14a38da6a737a6b68deaed9bff964d239dc051b892371d00a301c2d680
+      bytes: 251869
+      sha256: 8e4e97a31f894514c3ce6fd0c464c9aacba6b061945d35d568203ab1e5d018fa
     - format: docx
       name: document.docx
-      bytes: 123423
-      sha256: 9099a18259b956b76a2aa0ea26e7ff36a225c62bf2c220b7d2ed17a18b2191c4
+      bytes: 123569
+      sha256: 59320a3d7eb49e0976b27f04450f1a34ef42bac9026af0e01c04e73adde2e889
     text:
       file: text.txt
       method: google-export

@@ -41,12 +41,12 @@ EXTRAS:
 * Horikita Potential
 *
 Index
+Index        1
 FSIQ Categories:        2
 VCI (Verbal Comprehension Index) -        2
 VSI (Visual Spatial Index) -        4
 CPI (Cognitive Proficiency Index) -        5
 FRI (Fluid Reasoning Index) -        7
-RCI (Reading Comprehension Index)/ NVI (Non Verbal Index)/ QRI (Quantitative Reasoning Index)/ GAI (General Ability Index)/ AWMI (Arithmetic Working Memory Index)  -        8
 
 Summary
 ________________
@@ -191,11 +191,6 @@ FRI (Fluid Reasoning Index) -
 * FMA Strategy (Y1V11)
 * Chess Feat (Y1V11)
 * ESE Planning (Y1V11)
-
-RCI (Reading Comprehension Index)/ NVI (Non Verbal Index)/ QRI (Quantitative Reasoning Index)/ GAI (General Ability Index)/ AWMI (Arithmetic Working Memory Index)  -
-
-* Suzune is able to understand and analyze an exam and answer it with ease.
-* Suzune reads the rule manual for each exam quickly and finds loopholes to exploit and instructions that are not detailed.
 
 Summary
 Index

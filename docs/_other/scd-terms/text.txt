@@ -1,14 +1,18 @@
-WMI(Working Memory Index): The ability to actively retain, manipulate, and process information temporarily, with capacity typically limited to 4±1 chunks. Essential for complex cognitive tasks requiring mental manipulation of information.
+Prioritization: The ability to rank incoming information by importance and relevance to allocate cognitive resources effectively, requiring clear goals and the ability to dynamically adjust as circumstances change.
 
-PSI(Processing Speed Index): The speed and accuracy of basic cognitive operations including visual scanning, discrimination, and decision making under time pressure.
+Learning Ability: The capacity to acquire and absorb new knowledge, skills, and experiences efficiently and effectively, adapting to new situations and building upon existing foundations. A smart character exhibits a strong learning ability through rapid comprehension, asking insightful questions, and incorporating new insights into their mental framework.
 
-VCI(Verbal Comprehension Index): Crystallized intelligence including vocabulary knowledge, verbal reasoning, and acquired information from education and experience. Reflects the ability to access and apply stored verbal knowledge.
+Load Tolerance: The capacity to effectively sustain cognitive performance when processing large volumes of information or complex demands, maintaining accuracy and efficiency without performance degradation.
 
-VSI(Visual Spatial Index): The ability to perceive, analyze, and mentally manipulate visual and spatial information including mental rotation, spatial visualization, and understanding of spatial relationships. Important for navigation and understanding complex visual patterns.
+Neuroplasticity: The brain's natural ability to rewire itself over time, enabling long-term cognitive adaptability through learning, training, and new experiences. For characters, high neuroplasticity reflects sustained flexibility to grow skills and recover from mental setbacks across their lifespan.
 
-FRI(Fluid Reasoning Index): The ability to reason about novel problems, detect underlying conceptual patterns, and identify and apply rules. Reflects fluid intelligence involving solving unfamiliar problems independent of acquired knowledge.
+Attention Span: The capacity to concentrate on a task, maintain focus, and filter out distractions over an extended period.
 
-Full Scale IQ: The composite intelligence score derived from standardized cognitive assessments measuring working memory, processing speed, verbal comprehension, and visual-spatial ability, representing overall cognitive capability relative to the general population.
+Throughput: The maximum rate at which a character can accurately intake, process, and apply new information under time pressure, reflecting raw cognitive processing speed independent of depth of analysis.
+
+Memory: The system and processes involved in encoding, storing, processing, and retrieving information, experiences, knowledge, and skills over time.
+
+Cognition: The overarching ability to acquire, process, interpret, synthesize, and apply knowledge, skills, and information through basic processes, executive functions, and metacognition.
 
 EP(Emotional Perception): The ability to accurately perceive and identify emotions in others through facial expressions, body language, vocal tone, contextual cues, and reasoning.
 
@@ -62,18 +66,6 @@ Social Integration: The capacity to adapt one's behavior, communication style, a
 
 Social (Social Intelligence): The ability to understand, navigate, and influence social environments through comprehension of social structures, group dynamics, and interpersonal relationships.
 
-Control: Ability to maintain agency and direct action when facing adverse conditions.
-
-Reach: Ability to compartmentalize adversity and prevent it from degrading unrelated functions.
-
-Recovery: The speed and completeness with which an individual returns to baseline function after adverse events conclude.
-
-Ownership: Willingness and consistency in taking responsibility for resolving adversity rather than deflecting it.
-
-Endurance: Capacity to sustain effort and functionality across prolonged or repeated adversity.
-
-Adversity (Adversity Capacity): The ability to respond to adversity in an outcome-oriented manner through emotional regulation, cognitive flexibility, and behavioral adaptation.
-
 Visual: The ability to detect, process, and interpret visual information including feature detection, pattern recognition, spatial processing, and motion detection with precision, speed, and contextual awareness—translating raw sight into actionable intelligence.
 
 Auditory: The ability to isolate, analyze, and derive meaning from sounds—such as vocal tone shifts, background noise anomalies, and rhythmic patterns—including sound localization, pitch discrimination, and auditory scene analysis, filtering auditory noise to extract strategic signals.
@@ -95,6 +87,8 @@ Invariance: The ability to perceive the underlying truth or core identity of som
 Reframing: The ability to dynamically reinterpret perceived information by shifting mental frameworks through perspective-taking, cognitive flexibility, and creative thinking—such as viewing a 'crime scene' as a staged performance rather than what it appears to be.
 
 Perception: The process of interpreting, understanding, and making meaning of observed information through organization, interpretation, integration, and mental representation.
+
+Sensory: Combination of observation and perception.
 
 Classification: Grouping items based on shared traits, qualities, or predefined criteria to identify similarities and differences. Organizes complexity into clear, manageable categories.
 
@@ -234,22 +228,6 @@ Horizon: The maximum temporal or conceptual distance a character can project the
 
 Foresight: The ability to foresee future developments and prepare for them through pattern recognition, causal reasoning, scenario planning, and preparation.
 
-Prioritization: The ability to rank incoming information by importance and relevance to allocate cognitive resources effectively, requiring clear goals and the ability to dynamically adjust as circumstances change.
-
-Learning Ability: The capacity to acquire and absorb new knowledge, skills, and experiences efficiently and effectively, adapting to new situations and building upon existing foundations. A smart character exhibits a strong learning ability through rapid comprehension, asking insightful questions, and incorporating new insights into their mental framework.
-
-Load Tolerance: The capacity to effectively sustain cognitive performance when processing large volumes of information or complex demands, maintaining accuracy and efficiency without performance degradation.
-
-Neuroplasticity: The brain's natural ability to rewire itself over time, enabling long-term cognitive adaptability through learning, training, and new experiences. For characters, high neuroplasticity reflects sustained flexibility to grow skills and recover from mental setbacks across their lifespan.
-
-Attention Span: The capacity to concentrate on a task, maintain focus, and filter out distractions over an extended period.
-
-Throughput: The maximum rate at which a character can accurately intake, process, and apply new information under time pressure, reflecting raw cognitive processing speed independent of depth of analysis.
-
-Memory: The system and processes involved in encoding, storing, processing, and retrieving information, experiences, knowledge, and skills over time.
-
-Cognition: The overarching ability to acquire, process, interpret, synthesize, and apply knowledge, skills, and information through basic processes, executive functions, and metacognition.
-
 Psychoanalysis: The ability to systematically examine and evaluate mental processes, thought patterns, emotions, and behaviors through systematic observation, pattern identification, unconscious process analysis, and interpretation.
 
 Theory of Mind: Expertise in accurately interpreting thoughts, emotions, intentions, and beliefs in oneself and others through perspective-taking, false belief understanding, intentionality detection, emotion recognition, and desire understanding.
@@ -331,24 +309,6 @@ Bias Exploitation: Leveraging of predictable cognitive flaws or irrational think
 Abusing Insecurities: Deliberately exploiting an opponent's known weaknesses, fears, or vulnerabilities to undermine their confidence, morale, and decision-making ability, most effective when attacks target core insecurities.
 
 Mental Warfare: The ability to exert influence, manipulate, or control the thoughts, emotions, and actions of individuals or groups for strategic advantage through target analysis, message design, delivery, effect assessment, and adaptation.
-
-Peak Depth: The highest level of demonstrated mastery a character achieves in their strongest skill areas. It reflects how far above average expertise their best abilities reach when compared to domain specialists.
-
-Granular Control: The ability to precisely manipulate small details within a character's strongest domains that general practitioners cannot access. It requires deep expertise that enables conscious fine-tuning of subtle variables.
-
-Complexity Threshold: The maximum difficulty level of problems a character can solve within their strongest areas that non-specialists cannot address. It marks the upper boundary of challenge difficulty manageable through concentrated domain mastery.
-
-Higher Strengths: The concentration of a character's greatest capabilities in specific domains, measuring how exceptionally powerful their best skills are relative to normal expertise.
-
-Competency Floor: The minimum functional ability level a character maintains across all areas of operation. It ensures no exploitable critical gaps exist in their overall skill coverage.
-
-Blind Spot Scarcity: The rarity of areas where a character possesses absolutely no knowledge or capability. It reduces vulnerability to challenges falling completely outside their experience.
-
-Transfer Capacity: The ability to apply principles learned in familiar domains to solve problems in entirely unfamiliar contexts. It requires recognizing deep structural patterns across different situations and mapping known solutions onto new challenges.
-
-Less Weaknesses: The absence of critical gaps or total incompetencies across a character's overall skill set, measuring how rarely a character encounters situations where they have zero functional ability.
-
-Distribution: The distribution of a character's capabilities across domains and depths, ranging from narrow specialization to broad versatility.
 
 Proxies: Directing intermediary agents to act on one's behalf while maintaining authority over their tasks, coordinating delegated operations without direct personal involvement. It includes direct proxies, indirect proxies, and chain proxies, and is most effective when agents are carefully selected, instructions are clear, and monitoring systems are in place.
 
@@ -594,82 +554,6 @@ Process: The orchestration of tactics and strategies across the plan’s timelin
 
 Planning: A flexible blueprint that compiles multiple strategies and tactics centered around clear goals, involving predetermined steps with contingencies for foreseeable circumstances.
 
-Mental Fortitude: The psychological strength and resilience to face and overcome challenges, maintain composure under pressure, and persist in the face of adversity.
-
-Impulse Control: Resisting immediate strong urges, delaying gratification, and making thoughtful decisions rather than acting on momentary impulses.
-
-Inscrutability: The deliberate cultivation of unpredictability, ambiguity, or emotional opacity to conceal one's true intentions, vulnerabilities, or thought processes from others, thereby reducing susceptibility to manipulation or exploitation.
-
-Autonomy: The inherent capacity to govern one's own thoughts, decisions, and actions according to personal values and principles, free from undue external coercion or undue influence from others' expectations.
-
-Clarity: The active maintenance of cognitive, emotional, and communicative transparency to establish firm boundaries, counteract manipulation, and neutralize external pressure, ensuring that openness and directness function as defensive shields rather than vulnerabilities.
-
-Resistance: The ability to resist, counteract, or push back against perceived threats, demands, or changes through mental fortitude, impulse control, inscrutability, autonomy, and clarity that infringe upon their autonomy, values, or sense of self.
-
-Constraints: The inherent or imposed constraints that restrict a character’s ability to execute a feat consistently or optimally. These define the boundaries within which their demonstrated skills must operate.
-
-Opposition: The active resistance or countermeasures characters face when attempting feats, which influence the credibility of their actions. This establishes a baseline of challenge severity for comparative evaluation.
-
-Complexity: The degree of intricacy involved in executing a feat, determined by required coordination, knowledge, and adaptation, with higher complexity indicating greater cognitive or operational demand.
-
-Efficiency: The ratio of output to input, measuring how little effort is wasted to achieve results and focusing on optimizing performance with minimal unnecessary effort.
-
-Consistency: The statistical reliability with which a character can reproduce a demonstrated ability at the same performance level when executed repeatedly across varying contexts, conditions, and opposition levels.
-
-Flexibility Demand: The extent to which a feat requires dynamic adjustments to external variables, testing a character’s situational adaptability. This distinguishes rigidly rehearsed actions from spontaneous ingenuity.
-
-Contextual Adversity: The environmental, social, or logistical pressures that degrade a feat’s feasibility, requiring extra effort or superior skill to overcome. This highlights resilience under disadvantageous conditions.
-
-Effectiveness: The definitive success of a feat in fulfilling its intended purpose, disregarding extraneous effort or minor setbacks and prioritizing functional victory over stylistic execution.
-
-Framework: A structured method to assess a character's demonstrated abilities through constraints, opposition, complexity, efficiency, consistency, flexibility demand, contextual adversity, and effectiveness, contextualizing their actions within measurable criteria.
-
-Fixed: The scenario operates under unchangeable rules, boundaries, or conditions, requiring adaptation within a rigid framework. Success depends on proficiency within static constraints rather than altering them.
-
-Non-Fixed: The scenario is fluid, with ever-shifting rules or dynamics, demanding continuous re-evaluation and realignment of strategies. Success hinges on dynamic responsiveness beyond preset constraints.
-
-Baseline: The stability or volatility of a scenario’s fundamental rules, boundaries, or conditions. Measures whether the framework is a canvas (shaped by the character) or a box (immovable from the outset).
-
-Linear: The scenario unfolds in a straight progression, with cause-and-effect sequences that are predictable and minimally branching. Mastery requires precision in single-path optimization rather than multilateral analysis.
-
-Multilayered: The scenario requires navigating multiple overlapping cause-effect chains, often with non-obvious interactions. Mastery depends on simultaneous comprehension of nested complexities.
-
-Dimensionality: The scope or layers of reality a character must engage with—whether the scenario operates on a single plane of existence or across multiple interconnected dimensions (physical, temporal, conceptual, metaphysical).
-
-Tangible: The scenario is governed by physically constrained, verifiable mechanics, where actions are measured empirically. Mastery requires direct engagement with material systems.
-
-Abstract: The scenario revolves around intangible, conceptual, or hypothetical constructs, where reality is subjective. Mastery requires indirect engagement with metaphysical systems.
-
-Approach: The angle or method a character uses to engage with a scenario—whether they confront it head-on, circumvent it, infiltrate it, or reshape it from within.
-
-Direct Warfare: Conflicts are explicitly combative, involving overt confrontation between agents with relatively transparent objectives. Mastery relies on superior tactics in face-to-face competition.
-
-Indirect Warfare: Conflicts operate through hidden, relational, or systemic forces, where adversaries may not directly interact. Mastery depends on manipulating unseen leverage points.
-
-Engagement: The nature of interaction with forces in the scenario (conflict/cooperation, direct/indirect). Divides scenarios based on whether they highlight frontal competition or systemic manipulation.
-
-Singular: The scenario is isolated, affecting only individual agents or sharply demarcated systems. Mastery requires optimizing for a constrained niche without broader externalities.
-
-Collective: The scenario spans interconnected agents, systems, or social/institutional networks. Mastery requires horizontal influence to cascade effects across multiple nodes.
-
-Reach: The scale of impact determining whether the scenario allows isolated or consequential effects. Defines if influence radiates to a single node or a cascade of systems.
-
-Concentrated: The scenario’s critical elements are centralized in a single locus, allowing direct engagement to seize control. Mastery requires monopolizing a high-leverage point.
-
-Distributed: The scenario’s key elements are dispersed across disconnected nodes, necessitating asymmetric engagement. Mastery requires parallel access to subsystems for isolated interventions.
-
-Layout: The architecture of critical elements within the scenario (centralized or fragmented). Establishes whether control requires holding one throne or ten battlegrounds.
-
-Reactive: The scenario provides minimal prior notice, requiring immediate adaptation to emergent threats. Mastery depends on instinctive adjustments with limited foresight.
-
-Proactive: The scenario allows deliberate preparation, enabling preemptive structuring of defenses/resources. Mastery depends on preemptive planning to shape outcomes.
-
-Prep Window: The advance time granted to prepare for scenario challenges (reaction vs. preparation). Quantifies whether characters must stitch wounds mid-fall or build a net beforehand.
-
-Multi Agent: The degree of difficulty involved in managing scenarios with multiple independent actors, each with their own distinct goals. It measures how hard it is to coordinate with or outmaneuver many parties at once.
-
-Scenario: The ability to analyze, adapt, and execute across varied operational frameworks through assessment across seven spectrum dimensions: Baseline, Dimensionality, Approach, Engagement, Reach, Layout, and Prep Window.
-
 Field Dynamic: A character's innate or cultivated advantage in specific domains of knowledge, expertise, or environments determining how their specialized mastery amplifies or diminishes their effectiveness against opponents in contextually relevant scenarios.
 
 Tempo Control: The degree to which a character dictates the rhythm, timing, and initiative of the engagement, forcing the opponent into reactive patterns rather than proactive execution.
@@ -683,12 +567,14 @@ Methodological Dynamic: The alignment or opposition of characters’ strategic m
 Psychological Dynamic: The compatibility or dissonance between characters’ psychological profiles, communication styles, and decision-making habits determining how effectively they can predict, manipulate, or destabilize one another in strategic interactions.
 
 Matchup: The dynamic interplay between competing characters' intelligence traits, skills, and situational factors that determines their relative advantage in a confrontation or strategic engagement—accounting for cognitive styles, adaptability, resource utilization, and contextual pressures.
-WMI:
-PSI:
-VCI:
-VSI:
-FRI:
-Full Scale IQ:
+Prioritization:
+Learning Ability:
+Load Tolerance:
+Neuroplasticity:
+Attention Span:
+Throughput:
+Memory:
+Cognition:
 
 EP:
 EU:
@@ -718,25 +604,18 @@ Assimilation Architecture:
 Social Integration:
 Social:
 
-Control:
-Reach:
-Recovery:
-Ownership:
-Endurance:
-Adversity:
-
 Visual:
 Auditory:
 Standard:
 Multisensory:
 Proxyreceptive:
 Observation:
-
 Rhythm:
 Resolution:
 Invariance:
 Reframing:
 Perception:
+Sensory:
 
 Classification:
 Deconstruction:
@@ -814,15 +693,6 @@ Butterfly:
 Horizon:
 Foresight:
 
-Prioritization:
-Learning Ability:
-Load Tolerance:
-Neuroplasticity:
-Attention Span:
-Throughput:
-Memory:
-Cognition:
-
 Psychoanalysis:
 Theory of Mind:
 Attribution Accuracy:
@@ -867,16 +737,6 @@ Reinforcements:
 Bias Exploitation:
 Abusing Insecurities:
 Mental Warfare:
-
-Peak Depth:
-Granular Control:
-Complexity Threshold:
-Higher Strengths:
-Competency Floor:
-Blind Spot Scarcity:
-Transfer Capacity:
-Less Weaknesses:
-Distribution:
 
 Proxies:
 Destabilization:
@@ -1013,47 +873,6 @@ Endgame:
 Process:
 Planning:
 
-Mental Fortitude:
-Impulse Control:
-Inscrutability:
-Autonomy:
-Clarity:
-Resistance:
-
-Constraints:
-Opposition:
-Complexity:
-Efficiency:
-Consistency:
-Flexibility Demand:
-Contextual Adversity:
-Effectiveness:
-Framework:
-
-Fixed:
-Non-Fixed:
-Baseline:
-Linear:
-Multilayered:
-Dimensionality:
-Tangible:
-Abstract:
-Approach:
-Direct Warfare:
-Indirect Warfare:
-Engagement:
-Singular:
-Collective:
-Reach:
-Concentrated:
-Distributed:
-Layout:
-Reactive:
-Proactive:
-Prep Window:
-Multi Agent:
-Scenario:
-
 Field Dynamic:
 Tempo Control:
 Nash Equilibrium:
@@ -1061,17 +880,13 @@ Information Asymmetry:
 Methodological Dynamic:
 Psychological Dynamic:
 Matchup:
-Full Scale IQ: The composite intelligence score derived from standardized cognitive assessments measuring working memory, processing speed, verbal comprehension, and visual-spatial ability, representing overall cognitive capability relative to the general population.
+Cognition: The overarching ability to acquire, process, interpret, synthesize, and apply knowledge, skills, and information through basic processes, executive functions, and metacognition.
 
 Emotional Intelligence: The ability to perceive, understand, manage, and use emotions in oneself and others to accomplish goals.
 
 Social Intelligence: The ability to understand, navigate, and influence social environments through comprehension of social structures, group dynamics, and interpersonal relationships.
 
-Adversity Capacity: The ability to respond to adversity in an outcome-oriented manner through emotional regulation, cognitive flexibility, and behavioral adaptation.
-
-Observation: The process of perceiving, noticing, and taking in information from the environment through selective, sustained, and divided attention while filtering out irrelevant information.
-
-Perception: The process of interpreting, understanding, and making meaning of observed information through organization, interpretation, integration, and mental representation.
+Sensory: Combination of observation and perception.
 
 Analysis: The process of breaking down complex information, data, or situations into smaller, more manageable parts through classification, comparison, causes/effects, and evaluation to understand components and draw conclusions.
 
@@ -1087,8 +902,6 @@ Tactics: The ability to execute specific actions that gain immediate advantages 
 
 Foresight: The ability to foresee future developments and prepare for them through pattern recognition, causal reasoning, scenario planning, and preparation.
 
-Cognition: The overarching ability to acquire, process, interpret, synthesize, and apply knowledge, skills, and information through basic processes, executive functions, and metacognition.
-
 Psychology: The in-depth understanding of the mind, behaviors, thoughts, feelings, and social interactions through cognitive, emotional, behavioral, and social understanding.
 
 Counteraction: The ability to identify, predict, and respond effectively to opponents through opponent identification, prediction, response planning, rapid execution, and adaptation.
@@ -1096,8 +909,6 @@ Counteraction: The ability to identify, predict, and respond effectively to oppo
 Field Crafting: The set of abilities, knowledge, and talents directly related to performance or survival in an environment or situation through environmental assessment, resource identification, adaptation planning, tool creation, and environmental manipulation
 
 Mental Warfare: The ability to exert influence, manipulate, or control the thoughts, emotions, and actions of individuals or groups for strategic advantage through target analysis, message design, delivery, effect assessment, and adaptation.
-
-Distribution: The distribution of a character's capabilities across domains and depths, ranging from narrow specialization (deep expertise in few areas) to broad versatility (functional competence across many areas). It measures how a character's expertise profile matches the demands of different scenarios and opponents.
 
 Subversion: Covertly weakening or destabilizing systems through infiltration, corruption, destabilization, loyalty subversion, and foundation erosion by targeting core foundations. It favors indirect manipulation over direct opposition to erode functionality gradually, and is most effective when operations are covert and target critical foundations.
 
@@ -1125,19 +936,11 @@ Strategy: The active implementation of multiple tactics systematically to work t
 
 Planning: A flexible blueprint that compiles multiple strategies and tactics centered around clear goals, involving predetermined steps with contingencies for foreseeable circumstances.
 
-Resistance: The ability to resist, counteract, or push back against perceived threats, demands, or changes through mental fortitude, impulse control, inscrutability, autonomy, and clarity that infringe upon their autonomy, values, or sense of self.
-
-Framework: A structured method to assess a character's demonstrated abilities through constraints, opposition, complexity, efficiency, consistency, flexibility demand, contextual adversity, and effectiveness, contextualizing their actions within measurable criteria.
-
-Scenario Proficiency: The ability to analyze, adapt, and execute across varied operational frameworks through assessment across seven spectrum dimensions: Baseline, Dimensionality, Approach, Engagement, Reach, Layout, and Prep Window.
-
 Matchup: The dynamic interplay between competing characters' intelligence traits, skills, and situational factors that determines their relative advantage in a confrontation or strategic engagement—accounting for cognitive styles, adaptability, resource utilization, and contextual pressures.
-Full Scale IQ:
+Cognition:
 Emotional:
 Social:
-Adversity:
-Observation:
-Perception:
+Sensory:
 Analysis:
 Intelligence:
 Manipulation:
@@ -1145,12 +948,10 @@ Deception:
 Unpredictability:
 Tactics:
 Foresight:
-Cognition:
 Psychology:
 Counteraction:
 Field Crafting:
 Mental Warfare:
-Distribution:
 Subversion:
 Mentality:
 Insight:
@@ -1164,7 +965,4 @@ Leadership:
 Prevention:
 Strategy:
 Planning:
-Resistance:
-Framework:
-Scenario:
 Matchup:

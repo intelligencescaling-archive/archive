@@ -5,7 +5,10 @@ category: doc
 title: Senku Ishigami Scheming
 alt_titles:
 - Senku Ishigami's Scheming
-authors: []
+authors:
+- name: ghs
+  id: ghs
+  source: doc-text
 series:
 - dr-stone
 characters:
@@ -21,18 +24,18 @@ parts:
     google_id: 1ttB0_38Ww3HFzSq6GU94E04WOHC58Vfb5htPHpLkRyY
   capture:
     status: complete
-    date: '2026-11-15'
+    date: '2026-12-01'
     pages: 10
-    words: 3886
+    words: 3888
     files:
     - format: pdf
       name: document.pdf
-      bytes: 2367992
-      sha256: 1282fac6d48197eccd6b201fe866012cfc4576287e7be9eb74202440e7e66820
+      bytes: 2368784
+      sha256: b7be4cd85fc8c5cf8b1cebf71880d026448fb779ab97b8ae8f3535c12046eadf
     - format: docx
       name: document.docx
-      bytes: 2879381
-      sha256: 6b914fbac889547c17655c4627056885f1bb554670aba6211e906dd76033248a
+      bytes: 2879387
+      sha256: 791b8d542acf1d64e80081794b6a6620bd0211eeabf69cebd11106712fee38f6
     text:
       file: text.txt
       method: google-export
@@ -47,5 +50,4 @@ added: '2026-11-15'
 review:
   status: auto
   check:
-  - authors
   - characters

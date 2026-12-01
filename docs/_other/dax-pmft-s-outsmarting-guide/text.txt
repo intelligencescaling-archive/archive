@@ -83,7 +83,7 @@ For this task, I have compiled a set of Scaling Parameters to facilitate my eval
 
 3. Multipliers:
 
-- Category Multipliers = The enhancing factor (e.g., 1.0x, 1.5x) assigned to specific categories, inherently modified by the Determinant Parameters. There is no rigid ruleset of how the multipliers are affected by the previous parameters, it is entirely left up to the scaler’s judgement.
+- Category Multipliers = The enhancing factor (e.g., 1.0x, 1.5x) assigned to specific categories, inherently modified by the Determinant Parameters. The ruleset of Category Multipliers is further explained in the distribution.
 
 - Matchup Advantage = The countering factor where one character's specific arsenal facilitates victory and serves as a potential winning condition.
 
@@ -117,6 +117,9 @@ Extreme Diff - Character A’s victory would be no guarantee, this represents th
 
 Could Go Either Way - Represents a 50/50 matchup. In this case the matchup is too close to declare an overall winner. Neither character’s full effort would be enough to guarantee victory against the other without some kind of additional circumstances. One character ever so slightly underestimating the other for example may be the difference between victory and defeat.
 
+Personal stance on the factor of ontology within diegetic outsmarting:
+I believe that Fictional Outsmarting is evaluated strictly as the contextual act of outwitting or overcoming an adversary through the superior application of mental abilities presented by diegetics. However diegetic standing cannot perturb the definition of outsmarting or the principles established to evaluate fiction itself. As such, the concept of outsmarting is a substrate neutral metric that fundamentally supersedes ontological hierarchy to focus on its own made metrics.
+
 ___________________________________________________________________
 
 Ability Distribution
@@ -125,16 +128,18 @@ Representing the source of all compositions presented below.
 (1.0x Multiplier) - Multiplier established in outsmarting structure.
 * - Optional Subcategories - Used only in presence of respective feats.
 
+Conceptual overlap between categories is inherent and unavoidable, as cognition operates as an integrated network rather than isolated compartments. Categories are separated to evaluate distinct applications and lenses of a feat rather than to force mutually exclusive silos.
+
 Structure:
 Category
 Subcategory -
 
-(Wechler’s Adult Intelligence Scale 5 - General Factor - [IQ])
+(Wechsler’s Adult Intelligence Scale 5 - General Factor - [IQ])
 (1.0x Multiplier)
 Full Scale Intelligence Quotient
 Or known as “FSIQ”, is an intelligence Scaling concept stemming from the General Factor Theory of Intelligence, which is used in psychometrics to determine how intelligent an individual is.
-The standard that is used from General Factor theory into a practical quantification, is done through a specific IQ test, these lay out the proper assignments and criteria of evaluation done while respecting g theory. Examples include the Stanford Binet and the Wechler’s Scaling tests, both coming in various models which improve as time passes.
-The standard IQ test used for scaling is the one by Wechler, specifically WAIS-V (featuring 5 primary indexes in the form of WMI, PSI, VSI, FRI, VCI). While only some subtests of various indexes are FSIQ determinants, SCD prefers a more expansive view of ability that is not burdened by realistic constraints during testing.
+The standard that is used from General Factor theory into a practical quantification, is done through a specific IQ test, these lay out the proper assignments and criteria of evaluation done while respecting g theory. Examples include the Stanford Binet and the Wechsler’s Scaling tests, both coming in various models which improve as time passes.
+The standard IQ test used for scaling is the one by Wechsler, specifically WAIS-V (featuring 5 primary indexes in the form of WMI, PSI, VSI, FRI, VCI). While only some subtests of various indexes are FSIQ determinants, SCD prefers a more expansive view of ability that is not burdened by realistic constraints during testing.
 
 Working Memory Index
 WMI measures one’s ability to take in, retain, and recall pieces of information. Working memory is a mental control process characterized as a system which can actively retain quantities of information for a short period of time. New information in working memory is temporary. It is either encoded into long-term memory, or it decays or is replaced. Information in working memory has a short duration of around 20+ seconds unless we rehearse it or attend to it.
@@ -259,6 +264,8 @@ Resolution - Measures the precision and acuity with which an individual distingu
 Invariance - Measures the capacity to consistently identify concepts despite distortions in orientation, scale, or context. Examples include recognizing heavily obscured variables and maintaining a stable model of a rapidly shifting target. This prevents cognitive deception by illusions or alterations.
 Synthesis -  Measures the ability to merge information fragments into a cohesive mental picture without the use of H-O reasoning. Examples include assembling clues into a complete sequence and integrating distinct sensory inputs simultaneously.
 Reframing - Measures the flexibility to deliberately alter a perceptual lens and interpret data from a completely novel angle. An example is inverting the perceived context of a threat to uncover an advantage.
+
+(*) - In the 16 Row and 24 Row Distribution, Perception and Observation are measured in a single category named Sensory.
 
 _________________________________________________________________________
 
@@ -388,127 +395,244 @@ _________________________________________________________________________
 
 (1.4x Multiplier)
 Tactics
-Tactics are the implementation of a single set of coordinated and closely linked actions directed toward a specific, immediate goal. It dictates how effectively an individual can execute localized schemes and operational maneuvers to secure a designated objective.
-Potency -
-Synergy -
-Management -
-_________________________________________________________________________
+Tactics are the implementation of a single set of coordinated and closely linked actions directed toward an immediate goal. It dictates how effectively an individual can execute shorter schemes and operational components.
+Potency - Measures the capacity to maximize the direct impact and efficacy of tactics. Examples include executing a maneuver with such precision that it instantly overwhelms a target's defenses, or implementing a targeted action that secures an objective regardless of external variables.
+Synergy - Measures the capacity to implement a specific tactic so that it interlocks with other distinct tactics within a broader structure, be it plan or strategy. Examples include executing a maneuver that naturally establishes the conditions for a secondary trap, or designing an action whose resolution inherently bridges the gap to the next sequence of tactics.
+Management - Measures the capacity to control the operational flow of a maneuver while it is being actively executed. An example includes adjusting the active variables of a sequence to maintain constant pressure on a target. _________________________________________________________________________
 
 (1.3x Multiplier)
-Composition
-Info Gathering -
-Pacecraft -
-Transitioning -
-Multitasking -
-Formulation -
+Field Skills
+Field Skills function as a collection of foundational qualities that support operations. It dictates how effectively an individual manages the internal mechanics, pace, and structural transitions required to hold a complex scheme together.
+Info Gathering - Measures the capacity to acquire and assimilate necessary intelligence from a given environment or target. An example includes tracking a relevant agent, then using cold reading to extract information.
+Pacecraft - Measures the capacity to control the rhythm of operational engagements to dictate how events unfold. An example includes accelerating a sequence of actions to cause cognitive load in an adversary.
+Transitioning - Measures the capacity to shift between separate phases, tactics, or full schemes without broader goal alterations or losing momentum.
+Multitasking - Measures the capacity to simultaneously manage and execute multiple operational sequences. An example includes managing several schemes through linked tactics that have relevance to multiple objectives..
+Formulation - Measures the context relevant speed to synthesize info and resources into active implementations. Examples include implementing a layered trap using only immediate variables stumbled upon in minutes.
 _________________________________________________________________________
 
 (1.3x Multiplier)
 Counteraction
-Trap Evasion -
-Improvising -
-Shielding -
-Responsiveness -
-Capitalization -
+Counteraction measures the capacity to implement reactionary actions against adversary scheming that aims to serve as adaptation or counterattack. It dictates how effectively an individual can navigate, endure, and exploit novel variables with no room for adjustment.
+Trap Evasion - Measures the capacity to identify and bypass enemy hazards or adversarial setups. Trap Evasion is scaled based on factors like the difficulty of seeing through the trap, difficulty of bypassing the trap and the sheer cost of resources to avoid the trap by how the character performed.
+Improvising - Measures the capacity to synthesize immediate solutions without prior preparation, under constraints and when established frameworks collapse. An example includes generating a coherent countertactic on the spot.
+Shielding - Measures the capacity to actively deploy reactive offensive measures to insulate variables from interference. An example includes deploying a secondary deceptive framework to protect an intelligence stream from being compromised.
+Responsiveness - Measures the capacity to react to sudden shifts in active variables with optimal timing and precision. An example includes instantly calibrating a position to scheme the moment an adversarial mechanism activates.
+Capitalization - Measures the capacity to exploit the openings or momentum generated by an external action and convert it into an advantage. An example includes utilizing an opponent's lack of coverage to compromise their defense.
+
 _________________________________________________________________________
 
 (1.5x Multiplier)
 Strategy
 Strategy measures the implementation of multiple coordinated sets of actions unified under a coherent set of logic to achieve an objective. Strategy is the active deployment that links disparate tactics to a desired outcome.
 The borders of a single strategy are defined by two parameters: primary objective consistency and logical coherence (the central mechanism and assumptions connecting the actions to the outcome remain intact). Adjusting specific methods represents a shift in tactics within the same strategy, however, if the core approach used to pursue the goal fundamentally changes, the original strategy ends.
-Logistics - Measures the capacity to coordinate the supply, movement, and sustainment of resources across multiple tactical fronts. Examples include maintaining a continuous flow of assets to support prolonged operations, and positioning necessary tools in advance so sequential tactical phases can execute without delay.
-Building -
-Fortitude -
-Flexibility -
-Forecasting -
-Balancing -
+Logistics - Measures the capacity to orchestrate and synchronize multiple tactical sets as efficiently as possible to the objective. An example includes managing the flow of a deployment to ensure distinct maneuvers execute in sequence.
+Building -  Measures the capacity to construct operational advantages and consolidate control over the lifespan of a deployment. Examples include incrementally accumulating leverage across tactical phases or establishing networks that restrict an adversary's options in the long term.
+Fortitude - Measures the capacity to maximize the success rate and reliability of a strategic framework when the context permits it. Examples include crafting a sequence of actions with such high internal validity that its resolution is virtually guaranteed or minimizing a scheme's reliance on unpredictable factors to ensure consistent outcomes.
+Flexibility - Measures the capacity to construct components that permit adaptation to agents without breaking, alongside the active ability to alter executions while preserving the coherence of the scheme. An example includes successfully adjusting the sequence of actions in response to a shifting environment without abandoning the primary objective.
+Forecasting - Measures the capacity to utilize the active execution of a strategy to project and control future variables. Examples include implementing initial tactical phases that inherently map out a system's subsequent responses or using the structure of the strategy to force future conditions that make a system easier to predict.
+Balancing - Measures the capacity to contextually adjust the structural complexity and efficiency of a strategy based on situational demands. Examples include stripping a scheme down to its most efficient components to eliminate unnecessary risk or deliberately elevating a strategy's complexity factors to control layered systems.
 _________________________________________________________________________
 
 (1.5x Multiplier)
 Planning
-Structure -
-Intricacies -
-Coverage -
-Acclimation -
-Versatility -
-Applicability -
+Planning represents the conceptual formation of a scheme and its structural preparation prior to its active execution. It dictates how effectively an individual can organize and formulate a comprehensive operation to bridge the gap between a current baseline and a designated objective.
+Aim - Measures the capacity to conceptualize and target objectives by anchoring them within a feasible preparatory process. An example includes successfully calculating the exact conditions required to make a seemingly unreachable goal. A goal having an unfeasible process represents a demerit in Planning Aim, such as actioned goals that can be considered far fetched from the start.
+Structure - Measures the capacity to design and execute a coherent and applicable preparation process to the selected goal, driven by efficient internal mechanisms. Examples include constructing a plan where every component seamlessly triggers the next without resource waste or ensuring that a model will translate flawlessly into practical execution.
+Intricacies - Measures the capacity to weave mechanisms into a plan in strict proportion to the objective's demands. Describes the complexity factor, with variable entries and layering per entry. Examples include managing a massive volume of tactics and strategies within a single plan or establishing multiple layers for each individual variable to secure a complex goal.
+Coverage - Measures the capacity to account for and mitigate external variables that possess the potential to perturb the preparation process. Examples include integrating specific countermeasures into the preparation to protect the scheme from risks or mapping out all potential disruptions to ensure control over volatile elements.
+Acclimation - Measures the capacity to leave room for adaptation factors directly into a plan's foundation to facilitate fluctuations in execution. Examples include designing a plan with components that can be altered prior to execution or building sufficient leeway into the framework so it remains stable even if parts of the initial structure falters.
+Versatility - Measures the capacity to craft diverse types of processes across different contexts or environments. A character with high versatility is able to calibrate any approaches of preparation to fit various goals and positions, depending on the context.
 _________________________________________________________________________
 
 (1.3x Multiplier)
 Architecture
-Fluency -
-Operational Fit -
-Macroleverage -
-Microleverage -
-Interoperability -
-Resourcefulness -
+Architecture measures the capacity of one’s scheming to operate within constructs or structures and efficiently exploit systems. It dictates how effectively an individual can integrate resources, exploit rules and design frameworks using the environment to support their objectives.
+Fluency - Measures the capacity to comprehend and internalize the rules, logic, and limitations of established complex systems. Examples include mapping the hierarchical power dynamics of an organization without exposure or identifying loopholes within an economically tied system that allows one to capitalize.
+Operational Fit - Measures the capacity to align a scheme or active operation into the parameters and constraints of a preexisting system. An example includes calibrating a string of deception to perturb an adversary’s created system in a way that allows the acting agent to take over.
+Scalability - Measures the capacity to expand or contract a systemic framework dynamically without compromising its foundational structural integrity. It consists of exploiting systemic connections to other fields that allow certain forms of leverage performed at certain scales of influence to impact other spaces that have no direct access. Examples include doing a series of actions on a local scale that trigger a domino effect which affect outcomes on a macro scale, or implementing a tactic in an elevated position that is so precise that it can affect a tiny outcome on a localized scale it would normally have no direct access to.
+Optimization - Measures the capacity to continuously refine a system's constructs to maximize operational output while minimizing steps taken and friction. Examples include restructuring a communication network to eliminate redundancies or altering a procedural chain of schemes to accelerate outcomes while reducing the number of implementations.
+Resourcefulness - Measures the capacity to construct and sustain functional systems using severely limited assets. An example includes establishing an operational field that impacts the system it operates into using only mundane variables.
+
 _________________________________________________________________________
+
 (1.2x Multiplier)
 Prevention
-Contingencies -
-Foundation -
-Filtering -
-Positioning -
-Safeguarding -
+Prevention represents the implementation of defensive and preemptive measures designed to protect assets and structural integrity from external threats. It dictates how effectively an individual can secure their baseline against targeted disruptions and the volatility of the environment.
+Contingencies - Measures the capacity to establish secondary operational protocols that activate upon the compromise of primary systems. An example includes preparing an auto winning condition in the case of the most beneficial outcome being disrupted.
+Foundation - Measures the capacity to establish a resilient operational position that allows an individual to scheme without exposing themselves to inherent risk from the start. An example includes getting rid of all possible dangers prior to an operation that could allow them to become hazardous.
+Filtering - Measures the capacity to monitor and regulate information strings and agents to prevent deception, sabotage or noise from penetrating the operational core. Examples include implementing means to verify information sources and preventing information leaks from controlled proxies through various means.
+Positioning - Measures the capacity to secure contextual placement that inherently minimizes exposure to hazards and systemic risks. Examples include organizing conflicting assets in a dispersed formation to prevent errors from tainting the entire operation or remaining strictly outside the operational reach of hostile variables while maintaining info superiority.
+Safeguarding - Measures the capacity to directly protect proxies, information or resources from external compromise. An example includes utilizing decoys to draw hostile attention away from main vulnerabilities.
 _________________________________________________________________________
+
 (1.3x Multiplier)
 Adaptability
-Input -
-Output -
+Adaptability measures the individual capacity to recalibrate cognition and behavioral responses when confronted with novel or volatile variables. It dictates how efficiently an individual can shift their internal processes and external methods to maintain efficacy, independent of any prior operational preparation.
+Input - Measures the capacity to assimilate novel or contradictory information and recontextualize them cognitively without any form of dissonance. Examples include instantly discarding an assumption the moment new intelligence renders it obsolete or integrating rapidly switching factors into a functional mental model that the individual can calculate on.
+Output - Measures the capacity to recalibrate scheming, interpersonal contact or responses to align with an entirely newly established baseline. An example includes executing an altered sequence of actions on the fly to navigate an unforeseen barrier.
 _________________________________________________________________________
+
 (1.5x Multiplier)
 Judgment
-Decisions -
-Awareness -
-Intuition -
-Metacognition -
-Modality -
+Judgment represents the cognitive capacity to accurately evaluate variables, regulate mentalization and select the optimal course of action. It dictates how effectively an individual navigates environments through internal deliberation, context reading and decision making.
+Decisions - Measures the capacity to make evaluations based on context and select the most optimal course of action to achieve a desired outcome.
+Awareness - Measures the capacity to maintain constant contextual vigilance and keep cognitive defenses active across all possible circumstances.
+Intuition - Measures the capacity to synthesize information into immediate conclusions without deliberate conscious reasoning.
+Metacognition - Measures the capacity to monitor, evaluate, and regulate one's own cognitive processes. An example includes identifying and correcting a logical error before it influences an active decision.
+Modality - Measures the capacity to apply the specific methodical approach that best aligns with the immediate contextual demands. Examples include shifting from a rigid approach to a lateral thinking driven method when confronting chaotic variables.
 _________________________________________________________________________
+
 (1.1x Multiplier)
 Resistances
-Mentality -
-Autonomy -
-Clarity -
-Inscrutability -
+Resistances represent the internal psychological and cognitive barriers that protect an individual's mental framework from psychological warfare. It dictates how effectively an individual can withstand manipulation, obscure their internal state, and maintain coherence under pressure or behavioral profiling.
+Mentality - Measures the capacity to leverage inherent behavioral traits and psychological dispositions to facilitate outsmarting prowess. An example includes utilizing neuroticism to maintain extra vigilance in the position of a spy.
+Autonomy - Measures the capacity to maintain control and reject direct or indirect attempts at psychological manipulation. Examples include identifying and nullifying an emotional inducement designed to force a specific decision or recognizing when internal desires or biases are being weaponized by an external source.
+Clarity - Measures the capacity to preserve mental coherence and grounding when subjected to cognitive dissonance or overwhelming psychological stress. An example includes advancing inferences despite being fed contradictory intelligence.
+Inscrutability - Measures the capacity to obscure thoughts, behavioral cues and emotional states from psychological profiling. Examples include projecting a controlled external emotional state to ruin an opponent's attempt to read microexpressions or deliberately feeding inconsistent behavioral info to tamper an adversary's Theory of Mind models.
 _________________________________________________________________________
 
 Ancillary Quantificators:
 
 Framework
-Opposition -
-Complexity -
-Friction -
-Constraints -
-Efficiency -
-Effectiveness -
+Framework evaluates the qualitative weight of a specific argument in a specific category. Because Outsmarting spans highly distinct domains, this framework does not apply all pillars equally to every action. Instead, the analyst must assess the relevancy of each pillar based on the category being scaled.
+All framework arguments are judged according to respective results on a relative scale. Arguing a character had very high opposition when they were crushed doesn’t inherently mean they can handle high opposition, since they were outclassed.
+Opposition - Measures the cognitive, psychological, or systemic resistance of the target. A feat’s value argumentatively scales higher if executed against an adversary with high perceptual or strategic capabilities.
+(Primary anchor for: Deception, Subversion, Manipulation, Resistances).
+Complexity - Measures the interdependency and sheer load of the feat. Evaluated by various branches of complexity. Structural Complexity oversees the number of active variables, layers per variable, and the operational precision required to keep the scheme from collapsing. Multi-Agent Complexity is a multiplier coming from the difficulty of synchronizing or outmaneuvering multiple independent and intelligent actors whose autonomous decisions continuously alter the system. Meta-System Complexity is a goal dependent multiplier derived from the technical self imposed requirements to achieve the winning condition.
+(Primary anchor for: Planning, Architecture, Foresight).
+Friction - Measures the environmental pressure actively working against the character. This includes time constraints, physical degradation, sensory deprivation, or chaotic noise tampering reasoning.
+(Primary anchor for: Adaptability, Counteraction, Field Skills).
+Constraints - Measures the systemic limitations the character operated under. A feat performed with severe material deficits, restricted information, or self-imposed rules scales higher.
+(Primary anchor for: Architecture, Unpredictability).
+Efficiency - Measures the ratio of energy or number of actions spent versus the result, according to Occam's Razor. Optimal efficiency utilizes the exact minimum variables required to bypass the opposition. Unnecessary complexity or bloat represents a demerit in efficiency.
+(Primary anchor for: Strategy, Insight).
+Effectiveness - Measures the contextual payload of the result. A scheme that fundamentally destroys an adversary scales higher than a temporary victory.
+(Primary anchor for: Determinant Outcomes and Matchup Value).
+
+Framework is a qualitative aid to individual category distribution, it has no proper multiplier.
 _________________________________________________________________________
 
+(0.0x-4.0x Multiplier)
 Scenario Proficiency
+Scenario Proficiency evaluates how well a character’s record aligns with the environmental demands of the predefined Scenario Setting. It determines whether a character’s abilities operate at full capacity or suffer degradation within the specific arena. For example, a character may possess elite intelligence in a localized setting but suffer severe drops in a war of different proportions.
+This is measured across seven axes with a spectrum:
+
 Baseline:
-Fixed <—> Non-Fixed
+Fixed (0.50x ) <—> Non-Fixed (0.50x )
+Fixed: Scenarios with rigid rules. Some examples are board games or legal trials. Victory depends on exploiting established logic.
+Non-Fixed: Chaotic scenarios where rules shift or do not exist, such as street survival, open society. Victory depends on forcing new conditions of dominance upon the environment.
+
 Dimensionality:
-Linear <—>  Multilayered
+Linear (0.50x ) <—>  Multilayered (0.50x )
+Linear: A direct path to victory with a single overarching objective.
+Multilayered: Multiple nested objectives where securing one win condition might compromise another.
+
 Approach:
-Tangible <—> Abstract
+Tangible (0.50x ) <—> Abstract (0.50x )
+Tangible: Operations utilizing concrete variables such as physical assets, troops, finances, digital data.
+Abstract: Operations manipulating conceptual variables such as ideologies, cultural trust, emotions.
+
 Engagement:
-Direct Warfare <—> Indirect Warfare
+Direct Warfare (0.50x ) <—> Indirect Warfare (0.50x )
+Direct: Confrontation where both parties are actively aware of the conflict such as debates or war.
+Indirect: Scenarios where the opponent is unaware a conflict is occurring until the trap is sprung.
+
 Reach:
-Singular <—> Collective
+Singular (0.50x ) <—> Collective (0.50x )
+Singular: Scenarios focused on 1v1 psychological and tactical outsmarting.
+Collective: Scenarios focused on outsmarting populations, markets, or massive organizations.
+
 Layout:
-Concentrated <—> Distributed
+Concentrated (0.50x ) <—> Distributed (0.50x )
+Concentrated: Conflict isolated to a single open spatial or logical arena, such as a single institution.
+Distributed: Conflict spread across multiple disconnected locations, networks, and time zones simultaneously.
+
 Prep Window:
-Reactive <—> Proactive
-Specialization -
-Versatility -
+Reactive (0.50x ) <—> Proactive (0.50x )
+Reactive: Scenarios with zero preparation time, demanding adaptability.
+Proactive: Scenarios with vast timeframes, rewarding deep foresight, structuring and planning.
+
+Specialization - (0.50x) - Conclusion on the established axis that measures the absolute peak of a character's outsmarting ability when operating strictly within their favored extremes on these spectrums.
+Versatility - (0.50x)  - Conclusion on the established axis that measures their capacity to maintain high performance across all spectrums without suffering a drop in efficacy.
+
+Multiplier:
+For each axis relevant to the Scenario Setting, the character better aligned with the active extreme receives +0.50x, +0.25x or +0.0x, yielding a maximum modifier of +3.50x. After that, determining the nature of the scenario adds another multiplier in the form of Versatility or Specialization.
+
+HOW TO USE:
+Before scoring, the analyst decides the alignment of the Scenario Setting onto the 7 axes to identify which extreme or middle ground the scenario demands:
+Example:
+Baseline - Non-Fixed - 0.50
+Dimensionality - Multilayered - 0.25
+Approach - Neutral - 0.0
+Engagement - Direct Warfare - 0.25
+Reach - Neutral - 0.0
+Layout - Neutral - 0.0
+Prep Window - Proactive - 0.50
+
+Axis Scoring ()
+Compare both characters' records along each of the seven active axes. Points are awarded to the character with superior compatibility on that axis:
+
++0.50 (Dominant Alignment): The character thrives in this exact extreme, holding a proven track record over their opponent.
++0.25 (Slight Alignment): The character holds a minor edge in compatibility, or avoids the performance drop the opponent suffers.
++0.00 (Neutral): Both characters perform equally well along this axis, or the axis is irrelevant to the Winning Condition.
+
+The maximum modifier is +3.50 across all seven axes. Unless there’s an extreme gap, a single character rarely dominates all seven axes simultaneously. Typical advantages range between +0.50 and +2.00.
+
+Conclusive Multiplier ()
+
+Specialized Scenarios: When a scenario locks firmly into one extreme (for example, a strictly Fixed, Singular, Reactive duel), Specialization takes precedence. A specialist operating in their peak environment takes an extra +0.50 over a generalist.
+Hybrid Scenarios: When a scenario fluctuates between extremes (e.g., starting Indirect and Proactive before collapsing into Direct and Reactive) or is generally indeterminate, Versatility takes precedence. The more versatile character receives +0.50 over a rigid, specialized character.
+Indeterminate: +0.0
+
+Max - 4.00x.
+
 _________________________________________________________________________
 
 Multipliers:
+Multipliers provide contextual adjustment to the Quantificators, ensuring that a character's raw Ability Distribution is weighed in strict proportion to the Determinants of the matchup. Scaling multipliers are structured across two layers: Category Multipliers (pressed by the scenario) and Matchup Advantage (adversarial countering).
+
+Category Multipliers:
+
+()
+
+Each category begins with a Category Weight () reflecting its impact in outsmarting. They are the multipliers set by default on all categories, which can be seen above. (Example: Adaptability - 1.3x)
+
+Those baseline weights signify how loaded to outsmarting categories are, in other words, their importance:
+* 1.0x – 1.1x (Core): Raw cognition, sensory intake, and tools for stability.
+* 1.2x – 1.4x (Center): Arsenal used as pivots in well rounded matchups.
+* 1.5x – 1.6x (Summit): Operational processes that primarily dictate win conditions.
+
+This baseline is then adjusted by a Contextual Modifier () dictated by the Scenario Setting and Winning Condition:
+
++0.5x (Core Win-Con): The scenario directly revolves around this category. (e.g - Planning in proactive warfare with a lot of room for preparation => Planning is 2.0x).
++0.2x (Favored): The category provides strong leverage in this setting.
+0.0x (Neutral): Standard relevance.
+-0.2x (Hindered): Environment limits the category's usefulness.
+-0.5x (Suppressed): The scenario actively neutralizes the category relevance. (e.g. - Planning in a reactive encounter with no prep, flooring the multiplier so it doesn't inflate the score => Planning is 1.0x).
 
 (Countering Advantages for)
 Matchup
-Field Proficiency -
-Behavioral Proficiency -
-Operational Proficiency -
+Matchup is a neutralizer that can determine whether a character’s high scaling in a category is downplayed or negated by the specific nature of their opponent. It evaluates the friction between two characters across three proficiencies:
+Field Proficiency - Environmental countering. Evaluates if the predefined scenario setting inherently favors one character’s Scenario Proficiency while handicapping the other. For example, forcing a macro-architect into a concentrated, reactive duel neutralizes their Planning and Architecture multipliers.
+Behavioral Proficiency - Trait countering. Evaluates if one character’s psychological portrait exploits the other’s core flaws. If Character A possesses  better manipulation, but Character B possesses extreme Inscrutability and Autonomy, Character A's primary win condition is structurally neutralized in direct and individual matchups.
+Operational Proficiency - Style Countering. Evaluates how operational styles interact, for example how a methodical strategist can be undermined by unpredictability, adaptability and subversion without necessarily stand out implementation.
+
+If a counter is identified across these proficiencies, the favored character receives a Matchup Advantage Multiplier applied to their final evaluation, ranging from a minor edge to a hard counter that flips the tiering.
+This multiplier is determined by the degree of domination across each of the 3 separate proficiencies. Matchup Advantage:
+
+()
+
+Variants:
++0.00 (Neutral)
++0.50 (Slight Counter)
++1.00 (Counter)
++1.50 (Hard Counter)
+
+_________________________________________________________________________
+
+Final Evaluation:
+
+Each character's total is the sum of the Category Multipliers () for the categories they win out of the 29 main categories, plus their Matchup Advantage () and Scenario Proficiency () modifiers.
 
 ________________________________________________________________________
 
@@ -519,16 +643,18 @@ This section is a hub for category sections to be used for specific distribution
 Scaling consideration when deciding the matchup does not need to be transcribed in the edit, everyone can manifest their creativity in making art while remaining consistent with their scaling judgement. As such, while all of the criteria above can be utilized in all matchup considerations, edits with limited depiction of a distribution can remain standard, such as 8 or 16 Rows.
 This guide can be used for limited editing row per music beats in videos. Use is decided on how long the edit needs to be and preference. Compositions regard the structuring of the categories, with modern defining big categories through a set of subcategories, while classic having no structure.
 
-1. Modern Composition
+   1. Modern Composition
 Summarized:
 - 8 Row Distribution
 - 16 Row Distribution
 - 24 Row Distribution
 Full Scale:
 - 32 Row Distribution
-2. Classic Composition
+      2. Classic Composition
 - High Detail Distribution
 - Low Detail Distribution
+         3. Specialized Scaling
+- 16 Row Specialized Distribution
 
 ________________________________________________________________________
 -Modern Composition-
@@ -579,7 +705,8 @@ Deception
 Influence Skills
 Psychology
 Tactics
-Composition
+Field Skills
+Architecture
 Counteraction
 Strategy
 Planning
@@ -615,7 +742,7 @@ Psychology
 Influence Skills
 Subversion
 Tactics
-Composition
+Field Skills
 Counteraction
 Strategy
 Planning
@@ -633,14 +760,13 @@ Feat Framework
 Scenario Proficiency
 
 _________________________________________________________________________
-
 -Classic Composition-
 Special Category Distribution using subcategories only, treating all as equal thus allowing intermixing within distributions, potentially useful in edits. It is reminiscent of the 2023 trend of using subcategories all over the screen in edits. Pretty much, a list of the subcategories mentioned above allowing for messy uses.
 Low Detail:
 
 Crystallized Intelligence -
 Fluid Intelligence -
-Cognitive Aids -
+Cognitive Assets -
 	EP
 EU
 EF
@@ -679,7 +805,7 @@ Formulation -
 Strategy Building -
 Strategy Fortitude -
 Strategy Flexibility -
-	Planning Process -
+	Planning Structure -
 Planning Intricacies -
 Planning Coverage -
 Planning Acclimation -
@@ -714,10 +840,11 @@ AC: Reach -
 AC: Endurance -
 	Crystallized Intelligence -
 Fluid Intelligence -
-Cognitive Aids -
+Cognitive Assets -
 	Visual Observation-
 Auditory Observation -
 Proxyreceptive Observation-
+Extrasensory Observation *
 	Perception Resolution -
 Perception Invariance -
 Perception Synthesis -
@@ -741,7 +868,7 @@ Analysis Mapping -
 Analysis Classification -
 	Insight Calibration -
 Insight Integration -
-Insight Optimization -
+Insight Conditioning -
 Expertise -
 Heuristics -
 	Anticipation -
@@ -761,36 +888,32 @@ Manipulation Methods -
 	Misdirection -
 Fabrication -
 Sophistry -
-Acting -
+Masking -
 Concealment -
-	Unconventionality -
+	Asymmetry -
 Volatility -
 Creativity -
-Risk Competence -
+Risk Management -
 	Theory of Mind -
 Psychoanalysis -
 Profiling -
-Psych Techniques -
 Reading -
 Conditioning -
-	Communication -
+	Leadership -
 Allocation -
 Networking -
 Narrativization -
-Influence Building -
+Accumulation -
 	Proxies -
 Info Control -
-Destabilization -
 Setting Traps -
-Obfuscation -
-Resistance Breach -
+Breaching -
 	Tactical Potency -
 Tactical Synergy -
 Tactical Management -
 	Info Gathering -
 Pacecraft -
 Transitioning -
-Contingencies -
 Multitasking -
 Formulation -
 	Trap Evasion -
@@ -804,21 +927,20 @@ Strategy Fortitude -
 Strategy Flexibility -
 Strategy Forecasting -
 Strategy Balancing -
-	Planning Process -
+	Planning Aim -
 Planning Intricacies -
 Planning Coverage -
 Planning Acclimation -
 Planning Versatility -
-Planning Applicability -
+Planning Structure -
 	System Fluency -
-Systemic Fit -
-Macroleverage -
-Microleverage -
-Systemic Interoperability -
-Systemic Resourcefulness -
+Operation Fit -
+Scalability -
+System Optimization
+System Resourcefulness -
 	Preventive Foundation -
 Network Filtering -
-Positioning --
+Positioning -
 Ally Safeguarding -
 	Adaptability Input -
 Adaptability Output -
@@ -826,10 +948,8 @@ Adaptability Output -
 Awareness -
 Intuition -
 Metacognition -
-Methodology -
+Modality -
 	Mentality -
-Mental Fortitude -
-Impulse Control -
 Autonomy -
 Clarity -
 Inscrutability -
@@ -837,11 +957,13 @@ Inscrutability -
 Behavioral Countering -
 Operational Countering -
 
+_________________________________________________________________________
 -Specialized Scaling-
 
 Specialized Scaling Model — Advanced Tiers
-Justification: As Outsmarting ascends into intersystemic scales, the parameters of conflict outgrow categories inherently designed to measure general human smarts. When characters reach Advanced Tiers, intellect ceases to operate merely within a system and begins to operate as a function upon the system itself, interfacing with metaphysics, axioms, narrative authority, etc.
-Consequently, regular tiering’s distinctions lose relevance when evaluating minds that process information cross-systemically. The Specialized Distribution uses cognitive composites while introducing categories necessary to measure intellect across higher order realities.
+Justification: As Outsmarting ascends into intersystemic or cosmological scales, the parameters of conflict outgrow baseline categories designed to measure linear human smarts. When characters reach Advanced Tiers, intellect ceases to operate merely within a system and instead begins to operate and manipulate information across multiple realities, timelines, or conceptual axioms.
+
+A character of this tiering is evaluated by the pure framework with which they manage metaconceptual variables rather than processes. The Specialized Distribution replaces standard categories with cognitive composites necessary to measure intellect across higher order existence. That being said, outsmarting remains performative.
 
 A character part of Advanced Tiering is any character that is able to warp reality to pose it as an outsmarting advantage. A character in Advanced Tiering is transcendent into the meta-conceptual.
 
