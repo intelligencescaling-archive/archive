@@ -8,14 +8,9 @@ alt_titles:
 - Audit of the Apos document
 authors:
 - name: Yashizu
-  reddit: Yashizu
+  reddit: Vincet_Qo
   id: yashizu
   source: submission
-shared_by:
-- name: Vincet_Qo
-  reddit: Vincet_Qo
-  id: vincet-qo
-  source: reddit-post
 series:
 - hannibal
 characters:
@@ -58,5 +53,4 @@ added: '2026-11-22'
 review:
   status: auto
   check:
-  - authors
   - characters

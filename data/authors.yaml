@@ -896,12 +896,15 @@
   name: ghostdog
 - id: ghs
   name: ghs
+  aliases:
+  - Gustavo
+  - Gustavo Sborz
   contacts:
   - platform: youtube
     handle: ghs48
   - platform: discord
     handle: ghs48_
-  note: one person across his docs (same Discord handle); in 2026-11 he replaced his older bylines and contacts with ghs48, so only those are listed
+  note: 'same Discord gustavof43 (''disc: gustavof43 / ghsborz''); the Assane Diop doc ''made by: ghs'' gives YouTube Gusstv48 + Discord gustavof43'
 - id: glittering-middle430
   name: Glittering-Middle430
   reddit:
@@ -2383,8 +2386,6 @@
   name: Toji
 - id: tokho
   name: Tokho
-  aliases:
-  - Cridemord
   reddit:
   - Crid3m0r
   - Cridemord
@@ -2537,10 +2538,6 @@
   name: Vincent_Lalo1
   reddit:
   - Vincent_Lalo1
-- id: vincet-qo
-  name: Vincet_Qo
-  reddit:
-  - Vincet_Qo
 - id: vinit
   name: vinit
 - id: virtue-oppsosto
@@ -2644,7 +2641,8 @@
 - id: yashizu
   name: Yashizu
   reddit:
-  - Yashizu
+  - Vincet_Qo
+  note: 'maintainer 2026-11-30: Yashizu (doc bylines ''Hecho por Yashizu'') is u/Vincet_Qo, who posts these docs'
 - id: yazsob
   name: Yazsob
 - id: yujindoro
