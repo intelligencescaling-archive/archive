@@ -1,0 +1,123 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: thuppakki-jagdhish-vs-the-sleeper-cells
+category: doc
+title: Jagdhish vs the Sleeper Cells (Thuppakki)
+authors:
+- name: Suspicious-Good2781
+  reddit: Suspicious-Good2781
+  id: suspicious-good2781
+  source: reddit-post
+series:
+- thuppakki
+characters:
+- jagdhish
+- sleeper-cell-leader
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- title: Jagdhish's Initial Assault on the Sleeper Cells Organization
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y4bxsr/jagdhishs_initial_assault_on_the_sleeper_cells/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 745
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 9lg6dwjdzj3i1
+      bytes: 29087
+      sha256: 76ef5f2e204ed86e2cbf0baabd0444fbd5101963f520bcc4fbc3242085173206
+    text:
+      file: text-1.txt
+      method: reddit-text
+- title: The 12 Men Shootout
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y53pzv/the_12_men_shootout/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 663
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: xlxzkzn7gq3i1
+      bytes: 67936
+      sha256: c10c15ef654132c70bb0f77fc73edf8dfe80b8a1b5b8a80c11928f96d38389cc
+    text:
+      file: text-2.txt
+      method: reddit-text
+- title: The Leader of the Sleeper Cells
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y6zqzt/the_leader_of_the_sleeper_cells/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 948
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: xe3bxkyy274i1
+      bytes: 85770
+      sha256: 6bbdf07ee6be809a50bc69b781263d3b1bc1a11dce2207c0ac96f7e17e951569
+    text:
+      file: text-3.txt
+      method: reddit-text
+- title: Jagdhish's Point of View
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y7qfog/jagdhishs_point_of_view/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 541
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 7ocu3ewvtd4i1
+      bytes: 79511
+      sha256: f3b79fc001304a8ef8e5a1736ddf7510032edc5344e823676eb8175c60e522af
+    text:
+      file: text-4.txt
+      method: reddit-text
+- title: Elimination
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y8czyz/elimination/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 831
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: z4dm6oqgjj4i1
+      px:
+      - 1701
+      - 791
+      bytes: 75220
+      sha256: f6b32ab81e20851c4c7e7be037787f3079ae27c95d76028077c8aa9bc64dea92
+    - format: jpg
+      name: image-2.jpg
+      media_id: uncjklygjj4i1
+      px:
+      - 1182
+      - 791
+      bytes: 58656
+      sha256: 47c3caa4f4c984cb78f191bb6c32e416e9611ccaf1f7d058b737f930d94334a7
+    text:
+      file: text-5.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

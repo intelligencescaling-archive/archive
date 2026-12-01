@@ -1,0 +1,39 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: logically-analyzing-the-pandemic-game-part-1-liar-game
+category: doc
+title: Logically Analyzing the Pandemic Game, Part 1 (Liar Game)
+alt_titles:
+- Logically analyzing the developments in Liar Game's Pandemic Game. What actually happened in this game? Part 1.
+authors:
+- name: Fun-Fold9539
+  reddit: Fun-Fold9539
+  id: fun-fold9539
+  source: reddit-post
+series:
+- liar-game
+characters:
+- akiyama-shinichi
+- yokoya-norihiko
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y6frq9/logically_analyzing_the_developments_in_liar/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 7064
+    files: []
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

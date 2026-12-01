@@ -1,0 +1,47 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: drift-official-rulebook-3-player-mind-game
+category: doc
+title: 'DRIFT: Official Rulebook (3-Player Mind Game)'
+alt_titles:
+- DRIFT - Official Rulebook
+- I made my own mind game for my scd manga one shot. Can you all pls rate its complexity and enjoyability
+authors:
+- name: Double_Goat9493
+  reddit: Double_Goat9493
+  id: double-goat9493
+  source: reddit-post
+series: []
+characters: []
+tags:
+- game
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-drive-file
+    url: https://drive.google.com/open?id=18Dkd_5FckhCNEdJxlafvUMzA5bOqwFCU
+    google_id: 18Dkd_5FckhCNEdJxlafvUMzA5bOqwFCU
+  capture:
+    status: complete
+    date: '2026-12-01'
+    pages: 2
+    words: 323
+    files:
+    - format: pdf
+      name: DRIFT - Official Rulebook.pdf
+      bytes: 174128
+      sha256: d22a2cb9c569cc74b6a7fbf8a0ed848ffc55e82bc408416bee13bd143304a2b0
+    text:
+      file: text.txt
+      method: pdf-extract
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1y39il5/
+  note: 'Shared by u/Double_Goat9493 in a post on 2026-11-23: I made my own mind game for my scd manga one shot. Can you all pls rate its complexity and enjoyabil'
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

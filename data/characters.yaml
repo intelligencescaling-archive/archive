@@ -759,6 +759,9 @@
 - id: jacqueline-de-bellefort
   name: Jacqueline de Bellefort
   series: hercule-poirot
+- id: jagdhish
+  name: Jagdhish
+  series: thuppakki
 - id: jake
   name: Jake
   series: five-nights-at-freddy-s
@@ -1483,6 +1486,9 @@
   series: the-hero-who-seeks-revenge-shall-exterminate-with-darkness
   aliases:
   - Raul
+- id: raul-menendez
+  name: Raul Menendez
+  series: call-of-duty
 - id: ray-breslin
   name: Ray Breslin
   series: escape-plan
@@ -1492,6 +1498,9 @@
 - id: raymond-reddington
   name: Raymond Reddington
   series: the-blacklist
+- id: reckless-savage-demon-venerable
+  name: Reckless Savage Demon Venerable
+  series: reverend-insanity
 - id: red
   name: Red
   series: pokemon
@@ -1687,6 +1696,9 @@
 - id: siesta
   name: Siesta
   series: the-detective-is-already-dead
+- id: silus
+  name: Silus
+  series: fallout-new-vegas
 - id: sima-yi
   name: Sima Yi
   series: ravages-of-time
@@ -1703,6 +1715,9 @@
 - id: skull-kid
   name: Skull Kid
   series: the-legend-of-zelda
+- id: sleeper-cell-leader
+  name: Sleeper Cell Leader
+  series: thuppakki
 - id: slevin-kelevra
   name: Slevin Kelevra
   series: lucky-number-slevin
@@ -1814,6 +1829,9 @@
 - id: the-batman-who-laughs
   name: The Batman Who Laughs
   series: dc-comics
+- id: the-courier
+  name: The Courier
+  series: fallout-new-vegas
 - id: the-doctor
   name: The Doctor
   series: doctor-who
@@ -2051,3 +2069,6 @@
 - id: zhuo-fan
   name: Zhuo Fan
   series: magic-emperor
+- id: zoyama-seita
+  name: Zoyama Seita
+  series: elephant-head

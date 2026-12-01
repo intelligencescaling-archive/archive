@@ -1,0 +1,71 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: sukuna-s-fearsome-womb-scheme-jujutsu-kaisen
+category: doc
+title: Sukuna's Fearsome Womb Scheme (Jujutsu Kaisen)
+alt_titles:
+- Sukuna only SCD feat
+authors:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series:
+- jujutsu-kaisen
+characters:
+- ryomen-sukuna
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y47jkt/sukuna_only_scd_feat/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 656
+    files:
+    - format: png
+      name: image-1.png
+      media_id: 2umbu9c9mi3i1
+      px:
+      - 526
+      - 228
+      bytes: 113073
+      sha256: c0677109ef3fa1237a014d49e1077d5421d8738e9d1896d819eb71738d0ea4ea
+    - format: png
+      name: image-2.png
+      media_id: nm5tpux1li3i1
+      px:
+      - 582
+      - 860
+      bytes: 453179
+      sha256: 3927bae389bb76998d6dcd39683f9c0b53c9ded9c4fadfe3506e52a7345281cf
+    - format: png
+      name: image-3.png
+      media_id: oz1vm1gyli3i1
+      px:
+      - 627
+      - 867
+      bytes: 602934
+      sha256: b56f4376512fc6c4445ac7fb78e9ec16bd2eed75df491cab0ae185b873477cde
+    - format: png
+      name: image-4.png
+      media_id: ypdnghbpmi3i1
+      px:
+      - 527
+      - 860
+      bytes: 456015
+      sha256: 82ed7f19ef3dd959b6812dcba3391ee1787569cffef61d1cdaebfa9ad3c245fe
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

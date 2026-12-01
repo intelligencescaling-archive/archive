@@ -355,6 +355,10 @@
   name: Durarara!!
   origin_language: ja
   origin_medium: light-novel
+- id: elephant-head
+  name: Elephant Head
+  origin_language: ja
+  origin_medium: novel
 - id: escape-plan
   name: Escape Plan
   origin_language: en
@@ -363,6 +367,10 @@
   name: Escape Room
   origin_language: ko
   origin_medium: webtoon
+- id: fallout-new-vegas
+  name: 'Fallout: New Vegas'
+  origin_language: en
+  origin_medium: game
 - id: fate
   name: Fate
   aliases:
@@ -1274,6 +1282,10 @@
   name: The White Demon
   origin_language: en
   origin_medium: web-novel
+- id: thuppakki
+  name: Thuppakki
+  origin_language: ta
+  origin_medium: film
 - id: titan-academy
   name: Titan Academy
   origin_language: en

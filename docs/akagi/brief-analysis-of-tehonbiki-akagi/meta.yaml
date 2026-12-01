@@ -1,0 +1,42 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: brief-analysis-of-tehonbiki-akagi
+category: doc
+title: Brief Analysis of Tehonbiki (Akagi)
+authors:
+- name: TTT948
+  reddit: TTT948
+  id: ttt948
+  source: reddit-post
+series:
+- akagi
+characters:
+- shigeru-akagi
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y6cyuf/brief_analysis_of_tehonbiki_akagi/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 1068
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: va1yin8y414i1
+      bytes: 287466
+      sha256: 80324b4dde897f38e678f5a9d4f384a4035adb5d71b7e5502760939c57f1cd23
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

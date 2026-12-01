@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: zhuge-liang-sees-through-the-blame-shifting-after-guan-yu-s
+category: doc
+title: Zhuge Liang Sees Through the Blame-Shifting After Guan Yu's Death (Romance of the Three Kingdoms)
+alt_titles:
+- Zhuge Liang STP feat in the original RotTK
+authors:
+- name: ConversationSea1684
+  reddit: ConversationSea1684
+  id: conversationsea1684
+  source: reddit-post
+series:
+- romance-of-the-three-kingdoms
+characters:
+- zhuge-liang-romance-of-the-three-kingdoms
+tags:
+- feats
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y4papn/zhuge_liang_stp_feat_in_the_original_rottk/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 893
+    files:
+    - format: png
+      name: image-1.png
+      media_id: k0ichvdbom3i1
+      bytes: 719920
+      sha256: 2d24e05d1fbb0e15e8e75c0b3c83021171a8e94fac8b91c014f58597b8ff52f1
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,48 @@
+DRIFT
+A 3-Player Mind Game of Hostile Information Degradation
+Players: Exactly 3
+Scale: 1 – 100
+Total Turns: 9 (3 Rotations)
+THE CORE PREMISE
+Player A wants Player C to guess a secret number.
+But the information must pass through Player B,
+whose sole purpose is to distort the number. To
+win, Player A must lie in anticipation of Player B’s
+sabotage.
+THE FUNDAMENTAL RESTRICTION
+The ±20 Shift Limit: Whenever a player transmits a
+number to another player, they may alter the
+received number by a maximum of ±20 (capped
+between 1 and 100). Arbitrary jumping is illegal.
+PLAYER ROLES (ROTATE EVERY ROUND)
+1. The Source (Round Leader)
+Secretly rolls a random integer between 1 and 100.
+Modiﬁes it by up to ±20 and whispers it to the
+Saboteur.
+2. The Saboteur (Middleman)
+Receives the modiﬁed number, alters it by up to
+±20 to maximize the ﬁnal guessing error, and
+speaks it aloud.
+3. The Decoder (Final Guesser)
+Listens to the public number, deduces the psychological bias of both players, and announces a ﬁnal guess for
+the true original number.
+SCORING SYSTEM (GOLF SCORING: LOWER IS BETTER)
+Source Penalty | True Number − Decoder Guess |
+Decoder Penalty | True Number − Decoder Guess |
+Saboteur Penalty 40 − | True Number − Decoder Guess | (Min 0)
+*If the Decoder's error exceeds 40, the Saboteur takes 0 penalty points. If the Decoder hits an exact bullseye (0 error), the Saboteur
+takes the maximum penalty of 40 points.
+OFFICIAL SCORECARD TEMPLATE
+Round Source Saboteur Decoder True No. B Heard C Heard C Guess Source Pts Saboteur Pts Decoder Pts
+1 A B C
+2 B C A
+3 C A B
+4 A B C
+5 B C A
+6 C A B
+7 A B C
+8 B C A
+
+Round Source Saboteur Decoder True No. B Heard C Heard C Guess Source Pts Saboteur Pts Decoder Pts
+9 C A B
+FINAL TOTALS: Player A: Player B: Player C:

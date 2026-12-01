@@ -1,0 +1,158 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: debunking-the-2-cote-analyses-doc
+category: doc
+title: Reviewing and Debunking the '2 COTE Analyses' Doc (Classroom of the Elite)
+alt_titles:
+- Reviewing/Debunking the Island Exam part of the "2 cote analyses" doc
+- Reviewing/debunking V4, V5, V6 & V7 misconceptions in "2 cote analyses"
+authors:
+- name: adarshvarshan
+  reddit: adarshvarshan
+  id: adarshvarshan
+  source: reddit-post
+series:
+- classroom-of-the-elite
+characters:
+- kiyotaka-ayanokoji
+- ryuen-kakeru
+tags:
+- debunk
+- analysis
+language: en
+completion: unknown
+parts:
+- title: The Island Exam (V3)
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y66fmo/reviewingdebunking_the_island_exam_part_of_the_2/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 3448
+    files:
+    - format: png
+      name: image-1.png
+      media_id: 623rl6dygz3i1
+      px:
+      - 836
+      - 226
+      bytes: 94149
+      sha256: a6e1a314398b08db3b971c477fc6d52867a8639e34b55c3d6754721805f7d650
+    - format: png
+      name: image-2.png
+      media_id: 67ltjg5mjz3i1
+      px:
+      - 842
+      - 123
+      bytes: 66634
+      sha256: e3493452df22f3a4d03e33f4a5b3119e55d70bc1ea701525d20560d1336546b6
+    - format: png
+      name: image-3.png
+      media_id: pli6lvnfiz3i1
+      px:
+      - 855
+      - 470
+      bytes: 230298
+      sha256: 14b09b1188042dc47e4a8d2cde70aaf2d6e076c1e1e6e557cae5e7e12de824b6
+    - format: png
+      name: image-4.png
+      media_id: qbb94e3igz3i1
+      px:
+      - 842
+      - 275
+      bytes: 96049
+      sha256: c1b6951365a402f9294c138f6434d8fb0265a0c63d1aa1ae3fc1c8f1bcd469ed
+    - format: png
+      name: image-5.png
+      media_id: sno1asfhfz3i1
+      px:
+      - 860
+      - 292
+      bytes: 126375
+      sha256: f6dbebab79bea4e28a216f4bf06fbc81f82b51afc2e7c69805d645d224e3cfbd
+    - format: png
+      name: image-6.png
+      media_id: vf2tp3kdfz3i1
+      px:
+      - 794
+      - 119
+      bytes: 48987
+      sha256: 6db511866f52265195ffbc8612a1138824da5db279ef78994212e8985da2eaae
+    - format: png
+      name: image-7.png
+      media_id: zd1bdyq3kz3i1
+      px:
+      - 881
+      - 177
+      bytes: 58291
+      sha256: 8cdec71d9332e92cbaccd4099dbeac730120ac0cd7f4300ebeb4bbb1393a2246
+    text:
+      file: text-1.txt
+      method: reddit-text
+- title: Misconceptions in V4 to V7
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y8g7m1/reviewingdebunking_v4_v5_v6_v7_misconceptions_in/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 4652
+    files:
+    - format: png
+      name: image-1.png
+      media_id: 8q0amb08oj4i1
+      px:
+      - 858
+      - 236
+      bytes: 129972
+      sha256: 7e936179b6a3b9b26f977f90f9c9ccc40b3641397a9f2ba89cbbad69f6873d1c
+    - format: png
+      name: image-2.png
+      media_id: 917gpjgjqj4i1
+      px:
+      - 842
+      - 114
+      bytes: 58406
+      sha256: c5438d794a843855d8becd6e351f43227a7346646fc17bcb0af7a522eba17ed6
+    - format: png
+      name: image-3.png
+      media_id: b0hm9149qj4i1
+      px:
+      - 839
+      - 60
+      bytes: 32309
+      sha256: 9264f98811fd1eb79925a93eaf7e1b2c530ae65239a1d68a33eaed91bd2f14a0
+    - format: png
+      name: image-4.png
+      media_id: ghzzjngzpj4i1
+      px:
+      - 810
+      - 205
+      bytes: 78506
+      sha256: cfc58062479741e93f16af4f1adf1f3c076b4bf1c69cb3bacff9b7c70976a8ea
+    - format: png
+      name: image-5.png
+      media_id: lj9b1k0goj4i1
+      px:
+      - 830
+      - 250
+      bytes: 99142
+      sha256: 5ebe88c370abeb01e18368732f0973e881397e017b112c910e5288e28aca9100
+    - format: png
+      name: image-6.png
+      media_id: qdhgrflu3k4i1
+      px:
+      - 877
+      - 624
+      bytes: 147390
+      sha256: e3e42293086ca28721b50de390f396af3e8008726f7ccfdb4c0200e706fa44e0
+    text:
+      file: text-2.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: debunking-hal-the-rubik-s-cube-claim-and-2sd-usogui
+category: doc
+title: 'Debunking Hal: The Rubik''s Cube Claim and 2SD (Usogui)'
+alt_titles:
+- Debunking Hal
+authors:
+- name: Expensive-Record-864
+  reddit: Expensive-Record-864
+  id: expensive-record-864
+  source: reddit-post
+series:
+- usogui
+characters:
+- kiruma-souichi
+tags:
+- debunk
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y4c487/debunking_hal/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 568
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: jwnsei83zj3i1
+      bytes: 11976
+      sha256: 43b873e06c38c6fba19b406513e0dc1f4c201752aa9afb4262af0c333fc3d0a3
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

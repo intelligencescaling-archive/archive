@@ -1,0 +1,234 @@
+Logically analyzing the developments in Liar Game's Pandemic Game. What actually happened in this game? Part 1.
+
+**Warning:** **This analysis will be very long and detailed, take note before reading.**
+
+All players are given a watch that they can use to make contact with one another (by pressing the protruding parts of two watches together), which generates vaccines.
+
+Players who obtain four or more vaccines by the time the game ends will advance to Round IV. However, if fewer than six players hold four or more vaccines, then the six players with the most vaccines will advance to the next round. Vaccines are also used to cure the infectious disease.
+
+Among the 12 players present here, two are infected with the disease-causing virus. To find out whether or not they are infected, players enter an "examination room"; if the text "Healthy (+n)" appears on the wall, it proves they are not a carrier. Meanwhile, if it says "Infected (+n)", they are indeed a carrier. Each room can only be entered one person at a time, meaning that while you can determine whether you yourself are infected, you cannot know whether the person next to you is healthy or infected.
+
+|**Case / Action**|**Mechanism & Result**|**Illustrative Example**|**Conditions**|
+|:-|:-|:-|:-|
+|**Healthy x Healthy**|Each person receives **+1 vaccine**.|Healthy (+0) x Healthy (+1) =>Healthy (+1) and Healthy (+2)|Any two players can generate vaccines with each other **at most once**.|
+|**Infected x Infected**|Nothing happens.|Infected x Infected (+1) =>Infected and Infected (+1)|Both players' infection status and vaccine counts remain unchanged.|
+|**Healthy x Infected** *(no vaccines)*|The healthy person gets infected and switches to the **Infected** state.|Healthy x Infected (+1) =>Infected and Infected (+1)|Only occurs when the healthy person currently holds **0 vaccines**.|
+|**Vaccine Holder x Infected**|The vaccine holder loses **1 vaccine**; the infected person is cured and returns to the **Healthy** state.|Healthy (+2) x Infected (+2) => Healthy (+1) and Healthy (+2)|Applies when the healthy person has **1 or more vaccines**.|
+|**Infected presses "Activate" button**|Consumes **1 vaccine** currently held on their watch to self-cure into the **Healthy** state.|Infected (+2) =>Healthy (+1)|Can only be performed when the infected player already possesses at least **1 vaccine**.|
+
+The state of a healthy person possessing vaccines is called the activated state—that is, a state capable of curing others.
+
+A practice match is conducted. The top three players in the practice match will be excluded from the pool of candidates randomly selected for the role of "carrier" in the official match. The practice match consists of one round and lasts 15 minutes.
+
+After checking that she was in the Healthy (+0) state, Nao came up with an idea and shared it with everyone. Stripping away the complex rules and returning to the essence of the game, the victory condition is: possessing 4 or more vaccines to advance to the next round, meaning that if everyone holds four doses of vaccine, everyone will win.
+
+Nao's strategy is for everyone to generate four doses of vaccine: first, the two infected players voluntarily come forward; thanks to that, everyone knows the remaining players are healthy, so contacts can be made among the healthy players to generate vaccines. Everyone should generate around 5 or more doses of vaccine, creating a surplus over the 4-dose requirement. Afterward, those vaccines are used to cure the two infected players, and once cured, those two will make contact with the remaining players to generate enough vaccines. Ultimately, everyone ends up with at least 4 doses of vaccine—this is the secret to letting everyone win together.
+
+Everyone agreed with this idea; surprisingly, Yokoya also agreed with Nao's strategy. At this very moment, Akiyama already sensed something abnormal here. However, no matter what he sensed, he could not voice an objection because everyone present had already reached a consensus on Nao's strategy, including Yokoya. If he objected, he would immediately become the black sheep among the players, and his subsequent actions would suffer massive disadvantages. Akiyama had no choice but to go along with it.
+
+Fatso and Ponytail raised their hands, claiming to be the carriers. Afterward, the remaining players made contact with one another to generate vaccines. Because the practice match lasted only 15 minutes, there wasn't much time left. Since they believed all ten people were healthy, there was no need to constantly enter the examination room for confirmation; in just five short minutes, everyone finished making contact. Then, when everyone entered the examination room, all of their statuses had become Infected (+0). Everyone fell into panic. Right after, the time-up bell rang, and the practice round ended. Everyone was given a one-hour break before entering the official match.
+
+Everyone began suspecting one another. They thought one of the two people had lied, and among the ten people, a real carrier had infiltrated and spread the disease through contact => meaning there was also a liar among the ten who claimed to be healthy, so there were at least two liars.
+
+Four-Eyes raised his hand and confessed that he was actually infected. Four-Eyes hadn't intentionally lied, but just as he was about to confess, those two beat him to it. Then everyone rushed into making contact right away, so he missed his chance to clarify. Even so, the blame fell on whichever fraud was among the two who claimed to be infected, though it was also possible Four-Eyes had teamed up with Ponytail or Fatso. The result was a huge argument, and everything descended into chaos. Kanzaki Nao's "everyone wins" plan had already collapsed before it even began.
+
+At this moment, the game host arrived and showed everyone the infection status displayed on the screen—specifically: 9 infected, 3 healthy. The number of infected wasn't 10, it was 9; right after the practice match ended, everyone had gone into the examination room to check and all claimed they were infected, meaning there was yet another liar. Four-Eyes, initially suspected of being infected, had actually ended up infected in the end. Everything was in chaos again, with everyone suspecting everyone else.
+
+At this point, Akiyama seemed to have realized what had happened, was happening, and would happen, as well as the nature of Yokoya's upcoming strategy. He decided this was the perfect moment to speak up and take action. Akiyama stepped forward and declared that he would expose every hidden twist—not through blind guessing or baseless accusations, but through a method that would leave everyone completely convinced. Akiyama told Nao to find scraps of paper; excluding Fatso and Ponytail, the remaining 10 players were to recall who they had made contact with first and write that person's name on the paper.
+
+Akiyama began analyzing the situation: the current state of affairs was highly abnormal, and the spread of infection was far too excessive. Explaining via visual diagrams, suppose among 10 people there is 1 carrier, and assume everyone makes contact in a round-robin fashion; after five rounds of contact, here is the result:
+
+**Case 1: 10 people, only 1 person is infected.**
+
+|**Contact Round**|**Contact Pairs**|**Post-Contact Results**|**Overview After Round**|
+|:-|:-|:-|:-|
+|**Round 1**|(a) 1 Infected x 6 Healthy (b) 2 Healthy x 7 Healthy (c) 3 Healthy x 8 Healthy (d) 4 Healthy x 9 Healthy (e) 5 Healthy x 10 Healthy|(a) 1 Infected and 6 Infected (b) 2 Healthy (+1) and 7 Healthy (+1) (c) 3 Healthy (+1) and 8 Healthy (+1) (d) 4 Healthy (+1) and 9 Healthy (+1) (e) 5 Healthy (+1) and 10 Healthy (+1)|• **2 Infected:** 1, 6 • **8 Healthy:** 2, 3, 4, 5, 7, 8, 9, 10 (+1)|
+|**Round 2**|(a) 1 Infected x 7 Healthy (+1) (b) 2 Healthy (+1) x 8 Healthy (+1) (c) 3 Healthy (+1) x 9 Healthy (+1) (d) 4 Healthy (+1) x 10 Healthy (+1) (e) 5 Healthy (+1) x 6 Infected|(a) 1 Healthy and 7 Infected (b) 2 Healthy (+2) and 8 Healthy (+2) (c) 3 Healthy (+2) and 9 Healthy (+2) (d) 4 Healthy (+2) and 10 Healthy (+2) (e) 5 Infected and 6 Healthy|• **2 Infected:** 5, 7 • **8 Healthy:** 1, 6 (0); 2, 3, 4, 8, 9, 10 (+2)|
+|**Round 3**|(a) 1 Healthy x 8 Healthy (+2) (b) 2 Healthy (+2) x 9 Healthy (+2) (c) 3 Healthy (+2)  10 Healthy (+2) (d) 4 Healthy (+2) x 6 Healthy (e) 5 Infected x 7 Infected|(a) 1 Healthy (+1) and 8 Healthy (+3) (b) 2 Healthy (+3) and 9 Healthy (+3) (c) 3 Healthy (+3) and 10 Healthy (+3) (d) 4 Healthy (+3) and 6 Healthy (+1) (e) 5 Infected and 7 Infected|• **2 Infected:** 5, 7 • **8 Healthy:** 1, 6 (+1); 2, 3, 4, 8, 9, 10 (+3)|
+|**Round 4**|(a) 1 Healthy (+1) x 9 Healthy (+3) (b) 2 Healthy (+3) x 10 Healthy (+3) (c) 3 Healthy (+3) x 6 Healthy (+1) (d) 4 Healthy (+3) x 7 Infected (e) 5 Infected x8 Healthy (+3)|(a) 1 Healthy (+2) and 9 Healthy (+4) (b) 2 Healthy (+4) and 10 Healthy (+4) (c) 3 Healthy (+4) and 6 Healthy (+2) (d) 4 Infected (+2) and 7 Healthy (e) 5 Healthy and 8 Infected (+2)|• **2 Infected:** 4, 8 • **8 Healthy:** 5, 7 (0); 1, 6 (+2); 2, 3, 9, 10 (+4)|
+|**Round 5**|(a) 1 Healthy (+2) x10 Healthy (+4) (b) 2 Healthy (+4) x 6 Healthy (+2) (c) 3 Healthy (+4) x 7 Healthy (d) 4 Infected (+2) x 8 Infected (+2) (e) 5 Healthy  9 Healthy (+4)|(a) 1 Healthy (+3) and 10 Healthy (+5) (b) 2 Healthy (+5) and 6 Healthy (+3) (c) 3 Healthy (+5) and 7 Healthy (+1) (d) 4 Infected (+2) and 8 Infected (+2) (e) 5 Healthy (+1) and 9 Healthy (+5)|• **2 Infected:** 4, 8 • **8 Healthy:** 5, 7 (+1); 1, 6 (+3); 2, 3, 9, 10 (+5)|
+
+As shown in the diagram above, we can clearly see that the final result still has only two infected people rather than spreading to everyone. Because if contact is made sequentially, while the infected player spreads the disease to someone else, the other players have also made contact and gained 1 vaccine while in a healthy state (the activated state). If those 2 infected players continue making contact with other players who already hold vaccines, they will become healthy, while the 2 people they contacted will become infected. From this, we draw a logical conclusion: if there is 1 infected person mixed among 10 people, the number of infected players stops at 2 rather than increasing.
+
+**Case 2: 10 people, 2 infected people are present.**
+
+|**Contact Round**|**Contact Pairs**|**Post-Contact Results**|**Overview After Round**|
+|:-|:-|:-|:-|
+|**Round 1**|(a) 1 Infected x6 Healthy (b) 2 Infected x 7 Healthy (c) 3 Healthy x 8 Healthy (d) 4 Healthy x 9 Healthy (e) 5 Healthy x 10 Healthy|(a) 1 Infected and 6 Infected (b) 2 Infected and 7 Infected (c) 3 Healthy (+1) and 8 Healthy (+1) (d) 4 Healthy (+1) and 9 Healthy (+1) (e) 5 Healthy (+1) and 10 Healthy (+1)|• **4 Infected:** 1, 2, 6, 7 (0) • **6 Healthy:** 3, 4, 5, 8, 9, 10 (+1)|
+|**Round 2**|(a) 1 Infected x 7 Infected (b) 2 Infected x 8 Healthy (+1) (c) 3 Healthy (+1) x 9 Healthy (+1) (d) 4 Healthy (+1) x 10 Healthy (+1) (e) 5 Healthy (+1) x 6 Infected|(a) 1 Infected and 7 Infected (b) 2 Healthy and 8 Infected (c) 3 Healthy (+2) and 9 Healthy (+2) (d) 4 Healthy (+2) and 10 Healthy (+2) (e) 5 Infected and 6 Healthy|• **4 Infected:** 1, 5, 7, 8 (0) • **6 Healthy:** 2, 6 (0); 3, 4, 9, 10 (+2)|
+|**Round 3**|(a) 1 Infected x 8 Infected (b) 2 Healthy x 9 Healthy (+2) (c) 3 Healthy (+2) x 10 Healthy (+2) (d) 4 Healthy (+2) x 6 Healthy (e) 5 Infected x 7 Infected|(a) 1 Infected and 8 Infected (b) 2 Healthy (+1) and 9 Healthy (+3) (c) 3 Healthy (+3) and 10 Healthy (+3) (d) 4 Healthy (+3) and 6 Healthy (+1) (e) 5 Infected and 7 Infected|• **4 Infected:** 1, 5, 7, 8 (0) • **6 Healthy:** 2, 6 (+1); 3, 4, 9, 10 (+3)|
+|**Round 4**|(a) 1 Infected x 9 Healthy (+3) (b) 2 Healthy (+1) x 10 Healthy (+3) (c) 3 Healthy (+3) x 6 Healthy (+1) (d) 4 Healthy (+3) x 7 Infected (e) 5 Infected x 8 Infected|(a) 1 Healthy and 9 Infected (+2) (b) 2 Healthy (+2) and 10 Healthy (+4) (c) 3 Healthy (+4) and 6 Healthy (+2) (d) 4 Infected (+2) and 7 Healthy (e) 5 Infected and 8 Infected|• **4 Infected:** 5, 8 (0); 4, 9 (+2) • **6 Healthy:** 1, 7 (0); 2, 6 (+2); 3, 10 (+4)|
+|**Round 5**|(a) 1 Healthy x 10 Healthy (+4) (b) 2 Healthy (+2) x 6 Healthy (+2) (c) 3 Healthy (+4) x 7 Healthy (d) 4 Infected (+2) x 8 Infected (e) 5 Infected x 9 Infected (+2)|(a) 1 Healthy (+1) and 10 Healthy (+5) (b) 2 Healthy (+3) and 6 Healthy (+3) (c) 3 Healthy (+5) and 7 Healthy (+1) (d) 4 Infected (+2) and 8 Infected (e) 5 Infected and 9 Infected (+2)|• **4 Infected:** 5, 8; 4, 9 • **6 Healthy:** 1, 7 (+1); 2, 6 (+3); 3, 10 (+5)|
+
+Even in this case, the pathogen still barely spreads—only 4 people end up infected. So, what actually happened?
+
+Normally, when an average person hears the rules of the Pandemic Game for the first time, intuition leads them to conclude that *"if an infected player carelessly makes contact with others, the pathogen will spread rapidly."* However, once you actually map out the transmission possibilities, you realize that—contrary to intuition—spreading the infection isn't easy at all, and a scenario where everyone gets infected is nearly impossible to occur naturally.
+
+Akiyama saw right through this so-called common sense through a logical thought process that dug deep into the core of the possible outcomes. Yet the truth was that everyone had gotten infected—according to the display board, 9 out of 12 people were carriers. Recalling the moment of contact, when Nao said, *"Let's have the remaining 10 people start making contact,"* people hadn't proceeded in an exact round-robin order like the diagram, but simply grabbed whoever was nearby to make contact. Thus, some people boldly made contact with one person after another, while others hesitated, quietly not daring to approach anyone (Four-Eyes).
+
+Akiyama continued his hypothesis, returning to the earlier diagram: suppose #1 is the carrier and is also an exceedingly "enthusiastic" person. Taking advantage of the moment when others were still hesitating, right after making contact with #2, he quickly made contact with #3, #4, and #5. Afterward, as everyone began getting the hang of it and made contact according to the regular pattern, the situation would play out as follows:
+
+|**Stage**|**Contact Pairs**|**Post-Contact Results**|**Overview After Stage**|
+|:-|:-|:-|:-|
+|**Stage 1** *(Cluster Infection)*|1 Infected sequentially makes contact with: 2 Healthy, 3 Healthy, 4 Healthy, 5 Healthy|Players 1, 2, 3, 4, 5 all switch to the **Infected** state|• **5 Infected:** 1, 2, 3, 4, 5 (0) • **5 Healthy:** 6, 7, 8, 9, 10 (0)|
+|**Stage 2** *(Widespread Transmission)*|(a) 1 Infected x 6 Healthy (b) 2 Infected x7 Healthy (c) 3 Infected x 8 Healthy (d) 4 Infected x 9 Healthy (e) 5 Infected x10 Healthy|(a) 1 Infected and 6 Infected (b) 2 Infected and 7 Infected (c) 3 Infected and 8 Infected (d) 4 Infected and 9 Infected (e) 5 Infected and 10 Infected|• **10 Infected:** All players from 1 to 10 (0 vaccines) • **0 Healthy**|
+
+In an instant, everyone had become infected, and this was the exact situation currently unfolding. The current state of infection pointed to only one possibility: someone took advantage of everyone's initial hesitation—someone fully aware that they were infected, yet actively making contact with others. Akiyama had just had everyone write down the name of their "first contact." If a carrier had intentionally spread the disease—the mastermind behind everything—mixed among them, their name would appear the most times on those slips of paper. One name was called out four times: "the sneak," or Yokoya Norihiko—he was the root cause of all the trouble. The culprit behind the skyrocketing number of carriers in the practice match was Yokoya.
+
+As Akiyama had just explained, there was only one way to spread the disease to this extent: being a carrier while pretending to be healthy, repeatedly making contact with healthy players who had no vaccines. Four-Eyes had honestly admitted that he missed his chance to announce his status and got swept up in the rush to make contact. However, he was not the culprit who infected everyone, because only one person named him as their first contact. That meant no one other than Yokoya could have spread the disease.
+
+The crux of the matter was this: the two original carriers of the practice match were Yokoya and Four-Eyes, which meant the two who claimed to be carriers Fatso and Ponytail were actually healthy. => Those two were Yokoya's accomplices. These three formed a group let's call them Yokoya's group and before the practice match even started, they had already joined forces.
+
+Akiyama reconstructed the exact sequence of events for everyone. Right as the match began, Yokoya discovered he had been selected as a carrier, so he instructed Fatso and Ponytail, who were actually "healthy," to deceive everyone by saying, *"I am a carrier."* After that deception, the remaining players hastily began making contact with each other. Taking advantage of everyone's confusion, Yokoya quickly made contact with four other people.
+
+As a result, everyone became infected. After making contact with people to rapidly spread the infection, Yokoya then made contact with Fatso and Ponytail. By this time, Fatso and Ponytail had secretly made contact with each other to generate vaccines, and they used those vaccines to turn Yokoya "healthy."
+
+Specifically: Bangs and Fatso made contact with each other, giving both the status Healthy (+1). One of the two made contact with Yokoya; that person lost one vaccine and became infected, while Yokoya became healthy.
+
+Next, Yokoya made contact with the other remaining person holding Healthy (+1), turning that person into Healthy (+2) while Yokoya became Healthy (+1). The person with Healthy (+2) then made contact with the accomplice who had been infected from touching Yokoya earlier; that person became Infected (+1), while the previously infected accomplice became healthy. Finally, the Infected (+1) player pressed the Activate button and became healthy.
+
+=> All 3 members of Yokoya's group held the Healthy status while everyone else was infected. Those 3 became the top-ranking players in the practice match and received the privilege of not being selected as a "carrier" in the main match of the preliminary round.
+
+This was the very first step in Akiyama's strategy—he was laying the foundational bricks of his plan right at this stage. By exposing Yokoya's strategy to everyone, Akiyama sparked a wave of outrage directed at Yokoya. This exact emotion from the crowd was what Akiyama needed.
+
+Even though Akiyama could not stop Yokoya's plan in the cradle, he decided to make a different move by weaponizing the very negative consequences born from Yokoya's strategy to build the foundation of his own. By exposing Yokoya's scheme, Akiyama initially planted a terrible impression of Yokoya—as well as his despicable nature—into everyone's minds. **(1)**
+
+Afterward, the practice match ended, everyone's statuses were reshuffled, and the top three players from the trial round were excluded from being chosen as carriers. Each round lasted 30 minutes, for a total of three rounds, spanning an hour and a half. The situation was that Nao and Akiyama were both healthy, while Akagi was infected.
+
+Akiyama continued his analysis, both pointing out the flaws in Nao's strategy and thinking ahead to the next step in Yokoya's plan. Starting from the simplest thought: Yokoya's goal is to win this game, right? So what does Yokoya need in order to win? Obviously, he needs the final outcome for both himself and his accomplices to be the "Healthy +4" status.
+
+Right at this moment, having finished the trial round and earned the privilege of guaranteed immunity from being selected as a carrier, if the 3 of them make contact with one another, each will hold the "Healthy +2" status. That means Yokoya needs at least 2 more people to join his group for him to reach Healthy +4.
+
+Akiyama accurately predicted Yokoya's next move here. Under normal circumstances, Yokoya would leverage his confirmed healthy status as a premise to lure other players in, having to find a way to prove he was healthy to everyone. However, due to Akiyama's earlier exposure, every player here already visually recognized Yokoya's 3-person group as being in the Healthy state.
+
+Akiyama was certain Yokoya would persuade people to join his side. Yet because Akiyama had previously exposed Yokoya's true nature and made everyone harbor animosity toward him, could Yokoya still succeed in recruiting people?
+
+The answer is yes! Humans are inherently selfish creatures; they always follow a common pattern of pursuing their own self-interest and constantly searching for a way to survive whenever they are lost. When shrouded in darkness, human instinct is to seek or create a source of light; when driven into a dead end, human instinct is to desperately grasp at any lifeline that can pull them out of that blind, helpless state.
+
+The players here, so to speak, are just ordinary people. They are currently confused and disoriented due to the complexity of the game's rules, as well as paranoid about whether someone will stab them in the back like in the previous round. Precisely because they are lost, Yokoya is certain they will desperately turn to him when he offers them a lifeline to pull them out of this dead end.
+
+Yokoya began persuading everyone to join his side, presenting his arguments and reasoning:
+
+* We welcome anyone to join our group—even infected players are no exception; you will still be welcomed and contacted as usual.
+* The three of us have already made contact, so each of us now holds two doses of vaccine. If one healthy person joins now, all four of us will become Healthy (+3). In the event that the newcomer is a carrier, the result will become Healthy (+2), Healthy (+3), and Healthy (+3), while the infected person will become Healthy (+1).
+* There is only one condition for equal treatment: the order of joining. Whoever comes first will be given priority to join the group; once we reach the winning headcount, we will immediately close registration.
+
+Just as Yokoya predicted, all the other players desperately rushed toward Yokoya. Up to this point, Yokoya's strategy had come into full view, which can be summarized in two main steps:
+
+* After reading the rules and hearing Nao's strategy, Yokoya came up with the idea of using his "carrier" status to spread the disease while secretly orchestrating things so that only he and his accomplices were healthy in this trial round.
+* After securing the privilege of guaranteed immunity from infection, he leveraged that very privilege in tandem with the collective psychological pattern of the players—which he had deliberately engineered through the previous step—to rapidly gather enough members to clear this round.
+
+It is clear that Yokoya's strategy is concise, aimed at absolute efficiency and a blitzkrieg victory. From the very beginning of the game, Yokoya laid the groundwork to snowball the entire match, taking just 1 trial round and 10 minutes to see through the core of the game and the psychological behavior of the group before him to end the match immediately.
+
+Akiyama had foreseen Yokoya's entire strategy as analyzed above and had anticipated that he would lure other players in like this. At this moment, he began executing the second step of his strategy.
+
+Even before Yokoya started luring other players in, Akiyama ordered Akagi (a member on his side who held the "Infected" status) to run to the very front when Yokoya spoke. This was Premise **(2)**.
+
+Returning to the immediate scene, just as everyone was rushing toward Yokoya, Akiyama swiftly stopped them, declaring: the moment you take a step forward, you will immediately lose; the very first person to fall under Yokoya's banner will 100% be a loser.
+
+Akiyama laid out his arguments:
+
+* The proposal Yokoya just made is brilliant—its brilliance lies in recruiting equally without discriminating between "Healthy" and "Infected." In other words, this is an offer from which an "Infected" player benefits far more than a "Healthy" player. That also means the very first person to respond to Yokoya's call has an extremely high probability of being a carrier.
+* Yokoya's plan is clever, sure, but if it were me, I would exploit it in reverse. I would stay put and observe who the carrier is.
+* Those who are "Healthy" should do as I do and stand still, because there is an even better method—namely: wait for one person to run over to the other side, and the remaining eight people will form a group.
+* As I just said, the first person to step out is almost 100% a carrier. If Yokoya's side adds a carrier, they won't be able to generate enough vaccines, whereas on our side, with only one carrier among eight people, we have more than enough to fulfill the game's Healthy (+4) quota.
+
+**Once one carrier has crossed over to Yokoya's side**, eight people remain with only one carrier; in the event that the carrier doesn't dare reveal their identity, Akiyama will conduct contacts using the following strategy: Akiyama divides the 8 people into two teams of 4, where each member of one team makes contact with the four members of the opposing team simultaneously and sequentially.
+
+Starting from the third contact onward through the subsequent rounds, after making contact, each person must enter the room to check their status; if someone holds the Infected (+n) status, they must press the Activate button before continuing contacts in sequence. After making contact with all four members of the opposing side, they loop back from the beginning to make contact one more time. Afterward, each person makes contact with the three members of their own team. Specific diagram, assuming #1 is the infected player:
+
+|**Contact Round**|**Contact Pairs**|**Post-Contact Results**|**Overview & Action in Examination Room**|
+|:-|:-|:-|:-|
+|**Round 1**|(a) 1 Infected  5 Healthy (b) 2 Healthy x 6 Healthy (c) 3 Healthy x 7 Healthy (d) 4 Healthy x8 Healthy|(a) 1 Infected and 5 Infected (b) 2 Healthy (+1) and 6 Healthy (+1) (c) 3 Healthy (+1) and 7 Healthy (+1) (d) 4 Healthy (+1) and 8 Healthy (+1)|• **2 Infected:** 1, 5 (0) • **6 Healthy:** 2, 3, 4, 6, 7, 8 (+1)|
+|**Round 2**|(a) 1 Infected x 6 Healthy (+1) (b) 2 Healthy (+1) x 7 Healthy (+1) (c) 3 Healthy (+1) x 8 Healthy (+1) (d) 4 Healthy (+1) x 5 Infected|(a) 1 Healthy and 6 Infected (b) 2 Healthy (+2) and 7 Healthy (+2) (c) 3 Healthy (+2) and 8 Healthy (+2) (d) 4 Infected and 5 Healthy|• **2 Infected:** 4, 6 (0) • **6 Healthy:** 1, 5 (0); 2, 3, 7, 8 (+2)|
+|**Round 3**|(a) 1 Healthy x 7 Healthy (+2) (b) 2 Healthy (+2) x 8 Healthy (+2) (c) 3 Healthy (+2) x 5 Healthy (d) 4 Infected x 6 Infected|(a) 1 Healthy (+1) and 7 Healthy (+3) (b) 2 Healthy (+3) and 8 Healthy (+3) (c) 3 Healthy (+3) and 5 Healthy (+1) (d) 4 Infected and 6 Infected|• **2 Infected:** 4, 6 (0) • **6 Healthy:** 1, 5 (+1); 2, 3, 7, 8 (+3) • **Examination Room:** 4 and 6 are both infected with 0 vaccines,|
+|**Round 4**|(a) 1 Healthy (+1) x8 Healthy (+3) (b) 2 Healthy (+3) x 5 Healthy (+1) (c) 3 Healthy (+3) x 6 Infected (d) 4 Infected x 7 Healthy (+3)|(a) 1 Healthy (+2) and 8 Healthy (+4) (b) 2 Healthy (+4) and 5 Healthy (+2) (c) 3 Infected (+2) and 6 Healthy (d) 4 Healthy and 7 Infected (+2)|• **Examination Room:** 3 and 7 see that they are infected and press the **Activate** button => becoming 3 Healthy (+1) and 7 Healthy (+1). • **Final Result (0 Infected):** All 8 players are Healthy|
+
+Next is repeating the round-robin contact one more time.
+
+The reason is that according to the game's rules, one person making contact with another can generate only one dose of vaccine; intentionally making repeated contact with the same person is futile. There are 12 players on the field, so a maximum of 11 vaccine doses can be generated. However, according to the diagram above, several pairs made contact with each other without generating a vaccine because one of the two was infected; therefore, if they make contact again while in a healthy state, they can generate vaccines. Specifically, those pairs are: 1 and 5, 1 and 6, 4 and 5, 4 and 6, 3 and 6, 4 and 7.
+
+**Stage 1: Second Round-Robin Contact Between the Two Teams**
+
+|**Contact Round**|**Contact Pairs**|**Post-Contact Results**|**Mechanism Notes**|
+|:-|:-|:-|:-|
+|**Round 1**|(a) 1 Healthy (+2) x 5 Healthy (+2) (b) 2 Healthy (+4) x 6 Healthy (0) (c) 3 Healthy (+1) x 7 Healthy (+1) (d) 4 Healthy (0) x 8 Healthy (+4)|(a) 1 Healthy (+3) and 5 Healthy (+3) (b), (c), (d): **Unchanged**|Only pair (1, 5) had never generated vaccines together in the previous cycle; the remaining pairs already had|
+|**Round 2**|(a) 1 Healthy (+3) x 6 Healthy (0) (b) 2 Healthy (+4) x 7 Healthy (+1) (c) 3 Healthy (+1) x 8 Healthy (+4) (d) 4 Healthy (0) x 5 Healthy (+3)|(a) 1 Healthy (+4) and 6 Healthy (+1) (d) 4 Healthy (+1) and 5 Healthy (+4) (b), (c): **Unchanged**|Pairs (1, 6) and (4, 5) had an infected party during the previous cycle|
+|**Round 3**|(a) 1 Healthy (+4) x 7 Healthy (+1) (b) 2 Healthy (+4) x 8 Healthy (+4) (c) 3 Healthy (+1) x 5 Healthy (+4) (d) 4 Healthy (+1) x 6 Healthy (+1)|(d) 4 Healthy (+2) and 6 Healthy (+2) (a), (b), (c): **Unchanged**|Pair (4, 6) were both infected in the previous cycle|
+|**Round 4**|(a) 1 Healthy (+4) x 8 Healthy (+4) (b) 2 Healthy (+4) x 5 Healthy (+4) (c) 3 Healthy (+1) x 6 Healthy (+2) (d) 4 Healthy (+2)  7 Healthy (+1)|(c) 3 Healthy (+2) and 6 Healthy (+3) (d) 4 Healthy (+3) and 7 Healthy (+2) (a), (b): **Unchanged**|Pairs (3, 6) and (4, 7) had an infected party in the previous cycle|
+|**Stage 1 Summary**|**Completion of 2 Cross-Team Cycles**|• **Team 1:** 1 (+4), 2 (+4), 3 (+2), 4 (+3) • **Team 2:** 5 (+4), 6 (+3), 7 (+2), 8 (+4)|Every possible vaccine-generating pair between the two teams has been fully utilized.|
+
+**Stage 2: Internal Contact Within Each Team**
+
+Because members within the same team have never made contact with one another, each player sequentially making contact with their 3 remaining teammates will receive an additional +3 vaccines:
+
+|**Team**|**Player (Prior Status)**|**Internal Contacts**|**Final Result**|
+|:-|:-|:-|:-|
+|**Team 1**|1 Healthy (+4) 2 Healthy (+4) 3 Healthy (+2) 4 Healthy (+3)|Contacts (2; 3; 4) Contacts (1; 3; 4) Contacts (1; 2; 4) Contacts (1; 2; 3)|**1 Healthy (+7)** **2 Healthy (+7)** **3 Healthy (+5)** **4 Healthy (+6)**|
+|**Team 2**|5 Healthy (+4) 6 Healthy (+3) 7 Healthy (+2) 8 Healthy (+4)|Contacts (6; 7; 8) Contacts (5; 7; 8) Contacts (5; 6; 8) Contacts (5; 6; 7)|**5 Healthy (+7)** **6 Healthy (+6)** **7 Healthy (+5)** **8 Healthy (+7)**|
+
+=> Sufficient and exceeding the Healthy (+4) standard to advance to the next round. Above all, the biggest plus of this method is that it drives the three swindlers—whom everyone holds a grudge against—into a dead end.
+
+This explanation from Akiyama poured a bucket of cold water over all the players present. They might not have understood the logic behind Akiyama's explanation, but they certainly understood two things from his words.
+
+First, anyone who desperately runs toward Yokoya is very likely a carrier **(3A)**.
+
+Second, there is a rational strategy to win this round without relying on Yokoya. It brought everyone back from their previous state of disorientation and helplessness to a state of calm. They no longer looked to Yokoya's strategy as their sole escape route, instead leaning toward Akiyama's tactic **(3B)**. Why was that?
+
+To help everyone understand this, we should mention a famous experiment: the **Ultimatum Game**, a classic experiment in game theory and behavioral economics. The mechanism of the game works as follows:
+
+* **The Proposer (A):** Is given a fixed sum of money and proposes a split ratio to B
+* **The Responder (B):** Only has the power to **Accept** or **Reject**.
+
+In the experiment, the following situation occurred: A had to split $100 between A and B for both sides to receive money. At this point, A could have chosen a fair split, yet surprisingly, A offered B just $1!
+
+A explained to B to rethink the essence of the game. Why did both A and B participate in this game? Obviously, to get money. This is the core—the primary motivation for both to take part in the experiment. Because the ultimate goal is to receive money, logically, no matter how little A offers B, B should accept, because if B refuses, forget $1—B won't get anything at all.
+
+According to A's logic, B should have accepted. Yet the result went completely against that reasoning: B rejected it without a second thought. When asked why he did that, B replied that he had understood the essence of the game from the start and would have agreed to an unfair split like 20:80 or 30:70, but when A offered that 1:99 split, he simply couldn't accept it. Even though he knew the goal was to get money and getting $1 was better than getting nothing, B couldn't stomach A's smug, triumphant arrogance and flatly refused. He would rather get nothing than let A satisfy his ego.
+
+Indeed, humans are selfish creatures; they can lower their ego to accept a reasonable benefit for themselves. However, one must remember that humans also possess something called self-respect. They will not tolerate an arrogant person trampling on their pride if they can help it, and they will readily push back if the price is low enough not to hurt them too severely.
+
+Akiyama understood this psychological model well. That is precisely why he exposed Yokoya's true nature from the very beginning, creating Premise **(1)**. Premise **(1)** supports Premise **(3)** to prevent Yokoya's strategy from succeeding in its final steps.
+
+Akiyama didn't need to do something lofty and unrealistic like reading the detailed emotions of every single player; instead, he understood the exact crowd psychology model that would work in his favor, steering them toward the mental state he desired and thereby producing the exact outcome he was aiming for.
+
+Heeding Akiyama's words, the 9 players not belonging to Yokoya's group gathered in a corner of the warehouse. This was to keep watch over one another so that no one would sneak off to defect to Akiyama. However, the carriers dared not step forward, making contact impossible. Round 1 ended; everyone took a 10-minute break before starting Round 2.
+
+Akiyama further instructed Akagi to stand guard near Yokoya's spot—if he saw anyone looking like they were about to switch sides, he was to rush in and make contact first **(4)**.
+
+This action carried profound significance for everyone. Due to Akiyama's prior influence, every player here shared a common thought: anyone desperate to join Yokoya's side was very likely an infected player **(3A)**.
+
+They began recalling **(2)**, combined it with his current behavior **(4)**, and connected it to **(3A)**, thereby arriving at a conclusion: Akagi was very likely an infected player **(5)**.
+
+Why did Akiyama take such a roundabout route to plant the idea that Akagi was infected into everyone's heads? As explained above, because everyone had just been tricked by Yokoya's bluff in the practice match, even if someone stood up and declared *"I am infected,"* nobody would believe it anymore.
+
+So why did Akiyama need **(5)**? The answer lies in his next strategy.
+
+Break time ended, and Round 2 began. Akiyama told everyone he had a way to determine who the carriers were. Akiyama used a stick suspending two balls on two strings—one longer string and one shorter string. Akiyama demonstrated the ball attached to the longer string suddenly beginning to swing; knowing full well that none of them knew this trick, Akiyama began bluffing. He claimed that only one ball swung just now because it was reacting to signals emitted from the watches.
+
+=> First, Akiyama introduced himself as having worked in electronic circuit board repair, and described a non-existent circuit board capable of assessing a patient's condition and emitting different signals depending on each state. Akiyama used sophisticated technical jargon that sounded completely plausible to make it more convincing, lying that this circuit board was used inside the watches everyone was wearing—which meant the watches were also capable of emitting different signals depending on each player's status.
+
+Specifically, it could determine Healthy and Infected statuses based on bringing a watch close to Akiyama's stick suspending the two balls on the short and long strings; whichever string moved would identify that person's status. When Akiyama brought his own watch near the two balls, the ball on the long string moved; Akiyama claimed he himself was healthy, so if someone's watch made the long string move, that person was healthy. Yet to be even more certain, since there were only two carriers, if three people made the long string move, those three were guaranteed to be healthy.
+
+In reality, this had nothing to do with signals emitted by the watches—Akiyama was intentionally making the two balls swing. The trick behind this illusion is as follows:
+
+* The magic trick allowing only one of the two balls to swing begins by keeping both balls seemingly motionless... yet in reality, both balls are subtly swaying back and forth, and the period of motion of a swinging ball is determined by the length of its string.
+* The period remains identical regardless of the width of the swing; by twisting the stick at the exact same tempo as the period of the swinging ball you wish to move, the cycle of that swinging ball resonates with the twisting motion of the stick, amplifying its swing.
+
+Akiyama grabbed Akagi to test the pendulum; this time, the short string swung, and Akiyama told everyone this meant either Akiyama or "Bandana" Akagi was a carrier.
+
+Next, Akiyama tested Nao, and the long string swung. Akiyama stated that if one more person swung the long string, Akiyama would be proven healthy, and they could confirm the long string meant Healthy. He declared that those confirmed healthy could actively continue generating as many vaccines as possible—victory was just a blink of an eye away.
+
+Afterward, Muscle volunteered to be tested. Akiyama knew Muscle held the Healthy status, so he made the long string swing. Akiyama was certain Muscle was healthy because, up to this point, he had meticulously laid down "three stepping stones":
+
+First, during the pendulum test, Akiyama had explained that the short string swinging indicated infection—though as one member pointed out, the short string could just as easily correspond to Healthy and the long string to Infected. However, everyone's minds had already been deeply engraved with the thought *"Akagi is probably a carrier"* **(5)**. Therefore, when they saw Akagi swing the short string, they readily accepted the *"short string = infected"* rule Akiyama presented.
+
+Second, by semi-forcibly conducting the pendulum test on three people in a row—Akiyama, Akagi, and Nao—he imposed a situation where two people swung the long string and one swung the short string. Akiyama utilized the psychological trick known as the "Gambler's Fallacy." Among 9 people, there were two carriers, making the Healthy-to-Infected ratio 7:2. After 3 out of 9 people took the test, the ratio split 2:1; in that situation, if you ask whether the "2" side in that 2:1 split represents Healthy or Infected, people will automatically assign *"definitely Healthy"*—and every player completely bought Akiyama's words.
+
+The third stepping stone was this exact statement: *"Those who are confirmed healthy can actively continue generating vaccines."* At that moment, Akiyama made no mention whatsoever of Akagi's fate; with that remark, healthy players would eagerly look forward to using the pendulum test to prove themselves. Conversely, carriers—not knowing what would become of them and seeing how Akagi was treated—would harbor a negative hope along the lines of *"if only this test didn't work."*
+
+As a result, he created a situation in which only healthy players would actively volunteer themselves for the experiment. Thus, one could determine that Muscle—the very first person to sign up for the test—was nearly 100% healthy.
+
+With the strategy laid out before him, Akiyama succeeded in getting himself, Gel-head, and Muscle to Healthy (+4).
+
+Akiyama's strategy stretched all the way back to the very beginning—the exact moment Yokoya's strategy started—leveraging the consequences of Yokoya's strategy to generate crucial premises. **(1)** gave rise to **(3A)** and **(3B)**; **(3B)** prevented Yokoya's strategy from completing and created the conditions for **(2)** and **(4)** to take shape; **(2)** and **(4)** then combined with **(3A)** to produce **(5)**; and from **(5)** emerged the final strategy.

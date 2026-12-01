@@ -1,0 +1,45 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: the-courier-s-interrogation-of-silus-fallout-new-vegas
+category: doc
+title: 'The Courier''s Interrogation of Silus (Fallout: New Vegas)'
+alt_titles:
+- Silus treatment
+authors:
+- name: ifeel_invincible
+  reddit: ifeel_invincible
+  id: ifeel-invincible
+  source: reddit-post
+series:
+- fallout-new-vegas
+characters:
+- the-courier
+- silus
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y8qjwo/silus_treatment/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 717
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: s774o4ophm4i1
+      bytes: 21680
+      sha256: 4e27b607d0218f15c8da2e401e14ce8ed666bd46ab1fcad5f17b159b4b45b5a2
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

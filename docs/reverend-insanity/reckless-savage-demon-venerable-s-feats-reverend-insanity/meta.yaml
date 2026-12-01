@@ -1,0 +1,64 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: reckless-savage-demon-venerable-s-feats-reverend-insanity
+category: doc
+title: Reckless Savage Demon Venerable's Feats (Reverend Insanity)
+alt_titles:
+- Reckless Savage Demon Venerable feats
+authors:
+- name: God_killer1
+  reddit: God_killer1
+  id: god-killer1
+  source: reddit-post
+series:
+- reverend-insanity
+characters:
+- reckless-savage-demon-venerable
+- fang-yuan
+tags:
+- feats
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y8uxlb/reckless_savage_demon_venerable_feats/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 1265
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: qqlrv1tohn4i1
+      px:
+      - 1200
+      - 1600
+      bytes: 217159
+      sha256: 6f9f6818f3d7497dce36c8c4bff858c6a2d23c7fd4964a232697f4e04d9c960e
+    - format: jpg
+      name: image-2.jpg
+      media_id: yk9473tohn4i1
+      px:
+      - 736
+      - 1253
+      bytes: 81405
+      sha256: 169f440ffb3adb38776e55bcba40a89525a7620df409258d5c39eff676b2d363
+    - format: jpg
+      name: image-3.jpg
+      media_id: 2wv942tohn4i1
+      px:
+      - 640
+      - 640
+      bytes: 78653
+      sha256: 4f7998410ebbf45218324367f920d65334d5ff76a229497974e198b2fa3e370a
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

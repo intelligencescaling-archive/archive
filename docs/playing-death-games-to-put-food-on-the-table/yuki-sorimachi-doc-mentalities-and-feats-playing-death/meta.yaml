@@ -1,0 +1,57 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: yuki-sorimachi-doc-mentalities-and-feats-playing-death
+category: doc
+title: 'Yuki Sorimachi Doc: Mentalities and Feats (Playing Death Games to Put Food on the Table)'
+alt_titles:
+- The Phantom
+- With Volume 11 Releasing in About a Month, Thought I'd Share This Random Doc I Made on Yuki Sorimachi
+authors:
+- name: Kakarot362
+  reddit: EggApprehensive7792
+  id: kakarot362
+  source: reddit-post
+series:
+- playing-death-games-to-put-food-on-the-table
+characters:
+- yuki-sorimachi
+tags:
+- feats
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1GsCRR7vRq_-HvqqNBZxYvQHNJERzMKFFmXBLDDP7o4A
+    google_id: 1GsCRR7vRq_-HvqqNBZxYvQHNJERzMKFFmXBLDDP7o4A
+  capture:
+    status: complete
+    date: '2026-12-01'
+    pages: 11
+    words: 5160
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 179372
+      sha256: 671a0a8a6e6258ead9f6bcef9724896ffc345f986eed361c5c6d3906db176f91
+    - format: docx
+      name: document.docx
+      bytes: 289472
+      sha256: cc46f803e55417f47298d5fabeac671d08e8f128e83afe1886336a48fcf307dc
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1y3tsdk/
+  note: 'Shared by u/EggApprehensive7792 in a post on 2026-11-23: With Volume 11 Releasing in About a Month, Thought I''d Share This Random Doc I Made on Yuki Sorimach'
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: hannibal-is-nigh-omniscient-debunked-hannibal
+category: doc
+title: '''Hannibal Is Nigh-Omniscient'' Debunked (Hannibal)'
+alt_titles:
+- '"Hannibal is Nigh-Omniscient" DEBUNKED!'
+authors:
+- name: Mister_MxyzptIk_
+  reddit: Mister_MxyzptIk_
+  id: mister-mxyzptik
+  source: reddit-post
+series:
+- hannibal
+characters:
+- hannibal-lecter
+tags:
+- debunk
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y95pwr/hannibal_is_nighomniscient_debunked/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 1407
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: nage7csyhq4i1
+      bytes: 62163
+      sha256: bdadbe99e146bb6fb2f46f90e160f11aeb68ab45a8af1e9212e5e7789bfd1092
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

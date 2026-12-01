@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: liar-game-is-easy-to-analyze-debunked-yokoya-and-akiyama
+category: doc
+title: '''Liar Game Is Easy to Analyze'' Debunked: Yokoya and Akiyama Reasoning Feats (Liar Game)'
+alt_titles:
+- '"Liar game is Easy to analyze" Debunked | Yokoya And Akiyama Reasoning buff''s.'
+authors:
+- name: Enough-Champion-3805
+  reddit: Enough-Champion-3805
+  id: enough-champion-3805
+  source: reddit-post
+series:
+- liar-game
+characters:
+- akiyama-shinichi
+- yokoya-norihiko
+tags:
+- debunk
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y6lz86/liar_game_is_easy_to_analyze_debunked_yokoya_and/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 1473
+    files:
+    - format: png
+      name: image-1.png
+      media_id: a0n8d669k34i1
+      px:
+      - 799
+      - 1176
+      bytes: 289603
+      sha256: 5c6443ad81e2eb0c119ac327acaf4dd2fa403270bd8d9c03bdccd0513cccdad4
+    - format: png
+      name: image-2.png
+      media_id: 8fzng7d9k34i1
+      px:
+      - 799
+      - 1171
+      bytes: 248972
+      sha256: ee99f6b19db68a62e006053b45aa7571bf69e38a0d0e7fecb1d2ae3bfeecf83f
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

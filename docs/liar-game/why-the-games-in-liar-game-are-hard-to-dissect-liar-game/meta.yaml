@@ -1,0 +1,45 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: why-the-games-in-liar-game-are-hard-to-dissect-liar-game
+category: doc
+title: Why the Games in Liar Game Are Hard to Dissect (Liar Game)
+alt_titles:
+- The games in Liar Game are genuinely difficult to dissect and comprehend at those deeper layers of logic.
+authors:
+- name: Fun-Fold9539
+  reddit: Fun-Fold9539
+  id: fun-fold9539
+  source: reddit-post
+series:
+- liar-game
+characters:
+- akiyama-shinichi
+- yokoya-norihiko
+tags:
+- debunk
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y3e6jk/the_games_in_liar_game_are_genuinely_difficult_to/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 2004
+    files:
+    - format: png
+      name: image-1.png
+      media_id: sebm94wu1c3i1
+      bytes: 605117
+      sha256: ff1bbfb5ee7649c7f5bfc6ae12e01d3c93798fc80d126f004998d4364400dc9c
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

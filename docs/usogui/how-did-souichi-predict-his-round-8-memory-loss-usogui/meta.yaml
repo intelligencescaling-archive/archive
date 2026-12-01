@@ -1,0 +1,103 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: how-did-souichi-predict-his-round-8-memory-loss-usogui
+category: doc
+title: How Did Souichi Predict His Round 8 Memory Loss? (Usogui)
+alt_titles:
+- How did Souichi predict his round 8 memory loss?
+authors:
+- name: RedDeathSwayOverAll
+  reddit: RedDeathSwayOverAll
+  id: reddeathswayoverall
+  source: reddit-post
+series:
+- usogui
+characters:
+- kiruma-souichi
+tags:
+- analysis
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y61zlw/how_did_souichi_predict_his_round_8_memory_loss/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 859
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 8vrbvwekry3i1
+      px:
+      - 844
+      - 1200
+      bytes: 272480
+      sha256: a7e53565d4f970da2360b8ba50c0c98b5a26f73a3a3dd6aa613094120cf71ee0
+    - format: jpg
+      name: image-2.jpg
+      media_id: xbcgfahkry3i1
+      px:
+      - 844
+      - 1200
+      bytes: 296142
+      sha256: f8ac0280c8554e05195a4b4ee56bff796ab207ef9008ec26f6979927c4d3cfa0
+    - format: jpg
+      name: image-3.jpg
+      media_id: hy9g8djkry3i1
+      px:
+      - 844
+      - 1200
+      bytes: 248305
+      sha256: c9c5fd7031a5ffa788ac265d3c739d05d16bfe2182224218f43f6abcbbbf3404
+    - format: jpg
+      name: image-4.jpg
+      media_id: x0jqcbmkry3i1
+      px:
+      - 844
+      - 1200
+      bytes: 275511
+      sha256: d8864b1b5942e5f693bbd3187be926318f393c3a172df098e8a244266501d3f4
+    - format: jpg
+      name: image-5.jpg
+      media_id: ur5c6hpkry3i1
+      px:
+      - 844
+      - 1200
+      bytes: 271570
+      sha256: 19c294fd8b427fa6c0e51fe01c9d8eb856d683bcc4e2997b70b6dd4c05e97a97
+    - format: jpg
+      name: image-6.jpg
+      media_id: hozdejrkry3i1
+      px:
+      - 844
+      - 1200
+      bytes: 253890
+      sha256: a63da192326c0c8c1afe47c2d2476d01f654e21fe013b341d094c59da3d65b83
+    - format: jpg
+      name: image-7.jpg
+      media_id: 1xy49ltkry3i1
+      px:
+      - 844
+      - 1200
+      bytes: 243352
+      sha256: b942e50f312514b9d2f67de79a5e0c9898b1b531ff11e309d5d7f38fd54599e6
+    - format: jpg
+      name: image-8.jpg
+      media_id: rxmfiovkry3i1
+      px:
+      - 844
+      - 1200
+      bytes: 224707
+      sha256: 8d1242d3e7b67cb8dd38b8991b63e0f78258ff5bec6017a2d88e2f9e8cb90518
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters

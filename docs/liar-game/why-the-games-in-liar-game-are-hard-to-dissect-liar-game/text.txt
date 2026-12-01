@@ -1,0 +1,74 @@
+The games in Liar Game are genuinely difficult to dissect and comprehend at those deeper layers of logic.
+
+Let's redefine this. *Liar Game* itself isn't hard to analyze—true, because most of the complex parts are already thoroughly broken down for you by the characters in the story. However, just because the characters explain it to you, and you read and understand all those explanations, doesn't mean the games in *Liar Game* are simple or easy to grasp.
+
+The hardest part about the games in *Liar Game* is the strictness of the rules. As you said, the setting in *Liar Game* is a closed environment with clearly established rules, but the catch is that the true rules aren't just laid out in front of you—they are hidden beneath the surface rules and require hardcore logical thinking to uncover. The rulebooks are specifically designed to exploit human common sense, tricking players into overlooking factors they take for granted. *Liar Game* always has hidden mechanics, and those with superior minds will see that deeper layer of logic, building strategies around those hidden mechanics to completely outclass anyone thinking at a lower level.
+
+Take the two most quintessential examples in my opinion: the Contraband Game and the Pandemic Game. In the Contraband Game, the hidden rule—or deeper layer of logic—is when Akiyama explains the true nature of victory in this game. A surface-level explanation won't do its depth justice, so I'll try to break it down completely:
+
+Akiyama starts by asking, *"What is everyone's true objective in this game?"* Naturally, anyone would answer: to win and make money. Yet, Akiyama points out that this exact mindset is completely flawed. Recall the basic rules of the game: you withdraw money from the opposing country's ATM, get it past the inspection round, and deposit it into an offshore bank account. There are 50 rounds in total, and whoever ends up with the most money in their offshore account wins. And there are plenty of ways to accumulate that money: one is by blocking smuggling attempts as an inspector, and another is by having an opposing inspector falsely call "Doubt" on you so you receive compensation.
+
+Then Akiyama poses another question: *"Does the team with the most money in their offshore account actually make more money?"* The answer, of course, is no. The total money they walk away with at the end of the game isn't limited to what's in their offshore account—it also includes whatever money remains inside their own country's ATM. When the game ends, any funds the opponents failed to smuggle out of their ATM are split equally among the team members. Therefore, what truly matters aren't the numbers displayed on the electronic scoreboard, but rather the hidden figures lurking in the shadow of their offshore bank accounts.
+
+**Actual Score Simulation Table 1** For example, suppose the Southern Country (South) successfully smuggles 500 million from the Northern Country's (North) ATM and earns 1.5 billion from inspections. Meanwhile, North manages to extract 2.7 billion from South's ATM, but loses 1.5 billion (to South when South's members act as inspectors).
+
+|**Calculation Category**|**Northern Country (North)**|**Southern Country (South)**|
+|:-|:-|:-|
+|**Transaction Details**|• Starting funds: 0.9 billion • Extracted from South's ATM: 2.7 billion • Lost to South (via inspection): 1.5 billion|• Starting funds: 0.9 billion • Extracted from North's ATM: 0.5 billion • Earned from inspections: 1.5 billion|
+|**Final Offshore Account (B)**|0.9 + 2.7 - 1.5 =$ **2.1 billion**|0.9 + 0.5 + 1.5 = **2.9 billion**|
+|**Remaining in Own ATM (A)** *(untouched by opponent)*|**2.2 billion** *(left in North's ATM)*|**0 billion** *(North took all 2.7 billion)*|
+|**Final Total Money (T)**|2.1 + 2.2 = **4.3 billion**|2.9 + 0 = **2.9 billion**|
+|**Net Profit** *(after repaying 3.6B debt)*|**+700 million profit**|**-700 million in debt**|
+
+With this result, South becomes the nominal winner. Strange, isn't it? Despite losing, North walks away with a profit, while the supposed winning team is saddled with a 700-million debt! And that's not all. Because North lost, they can easily drop out of the tournament and take home a 700-million "souvenir." On the other hand, South is forced to advance to the next round while carrying an even heavier debt (since winners who wish to withdraw must forfeit half their prize money, whereas losers don't).
+
+What is the reason for this? It comes down to the fundamental difference between money earned through inspection versus money earned through smuggling. To illustrate this clearly, let's use mathematical expressions.
+
+Let X be the money earned from inspections, and Y be the money earned from smuggling. Because at the end of the game, whatever money the opponents failed to smuggle out of your ATM is divided equally among your team and added to the total funds in your team's third-country offshore bank account, we have the equation:
+
+T = A + B  (\*)
+
+*(Where A = the remaining money inside your ATM placed in the opposing country for them to smuggle from; B = the money in your offshore bank account in a third country; and T = the total money a team earns at the end of the game.)*
+
+Now let's analyze the difference in how X (inspection earnings) and Y (smuggling earnings) affect T:
+
+* **For money earned through inspections (X):** Equation (\*) becomes: T = (A - X) + (B + X)
+* As we can see, for every X earned, T does not change at all. Why? Earning money as an inspector simply means successfully blocking the opposing team from smuggling your money and transferring that amount into the inspector's offshore bank account. In essence, you are just moving money from A to B. This does not increase the team's overall total payout T whatsoever.
+* **For money earned through smuggling (Y):** Equation (\*) becomes: T = A + B + Y
+* With this equation, for every Y earned, T increases. Y is directly proportional to T, meaning the more you smuggle, the larger your team's total payout becomes. Smuggling more simultaneously increases your own team's T while reducing the opposing team's T (since the opponent's A decreases, dragging their T down with it).
+
+Returning to the example above, because North smuggled more (Y increased) while South mostly earned money through inspections (X increased), North's total T ended up much higher, whereas South's T didn't grow—in fact, it shrank (letting North smuggle reduced South's A). Although North had a higher T, their lower B meant they were labeled the "losers"—which actually worked in their favor since they could easily bow out with 700 million. Meanwhile, South was forced to move forward burdened with massive debt.
+
+=> In reality, the ideal scenario in this game is to smuggle as much money as possible while still losing the overall match. And the current game is heading in that exact direction.
+
+**Money Flow Breakdown at the End of Round 16**
+
+|**Transaction Category**|**Northern Country (North)**|**Southern Country (South)**|
+|:-|:-|:-|
+|**Financial Movements**|• Starting funds: 0.9 billion • Extracted from opponent's ATM: 790 million • Lost from failed smuggling: 490 million • Earned from inspections: 190.04 million • Guarantee/Compensation paid: -70.555 million |• Starting funds: 0.9 billion • Extracted from opponent's ATM: 381.16 million • Lost from failed smuggling: 190.04 million • Earned from inspections: 490 million • Guarantee/Compensation received from North: +70.555 million|
+|**Current Offshore Account (B)**|0.9 + 0.79 - 0.49 + 0.19004 - 0.070555 = **1,319,485,000 yen**|0.9 + 0.38116 - 0.19004 + 0.49 + 0.070555 = **1,651,675,000 yen**|
+
+According to the scoreboard above, South is in the lead. However, the initial total amount inside each country's ATM was 2.7 billion:
+
+* North withdrew 790 million, leaving the remaining balance in South's ATM at: 2.7−0.79=2.7 - 0.79 =2.7−0.79= **1.91 billion**.
+* South withdrew 381.16 million, leaving the remaining balance in North's ATM at: 2.7−0.38116=2.7 - 0.38116 =2.7−0.38116= **2.31884 billion**.
+
+Suppose the game ended right now. South would have a total of:
+
+1.651.675.000 (B) + 1.910.000.000 (remaining in South's ATM) = 3.561.675.000 yen
+
+=> They are still short of the 3.6 billion needed to repay their initial debt (400 million initial loan × 9 players). And naturally, Yokoya had calculated this scenario from the very beginning.
+
+Now let's look back at Yokoya's collusion plan with Kikuzawa. Yokoya promised to send Kikuzawa an amount equal to whatever he earned. In return, Kikuzawa leaked the exact amounts South was smuggling to Yokoya. Their alliance allowed Yokoya to block every single smuggling attempt from South. Conversely, Yokoya leaked the amounts North was going to smuggle to Kikuzawa, enabling Kikuzawa to intercept everything and rack up huge profits. To keep anyone from suspecting them, they set up an almost undetectable cover: Yokoya played the part of a clairvoyant, while Kikuzawa supposedly just guessed whether money was in the case or not. Their methods were intentionally made to look completely different.
+
+After repeatedly raking in money, Kikuzawa quickly became the ruler of South. Suddenly, Yokoya cut off the signals to Kikuzawa, forcing Kikuzawa to obey whatever Yokoya demanded. At this point, Yokoya's true objective finally came to light. Yokoya ordered Kikuzawa to permanently act as the inspector and let North's smugglers pass through repeatedly; in exchange, Yokoya would intentionally fail a few smuggling runs to pad Kikuzawa's offshore account. North continuously succeeding at smuggling meant accumulating massive Y, whereas South could only earn X. As analyzed earlier, the more Y increases, the higher the total payout T climbs. Conversely, earning more XXX leaves T completely unchanged.
+
+=> Yokoya's strategy caused North's total T to steadily rise while South's total T stagnated and continuously dropped.
+
+=> Yokoya had accounted for all of this the moment he proposed teaming up with Kikuzawa—unfortunately for him, Akiyama saw through and thwarted the scheme early on, while also deducing the true, most optimal form of victory in this game. All of this was just a cover for his real strategy later on.
+
+As you can see, the mechanics are clearly embedded within the logic of the initially announced rulebook, yet uncovering them requires high-level, multi-layered logical thinking. The Pandemic Game is another great example. Do you remember Akiyama's deduction in the early stages when he figured out Yokoya was the mastermind pulling the strings? Naturally, when an average person first hears the rules of the Pandemic Game, intuition leads them to assume that *"if an infected player carelessly makes contact with others, the pathogen will spread rapidly."* However, once you actually map out the transmission possibilities, you realize that—contrary to intuition—spreading the infection isn't easy at all, and a scenario where everyone gets infected is nearly impossible to occur naturally. Because Akiyama saw through to this underlying logic, he refused to accept the "common-sense" situation unfolding right in front of him and concluded that someone was rigging the game. It was from this exact layer of logic that he devised the method to corner Yokoya, expose his trickery, and lay the groundwork for his next strategy.
+
+People get trapped in the conventional assumption that "*Liar Game* is very easy to analyze," but let's reiterate this once more: easy to analyze =/= easy to understand. In my opinion, one of the main reasons *Liar Game* gets underestimated is precisely because it is built on such a rigid logical foundation and everything is explained in exhaustive detail. Once readers finish a chapter, they might grasp the surface-level logic, yet struggle to truly comprehend the deeper layers of reasoning—ultimately falling victim to the "Egg of Columbus" effect.
+
+Please, stop underestimating my GOAT.

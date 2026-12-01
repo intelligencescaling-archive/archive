@@ -1,0 +1,23 @@
+Debunking Hal
+
+1- Rubik's cube
+
+The document states verbatim: "To find the most effective solution for any pattern of a Rubik's cube, all the possibilities need to be considered." This is false, and it is demonstrably false: Therefore, the premise that "finding the most effective solution requires considering all possibilities" is not a simplification: it is an error in the theory of computation. Informed search with admissible heuristics exists precisely to avoid that.
+
+God's Number = 20. Rokicki, Kociemba, Davidson, and Dethridge proved in 2010 that any configuration can be solved in 20 moves or fewer (half-turn metric). An optimal solution is a sequence of ≤20 moves, not a traversal of 43 quintillion states.
+
+Korf (1997) solved cubes optimally using IDA\* with pattern databases, exploring on the order of 10⁹–10¹⁰ nodes in the worst cases. That is a billion times less than 43 quintillion.
+
+Kociemba's algorithm (two-phase) finds optimal or near-optimal solutions in fractions of a second on a laptop, exploring a microscopic fraction of the space.
+
+The cube is a mathematical group. The group structure is precisely what allows it to be solved without enumerating its elements. No one needs to list the 43 quintillion elements of the group to compose two permutations, just as no one needs to enumerate all integers to add 7 + 5.
+
+ Therefore, the premise that "finding the most effective solution requires considering all possibilities" is not a simplification: it is an error in the theory of computation. Informed search with admissible heuristics exists precisely to avoid that.
+
+2- 2SD \*
+
+1.If Hal’s subconscious muscle memory was still strong enough in R9T1 to override his amnesiac conscious will and force him to drop the handkerchief at 0 seconds, why didn't it stop him from turning around 1 second too early in R9T2?
+
+1. two minutes later, in the exact same round, Hal turns around and walks straight into Leap Second. If his subconscious can puppeteer his body to avoid ruining a plan, simply delaying his head-turn by one second in R9T2 would have bypassed Leap Second entirely and won him the game cleanly.
+
+Worse still, the document itself admits that Hal could have completely deactivated the Leap Second Route (shifting V2 to V1) simply by failing checks earlier, which "would've prevented Leap Second as a whole, meaning that the actual Resilience Battle would've happened sooner." Why would a genius who supposedly figured out his opponent's kill-shot in Round 1 actively help his opponent set up that kill-shot (V2), force himself into amnesia right before it triggers, and gamble his literal life on surviving it by 2 seconds? 2)In R2T2: The doc claims Hal formulated 2SD specifically because he noticed Yakou’s deteriorating hand/CPR condition. In R5T2–R6T1: The doc praises Hal for deliberately ruining Yakou’s CPR quality via stress and cognitive overload so that Baku wouldn't survive his 2nd Near-Death: "via cognitive overload Yakou's physical capabilities are lowered further... Because of Hal's previous Manipulation of Yakou, the latter is now in worse condition." In In Clarifications #2 & #4: The doc lists Hal’s Win-Con #3 as "Yakou's CPR successfully reviving Hal after Leap Second," and blames Hal’s death strictly on "the poor quality of Yakou's CPR and not because he misjudged how much his body can handle."

@@ -1,0 +1,59 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: the-elephant-head-case-and-zoyama-seita-in-scd-elephant-head
+category: doc
+title: The Elephant Head Case and Zoyama Seita in SCD (Elephant Head)
+alt_titles:
+- Elephant Head
+- Characters VS The Elephant Head Case (The second hardest case in Fiction)
+authors: []
+shared_by:
+- name: Born-Law-5191
+  reddit: Born-Law-5191
+  id: born-law-5191
+  source: reddit-post
+series:
+- elephant-head
+characters:
+- zoyama-seita
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1BZkplO06oYX-I9qGGsq7q6W0wwvXOYyW4YV08aUDw8A
+    google_id: 1BZkplO06oYX-I9qGGsq7q6W0wwvXOYyW4YV08aUDw8A
+  capture:
+    status: complete
+    date: '2026-12-01'
+    pages: 37
+    words: 13478
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 2197519
+      sha256: 97df5313394c2821c27751fdffeadae03073acc050b857fe92ecafd4126dc5f8
+    - format: docx
+      name: document.docx
+      bytes: 1673479
+      sha256: 7cab49ed528bfdf9dbfba91ede590e26302afe70fca656515ab0d206aba65e4e
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1y3sy3l/_/19t37mr5yrnmr/
+  note: 'Shared by u/Born-Law-5191 in a comment on 2026-11-23: Characters VS The Elephant Head Case (The second hardest case in Fiction)'
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

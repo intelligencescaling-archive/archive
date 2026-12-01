@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: ayanokoji-s-handling-of-hirata-classroom-of-the-elite
+category: doc
+title: Ayanokoji's Handling of Hirata (Classroom of the Elite)
+alt_titles:
+- Ayanokoji random feat analysis
+authors:
+- name: Valxn1e
+  reddit: Valxn1e
+  id: valxn1e
+  source: reddit-post
+series:
+- classroom-of-the-elite
+characters:
+- kiyotaka-ayanokoji
+tags:
+- feats
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y6tlj3/ayanokoji_random_feat_analysis/
+  capture:
+    status: complete
+    date: '2026-12-01'
+    words: 784
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: ucobpe7us54i1
+      bytes: 90172
+      sha256: 93b9dfdf50c13e0e435ff36c76bf12280b799d171ddea50b459f1e4d3381d3ac
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-11-30'
+review:
+  status: auto
+  check:
+  - characters
