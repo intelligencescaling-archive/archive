@@ -3,8 +3,7 @@ schema_version: 1
 id: joe-5x9-strategy
 category: doc
 title: Joe 5x9 strategy
-authors: []
-shared_by:
+authors:
 - name: United_Sleep_6357
   reddit: United_Sleep_6357
   id: united-sleep-6357

@@ -1,14 +1,14 @@
 # Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
 schema_version: 1
-id: tokuchi-toua-document-of-feats
+id: tokuchi-toua-documento-de-hazanas-one-outs
 category: doc
-title: Tokuchi Toua Document of Feats (One Outs)
+title: 'Tokuchi Toua: Documento de Hazañas (One Outs)'
 alt_titles:
-- English Tokuchi Toua — Documento de Hazañas — One Outs
-- Tokuchi Toua document
 - Tokuchi Toua — Documento de Hazañas — One Outs (Trabajo continuo)
+- Tokuchi Toua document
 authors:
 - name: Yashizu
+  reddit: Yashizu
   id: yashizu
   source: doc-text
 shared_by:
@@ -23,36 +23,10 @@ characters:
 tags:
 - feats
 - analysis
-language: en
+language: es
 completion: unknown
 parts:
-- title: English version
-  source:
-    type: google-doc
-    url: https://drive.google.com/open?id=1mcddEm_G6iYZfiV5SJUhLrFWUgPW0-lAaizKUKyjX_A
-    google_id: 1mcddEm_G6iYZfiV5SJUhLrFWUgPW0-lAaizKUKyjX_A
-  capture:
-    status: complete
-    date: '2026-12-01'
-    pages: 155
-    words: 59930
-    files:
-    - format: pdf
-      name: document.pdf
-      bytes: 5792705
-      sha256: b5defba60fc74b98cea52087fb788f84bfee78f96e92c8edfa67ebd3995e6500
-    - format: docx
-      name: document.docx
-      bytes: 4360232
-      sha256: 37b364b5731afe85c95fca871d01fd79da9b4369d3c5ddd69345a7084991793f
-    text:
-      file: text-1.txt
-      method: google-export
-    blocks:
-      file: blocks-1.json
-      v: 1
-- title: Spanish version
-  source:
+- source:
     type: google-doc
     url: https://drive.google.com/open?id=1RySCT1e-zHE2khy7K6VoPDFqppLCDTDZmyWRSGEAnqo
     google_id: 1RySCT1e-zHE2khy7K6VoPDFqppLCDTDZmyWRSGEAnqo
@@ -71,10 +45,10 @@ parts:
       bytes: 4362885
       sha256: 0a9928e4fbe77ae286c134d508aef7ca87f71da6be4a03dcab4a06b5d37e1a0d
     text:
-      file: text-2.txt
+      file: text.txt
       method: google-export
     blocks:
-      file: blocks-2.json
+      file: blocks.json
       v: 1
 found_in: []
 links:
@@ -85,5 +59,4 @@ added: '2026-11-30'
 review:
   status: auto
   check:
-  - authors
   - characters

@@ -812,6 +812,8 @@
   origin_medium: manga
 - id: orakamaono
   name: Orakamaono
+  aliases:
+  - Orokamono
   origin_medium: web-novel
 - id: oshi-no-ko
   name: Oshi no Ko

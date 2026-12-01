@@ -896,19 +896,12 @@
   name: ghostdog
 - id: ghs
   name: ghs
-  aliases:
-  - Gustavo
-  - Gustavo Sborz
   contacts:
   - platform: youtube
     handle: ghs48
   - platform: discord
     handle: ghs48_
-  - platform: discord
-    handle: gustavof43
-  - platform: youtube
-    handle: Gusstv48
-  note: 'same Discord gustavof43 (''disc: gustavof43 / ghsborz''); the Assane Diop doc ''made by: ghs'' gives YouTube Gusstv48 + Discord gustavof43'
+  note: one person across his docs (same Discord handle); in 2026-11 he replaced his older bylines and contacts with ghs48, so only those are listed
 - id: glittering-middle430
   name: Glittering-Middle430
   reddit:

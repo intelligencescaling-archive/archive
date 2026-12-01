@@ -6,7 +6,7 @@ title: Dr Frost DOC
 alt_titles:
 - Dr. Frost 1(PT-BR)
 authors:
-- name: Gustavo Sborz
+- name: ghs
   id: ghs
   source: doc-text
 series:
@@ -55,5 +55,4 @@ found_in:
 added: '2026-11-15'
 review:
   status: auto
-  check:
-  - authors
+  check: []
