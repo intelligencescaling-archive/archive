@@ -2,7 +2,7 @@
 # "item:<old item id>" and "g:<google id>" / "r:<reddit post id>", so old links are recognised without a
 # list of titles. Written by the maintainer's script: don't edit by hand.
 totals:
-  2026: 68
+  2026: 67
 authors:
 - id: mrdisintegrator
   name: MrDisintegrator
@@ -70,7 +70,6 @@ items:
   e1614180a5a46f08ff8a24dc: mrdisintegrator
   e4d6f134cec42d51b2c351db: satisfiedunsatisfied
   e5a68cd0b34688c97018b802: satisfiedunsatisfied
-  e5d86873f0caa03afc246260: satisfiedunsatisfied
   ee2a60430cfebe8c34f803fe: mrdisintegrator
   eeb4a7157590d66d15adf7fd: ''
   eedd10bc74659dc49c883b60: ''
@@ -116,7 +115,6 @@ links:
 - 886eb2c129a0a276b7c180f8
 - 886f04f2316b4b0220690c23
 - 88b6a123217e3deec72a0f9d
-- 8d0ad1137d3f6c482c9a4cbe
 - 8d5845849d96f44fe3eee942
 - 8e07db9544e90851862a84bb
 - 94a8ca65143ff0fdd729bbea
