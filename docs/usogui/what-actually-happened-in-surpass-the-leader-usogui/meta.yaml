@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: what-actually-happened-in-surpass-the-leader-usogui
+category: doc
+title: What Actually Happened in Surpass the Leader (Usogui)
+alt_titles:
+- What actually happened in Surpassing The Leader?
+authors:
+- name: Fun-Fold9539
+  reddit: Fun-Fold9539
+  id: fun-fold9539
+  source: reddit-post
+series:
+- usogui
+characters:
+- baku-madarame
+- kiruma-souichi
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yazrts/what_actually_happened_in_surpassing_the_leader/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 6633
+    files:
+    - format: png
+      name: image-1.png
+      media_id: z8pp0comn55i1
+      bytes: 1396310
+      sha256: 47165cfcfbf152ada9f739f3b1b7322bcf5b60f6936ed353ee9db637ac3512f7
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

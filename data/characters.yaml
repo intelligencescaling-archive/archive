@@ -127,6 +127,9 @@
 - id: arsene-lupin
   name: Arsene Lupin
   series: lupin
+- id: arsene-lupin-scp-foundation
+  name: Arsene Lupin
+  series: scp-foundation
 - id: asai-kei
   name: Asai Kei
   series: sakurada-reset
@@ -228,6 +231,9 @@
 - id: c-auguste-dupin
   name: C. Auguste Dupin
   series: c-auguste-dupin
+- id: c-auguste-dupin-scp-foundation
+  name: C. Auguste Dupin
+  series: scp-foundation
 - id: cai-zhiyuan
   name: Cai Zhiyuan
   series: god-s-imitation

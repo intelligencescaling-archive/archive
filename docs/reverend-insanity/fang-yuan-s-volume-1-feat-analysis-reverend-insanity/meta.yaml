@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: fang-yuan-s-volume-1-feat-analysis-reverend-insanity
+category: doc
+title: Fang Yuan's Volume 1 Feat Analysis (Reverend Insanity)
+alt_titles:
+- Fang yuan's vol 1 feat analysis
+authors:
+- name: Valxn1e
+  reddit: Valxn1e
+  id: valxn1e
+  source: reddit-post
+series:
+- reverend-insanity
+characters:
+- fang-yuan
+tags:
+- feats
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ya8epm/fang_yuans_vol_1_feat_analysis/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 1102
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: y1sbsb4x9z4i1
+      bytes: 75981
+      sha256: 51dbf8674d28f5d953f690bd64fdb549c2af03996be5a45e1a72387a91febc24
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

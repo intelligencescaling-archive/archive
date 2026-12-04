@@ -1,0 +1,39 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: poseidon-reframing-reframe-masking-theory-prison-break
+category: doc
+title: 'Poseidon Reframing: Reframe Masking Theory (Prison Break)'
+alt_titles:
+- 'Poseidon Reframing: Reframe Masking Theory'
+authors:
+- name: ConfidentFee5609
+  reddit: ConfidentFee5609
+  id: confidentfee5609
+  source: reddit-post
+series:
+- prison-break
+characters:
+- michael-scofield
+- poseidon
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1y9vhm5/poseidon_reframing_reframe_masking_theory/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 2020
+    files: []
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

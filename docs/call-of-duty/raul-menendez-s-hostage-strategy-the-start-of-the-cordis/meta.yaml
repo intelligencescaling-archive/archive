@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: raul-menendez-s-hostage-strategy-the-start-of-the-cordis
+category: doc
+title: 'Raul Menendez''s Hostage Strategy: The Start of the Cordis Die Plan (Call of Duty: Black Ops II)'
+alt_titles:
+- Raul Menendez Hostage Strategy, The Beginning of The Cordis Die Plan(BO2)
+authors:
+- name: subjectively_normal
+  reddit: subjectively_normal
+  id: subjectively-normal
+  source: reddit-post
+series:
+- call-of-duty
+characters:
+- raul-menendez
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yc262n/raul_menendez_hostage_strategy_the_beginning_of/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 912
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: xkxm51vu5e5i1
+      bytes: 35905
+      sha256: 513ed0f2e5190b64c791134101628f3e937ae879462ba4880ba52746e516166b
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

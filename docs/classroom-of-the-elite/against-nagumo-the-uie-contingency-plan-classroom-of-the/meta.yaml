@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: against-nagumo-the-uie-contingency-plan-classroom-of-the
+category: doc
+title: 'Against Nagumo: The UIE Contingency Plan (Classroom of the Elite)'
+alt_titles:
+- Against Nagumo (UIE contingency plan). COTE
+authors:
+- name: YujinDoro
+  reddit: YujinDoro
+  id: yujindoro
+  source: reddit-post
+series:
+- classroom-of-the-elite
+characters:
+- nagumo-miyabi
+tags:
+- debunk
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yb9qrb/against_nagumo_uie_contingency_plan_cote/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 7143
+    files:
+    - format: png
+      name: image-1.png
+      media_id: a4vueyawe75i1
+      bytes: 1707554
+      sha256: 6874e8c6d4aa6d0a792dfdf00f8279136570de90f8b79582781586548323de2f
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

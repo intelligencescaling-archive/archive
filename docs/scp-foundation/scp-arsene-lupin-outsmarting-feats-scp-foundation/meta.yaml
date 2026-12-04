@@ -1,0 +1,54 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: scp-arsene-lupin-outsmarting-feats-scp-foundation
+category: doc
+title: 'SCP Arsene Lupin: Outsmarting Feats (SCP Foundation)'
+alt_titles:
+- SCP Arsene Lupin Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- scp-foundation
+characters:
+- arsene-lupin-scp-foundation
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1hsfN9k4WWAsTmxezqc4GEJOelMvEs3YawAiqB8Qkv34
+    google_id: 1hsfN9k4WWAsTmxezqc4GEJOelMvEs3YawAiqB8Qkv34
+  capture:
+    status: complete
+    date: '2026-12-04'
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 368248
+      sha256: d9990816e42b03a32ae9c8a8c9f6940e90f3c456f2b373d69a24acb90964fc77
+    - format: docx
+      name: document.docx
+      bytes: 490308
+      sha256: 7a50491eb11704e8e18f12dc25065ce6c7a5a9f107ebf0805ee3c276c0746de0
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yax0hu/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-02: SCP Arsene Lupin Doc'
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

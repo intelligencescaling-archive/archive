@@ -1,0 +1,54 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: james-moriarty-documento-de-hazanas-sherlock-holmes
+category: doc
+title: 'James Moriarty: Documento de Hazañas (Sherlock Holmes)'
+alt_titles:
+- James Moriarty ACD + AH Document
+authors:
+- name: Yashizu
+  reddit: Vincet_Qo
+  id: yashizu
+  source: doc-text
+series:
+- sherlock-holmes
+characters:
+- james-moriarty-sherlock-holmes
+tags:
+- feats
+- analysis
+language: es
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=16F-t4pEWiEgzJUoSzlmzkxaLIfaMXmPzoq77xaBrPTI
+    google_id: 16F-t4pEWiEgzJUoSzlmzkxaLIfaMXmPzoq77xaBrPTI
+  capture:
+    status: complete
+    date: '2026-12-04'
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 1741202
+      sha256: 258bbe493bd7b58ad386ea225f32d6e66cb8293acda832234a101a68c01daeba
+    - format: docx
+      name: document.docx
+      bytes: 677458
+      sha256: ab0496ed2487704fd5aae3ffb5edd70eea72cf7337767263793556e463a4b805
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1y9qass/
+  note: 'Shared by u/Vincet_Qo in a post on 2026-12-01: James Moriarty ACD + AH Document'
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

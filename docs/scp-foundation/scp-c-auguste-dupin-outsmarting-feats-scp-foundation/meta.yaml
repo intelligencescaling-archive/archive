@@ -1,0 +1,54 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: scp-c-auguste-dupin-outsmarting-feats-scp-foundation
+category: doc
+title: 'SCP C. Auguste Dupin: Outsmarting Feats (SCP Foundation)'
+alt_titles:
+- SCP Auguste Dupin Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- scp-foundation
+characters:
+- c-auguste-dupin-scp-foundation
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1UVzPatP-QB_1V1P9gJpSdt8bh124xLmBiAvin64MpVI
+    google_id: 1UVzPatP-QB_1V1P9gJpSdt8bh124xLmBiAvin64MpVI
+  capture:
+    status: complete
+    date: '2026-12-04'
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 1275516
+      sha256: 7cb9cae77197a5a1b721aced65f4cecfb36810447d7ac998dacd206d9f8af2ee
+    - format: docx
+      name: document.docx
+      bytes: 1467304
+      sha256: d84873109f50f00162a710547bf1146fea086c7d15c09522914bbd0443afd29b
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yc47hf/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-03: SCP Auguste Dupin Doc'
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

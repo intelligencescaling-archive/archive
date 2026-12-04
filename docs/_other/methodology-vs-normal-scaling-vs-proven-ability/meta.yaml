@@ -1,0 +1,41 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: methodology-vs-normal-scaling-vs-proven-ability
+category: doc
+title: Methodology vs Normal Scaling vs Proven Ability
+alt_titles:
+- '"All scaling systems are trash except for X because it matches my opinion/standard of scaling more."'
+authors:
+- name: West_Drama_7831
+  reddit: West_Drama_7831
+  id: west-drama-7831
+  source: reddit-post
+series: []
+characters: []
+tags:
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ybppb9/all_scaling_systems_are_trash_except_for_x/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 548
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: lsfxzler3b5i1
+      bytes: 989954
+      sha256: c5429fbf9546b67de019b197f2c807319a2a3bde15a93794a2f475ff44c2fc56
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

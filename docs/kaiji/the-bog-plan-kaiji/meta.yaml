@@ -1,0 +1,53 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: the-bog-plan-kaiji
+category: doc
+title: The Bog Plan (Kaiji)
+alt_titles:
+- The Bog Plan Doc
+authors:
+- name: TTT948
+  reddit: TTT948
+  id: ttt948
+  source: reddit-post
+series:
+- kaiji
+characters:
+- kaiji-itou
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1gisX1UgOj1UlCrmNls7rE4cJ6MmL77O7DZwqDKPEMJo
+    google_id: 1gisX1UgOj1UlCrmNls7rE4cJ6MmL77O7DZwqDKPEMJo
+  capture:
+    status: complete
+    date: '2026-12-04'
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 5679503
+      sha256: a3713024af01f502ca7a6b5db565e870a7ad4c0d2e54ae5f43436c2155b0a277
+    - format: docx
+      name: document.docx
+      bytes: 4497932
+      sha256: e6dd301fd4c6f634c7e617a9a02178a889f2e5608596e233b2726f8c25788c0c
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ybv2x7/
+  note: 'Shared by u/TTT948 in a post on 2026-12-03: The Bog Plan Doc'
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

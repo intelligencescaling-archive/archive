@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: yumeko-s-gambling-urge-suppression-feat-kakegurui
+category: doc
+title: Yumeko's Gambling Urge Suppression Feat (Kakegurui)
+alt_titles:
+- Been a while since I've made a post about Yumeko so here's a short analysis of her EM during Housepet Destruction
+authors:
+- name: Good-Fennel7417
+  reddit: Good-Fennel7417
+  id: good-fennel7417
+  source: reddit-post
+series:
+- kakegurui
+characters:
+- yumeko-jabami
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1xoy84i/been_a_while_since_ive_made_a_post_about_yumeko/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 218
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 5eu3e43spvzh1
+      bytes: 270359
+      sha256: 5ec887a6aaac0bc61d9de7585093e2d3b8cb975060bbc45411916acc9b102056
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

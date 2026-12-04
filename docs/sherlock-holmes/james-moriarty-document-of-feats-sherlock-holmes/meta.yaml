@@ -1,0 +1,55 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: james-moriarty-document-of-feats-sherlock-holmes
+category: doc
+title: James Moriarty Document of Feats (Sherlock Holmes)
+alt_titles:
+- James Moriarty ACD + AH Document
+authors:
+- name: Yashizu
+  reddit: Vincet_Qo
+  id: yashizu
+  source: doc-text
+series:
+- sherlock-holmes
+characters:
+- james-moriarty-sherlock-holmes
+tags:
+- feats
+- analysis
+- translation
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1mcj3B5Ua5OxL40FzsBFOI5BStWgwt7iWMlnqNgqfVGg
+    google_id: 1mcj3B5Ua5OxL40FzsBFOI5BStWgwt7iWMlnqNgqfVGg
+  capture:
+    status: complete
+    date: '2026-12-04'
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 1714329
+      sha256: dae5b053b04eee38f62aac673b25dfdec48e2b4b151496642a64b2c963588494
+    - format: docx
+      name: document.docx
+      bytes: 673483
+      sha256: ec632c102f68131fc8433554e2600b8639d68130dd1ecbbdb363d6c6196f518c
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1y9qass/
+  note: 'Shared by u/Vincet_Qo in a post on 2026-12-01: James Moriarty ACD + AH Document'
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

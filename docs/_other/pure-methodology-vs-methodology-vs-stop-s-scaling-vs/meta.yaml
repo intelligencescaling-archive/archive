@@ -1,0 +1,42 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: pure-methodology-vs-methodology-vs-stop-s-scaling-vs
+category: doc
+title: 'Pure Methodology vs Methodology vs Stop''s Scaling vs Authorial Scaling: History and Definitions'
+alt_titles:
+- Pure Methodology vs Methodology vs Stop Scaling vs Authorial Scaling confusion/history cleared up
+authors:
+- name: West_Drama_7831
+  reddit: West_Drama_7831
+  id: west-drama-7831
+  source: reddit-post
+series: []
+characters: []
+tags:
+- guide
+- community
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ybrmio/pure_methodology_vs_methodology_vs_stop_scaling/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 1184
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: icjbs863mb5i1
+      bytes: 35198
+      sha256: dd824ac0df66fd6a77606cbb828112e727390c4515f04748d2928810c5e9d57e
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: don-analysis-the-first-film-don
+category: doc
+title: 'Don Analysis: The First Film (Don)'
+alt_titles:
+- Don Analysis (SCD needs new characters)
+authors:
+- name: Valxn1e
+  reddit: Valxn1e
+  id: valxn1e
+  source: reddit-post
+series:
+- don
+characters:
+- don
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yba42y/don_analysis_scd_needs_new_characters/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 1756
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 7yjduq5fk75i1
+      bytes: 80745
+      sha256: 6ddc94dced9ea480a1b88d7267df19f3cd83e67e7b393722693236e3af2249d3
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,74 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: are-we-scaling-characters-or-creating-idealized-versions-of
+category: doc
+title: Are We Scaling Characters or Creating Idealized Versions of Them?
+authors:
+- name: Vincet_Qo
+  reddit: Vincet_Qo
+  id: yashizu
+  source: reddit-post
+series: []
+characters: []
+tags:
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yb44qm/are_we_scaling_characters_or_creating_idealized/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 675
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: ugps65e0h65i1
+      px:
+      - 376
+      - 531
+      bytes: 19084
+      sha256: 16024311808d5e912928c2bf4ce8d52c0ddb8a576e4c5fb5865514cce09d87da
+    - format: jpg
+      name: image-2.jpg
+      media_id: zqwm9iw1h65i1
+      px:
+      - 463
+      - 662
+      bytes: 68585
+      sha256: 355cc2eb659bb12855c85f2fbe711ca5738ecddc19d76fa14452856269cd8522
+    - format: jpg
+      name: image-3.jpg
+      media_id: o6axbc93h65i1
+      px:
+      - 473
+      - 648
+      bytes: 46090
+      sha256: 7e3085e6a4a56a1888b390c7dca99fdd51ca187945d01aa3d08e38af75d40078
+    - format: jpg
+      name: image-4.jpg
+      media_id: odhytxz4h65i1
+      px:
+      - 418
+      - 732
+      bytes: 40965
+      sha256: e079b2f40c6014c7ff0290833dd070fffd71b808651fa6bc8ee5aa7207bbf598
+    - format: jpg
+      name: image-5.jpg
+      media_id: iky75ql6h65i1
+      px:
+      - 593
+      - 516
+      bytes: 29097
+      sha256: 6c23c992db54d641e676883bc94df492db13c7587481c9f1c9a79efeda568a15
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

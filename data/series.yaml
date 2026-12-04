@@ -1058,6 +1058,10 @@
   - 'Staffer Case: Super Power Detective Mystery Game'
   origin_language: zh
   origin_medium: visual-novel
+- id: star-detective-precure
+  name: Star Detective Precure
+  origin_language: ja
+  origin_medium: anime
 - id: star-trek
   name: Star Trek
   origin_language: en

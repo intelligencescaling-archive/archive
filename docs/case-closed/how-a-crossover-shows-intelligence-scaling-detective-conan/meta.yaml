@@ -1,0 +1,157 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: how-a-crossover-shows-intelligence-scaling-detective-conan
+category: doc
+title: How a Crossover Shows Intelligence Scaling (Detective Conan / Star Detective Precure)
+authors:
+- name: Damper-Norson
+  reddit: Damper-Norson
+  id: damper-norson
+  source: reddit-post
+series:
+- case-closed
+- star-detective-precure
+characters:
+- conan-edogawa
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ybqb30/how_a_crossover_shows_intelligence_scaling/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 918
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 1kcgy6mosa5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 187391
+      sha256: d584ab89ba01f8f1dfd37ead91c1b4a141e88e2197dd9ec115885918b1b45af4
+    - format: jpg
+      name: image-2.jpg
+      media_id: 288mpip39b5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 200771
+      sha256: cdfd8114bf4ec900c447dc47134eedbeafce7c5e4ab07c00e82f051646c2019d
+    - format: jpg
+      name: image-3.jpg
+      media_id: 38jsbw3aya5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 204472
+      sha256: a42927405c7d8fb75a66ecb67f6f8b68dbdd88e5729f41240b72ee920b2252e0
+    - format: jpg
+      name: image-4.jpg
+      media_id: 3tifw8t7za5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 161429
+      sha256: 19142bab9da30c8e791c74268f1dc758fdf0b231decb85aecbfb30ec44d8ab90
+    - format: jpg
+      name: image-5.jpg
+      media_id: 8uf63zj90b5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 239620
+      sha256: 8617fb5098c7baf17f421a9db625fb1b0495d53d32d8b73333a3ae2dfbafa221
+    - format: jpg
+      name: image-6.jpg
+      media_id: 92banmrh2b5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 231836
+      sha256: 116eafc54fa4610ac46f43bdb999c56dd36c3d42727f9934a6112c5449477215
+    - format: jpg
+      name: image-7.jpg
+      media_id: a4fxep0gxa5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 180279
+      sha256: 60948b83891b35ac0e04fef7ec8f26fa8911fe979974ff06b6a308ce6b9cde7e
+    - format: jpg
+      name: image-8.jpg
+      media_id: bncp7fvv6b5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 161620
+      sha256: 42f5410533412dd77a8389443d207c2ec7ef36b5ca6956e57f655b066d70ce69
+    - format: jpg
+      name: image-9.jpg
+      media_id: drvgwcvv6b5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 234639
+      sha256: 1bd05f9683d56daa31f6782a2a3d0734f31d6734253256a2cb838331975dc2db
+    - format: jpg
+      name: image-10.jpg
+      media_id: gppgu7t7za5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 167738
+      sha256: fe2b6133a619f14368f8352d8a57c75b26f5360fef61151847e963aef65a4c8c
+    - format: jpg
+      name: image-11.jpg
+      media_id: jc3ujlv7bb5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 190187
+      sha256: 3fe181951076246521cd11b031fe8dc258991e5c218778d2921187379eeeaa62
+    - format: jpg
+      name: image-12.jpg
+      media_id: lbeo441ybb5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 115084
+      sha256: c75bc623f4700dd643c00a7fd1b8e0739dbb2d2ad53d558cde7b0118a8725ca6
+    - format: jpg
+      name: image-13.jpg
+      media_id: on1z5zeqhb5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 100117
+      sha256: 27d93a69b2daea1714e91fdf72a41b309096976ff64c8f66bf84d57ab506f872
+    - format: jpg
+      name: image-14.jpg
+      media_id: stkmyql89b5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 170815
+      sha256: f6edf04e099dc485d697c96df4726c114c9b26f11071cbff9a6f85711bbe1408
+    - format: jpg
+      name: image-15.jpg
+      media_id: vndm99zeab5i1
+      px:
+      - 2712
+      - 1220
+      bytes: 182967
+      sha256: c741a0cb444caa2b69c6786a7286020fda620007c2f5014db962df38db09c0ea
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

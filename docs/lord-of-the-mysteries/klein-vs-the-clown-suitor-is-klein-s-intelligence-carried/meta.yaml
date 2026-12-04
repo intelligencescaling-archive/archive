@@ -1,0 +1,55 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: klein-vs-the-clown-suitor-is-klein-s-intelligence-carried
+category: doc
+title: 'Klein vs the Clown Suitor: Is Klein''s Intelligence Carried by His Hax? (Lord of the Mysteries)'
+alt_titles:
+- '"Klein''s intelligence isn''t carried by his hax" helpful sefirah castle in the corner'
+authors:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series:
+- lord-of-the-mysteries
+characters:
+- klein-moretti
+tags:
+- discussion
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yblg14/kleins_intelligence_isnt_carried_by_his_hax/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 609
+    files:
+    - format: png
+      name: image-1.png
+      media_id: lq4fq2a72a5i1
+      px:
+      - 263
+      - 469
+      bytes: 206132
+      sha256: cbf0ee9162501ef52fe713d7638b85a0f369db713aca57a2d33d7540919a5c6a
+    - format: png
+      name: image-2.png
+      media_id: tyg9ool72a5i1
+      px:
+      - 549
+      - 973
+      bytes: 797238
+      sha256: 8e49eb4801e63c26a28b13f33ad8a9fd84c4bc9360c7a6d115d455a68ddeed5f
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

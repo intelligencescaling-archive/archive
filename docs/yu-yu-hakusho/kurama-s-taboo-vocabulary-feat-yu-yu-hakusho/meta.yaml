@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: kurama-s-taboo-vocabulary-feat-yu-yu-hakusho
+category: doc
+title: Kurama's Taboo Vocabulary Feat (Yu Yu Hakusho)
+alt_titles:
+- Kurama (yyh) and his insane display of VCI and vocabulary knowledge
+authors:
+- name: SeaMolasses9825
+  reddit: SeaMolasses9825
+  id: seamolasses9825
+  source: reddit-post
+series:
+- yu-yu-hakusho
+characters:
+- kurama
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yb1djk/kurama_yyh_and_his_insane_display_of_vci_and/
+  capture:
+    status: complete
+    date: '2026-12-04'
+    words: 1018
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: vbr4vvj3z55i1
+      bytes: 89795
+      sha256: 340c3fd663339892e4a5d6f8d2c7d21ff5016c81eecd481e048ff9342b15d7eb
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - characters

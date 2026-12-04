@@ -1,0 +1,54 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: murphy-lawden-in-scp-9643-outsmarting-feats-scp-foundation
+category: doc
+title: 'Murphy Lawden in SCP-9643: Outsmarting Feats (SCP Foundation)'
+alt_titles:
+- Murphy Law in... SCP-9643 Outsmarting Feats
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- scp-foundation
+characters:
+- murphy-lawden
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1QrH7UHP-uxGqKivBkb5sBcRG7iPfraVV1wSAY9SeqD8
+    google_id: 1QrH7UHP-uxGqKivBkb5sBcRG7iPfraVV1wSAY9SeqD8
+  capture:
+    status: complete
+    date: '2026-12-04'
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 221288
+      sha256: da0dbd1ee636ce122d325789164ce6ccf9f85bec0494c6533968a30ec7fda80b
+    - format: docx
+      name: document.docx
+      bytes: 360387
+      sha256: bc2e7c9cc111f6d9dee63f3843cfeaa288b633876f487c7651a558a0041f53da
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yaf35j/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-01: Murphy Law in... SCP-9643 Outsmarting Feats'
+added: '2026-12-03'
+review:
+  status: auto
+  check:
+  - authors
+  - characters
