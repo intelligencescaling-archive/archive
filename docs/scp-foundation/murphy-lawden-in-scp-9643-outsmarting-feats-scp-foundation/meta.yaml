@@ -4,6 +4,7 @@ id: murphy-lawden-in-scp-9643-outsmarting-feats-scp-foundation
 category: doc
 title: 'Murphy Lawden in SCP-9643: Outsmarting Feats (SCP Foundation)'
 alt_titles:
+- Murphy Law In… SCP-9643 SCD Doc
 - Murphy Law in... SCP-9643 Outsmarting Feats
 authors:
 - name: Creepy-Ebb-3026
@@ -26,6 +27,8 @@ parts:
   capture:
     status: complete
     date: '2026-12-04'
+    pages: 9
+    words: 2012
     files:
     - format: pdf
       name: document.pdf

@@ -4,6 +4,7 @@ id: james-moriarty-documento-de-hazanas-sherlock-holmes
 category: doc
 title: 'James Moriarty: Documento de Hazañas (Sherlock Holmes)'
 alt_titles:
+- James Moriarty — Hazañas ACD + AH
 - James Moriarty ACD + AH Document
 authors:
 - name: Yashizu
@@ -27,6 +28,8 @@ parts:
   capture:
     status: complete
     date: '2026-12-04'
+    pages: 85
+    words: 47652
     files:
     - format: pdf
       name: document.pdf

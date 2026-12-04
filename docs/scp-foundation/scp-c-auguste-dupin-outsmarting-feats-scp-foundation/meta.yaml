@@ -26,6 +26,8 @@ parts:
   capture:
     status: complete
     date: '2026-12-04'
+    pages: 7
+    words: 1648
     files:
     - format: pdf
       name: document.pdf

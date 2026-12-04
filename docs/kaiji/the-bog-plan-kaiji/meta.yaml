@@ -4,6 +4,7 @@ id: the-bog-plan-kaiji
 category: doc
 title: The Bog Plan (Kaiji)
 alt_titles:
+- The Bog Plan
 - The Bog Plan Doc
 authors:
 - name: TTT948
@@ -26,6 +27,8 @@ parts:
   capture:
     status: complete
     date: '2026-12-04'
+    pages: 27
+    words: 4394
     files:
     - format: pdf
       name: document.pdf

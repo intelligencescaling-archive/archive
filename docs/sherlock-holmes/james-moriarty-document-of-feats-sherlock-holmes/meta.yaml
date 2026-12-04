@@ -4,6 +4,7 @@ id: james-moriarty-document-of-feats-sherlock-holmes
 category: doc
 title: James Moriarty Document of Feats (Sherlock Holmes)
 alt_titles:
+- Copia traducida de James Moriarty — Hazañas ACD + AH
 - James Moriarty ACD + AH Document
 authors:
 - name: Yashizu
@@ -28,6 +29,8 @@ parts:
   capture:
     status: complete
     date: '2026-12-04'
+    pages: 83
+    words: 48475
     files:
     - format: pdf
       name: document.pdf
