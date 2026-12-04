@@ -1,0 +1,218 @@
+-Methodology-  Scaling Guide
+
+Made to facilitate comprehension, scaling and category distribution when editing.
+
+_________________________________________________________________________
+
+METHODOLOGY - Definition and Principles:
+
+TLDR - Methodology Scaling extracts a character's processes from the narrative and tests whether their steps hold up logically outside the story's protection.
+
+“a set of functional methods”
+
+The term “Methodology” has origins from the Greek methodos (“after a way”) and logia (“the study of”). It was a term formalised in Ancient Greece to describe the procedure used to acquire knowledge. Currently, methodology can be perceived under a broader spectrum of definitions and contexts:
+- The collection of structured procedures of bringing about a certain goal within a discipline.
+- The theoretical analysis of such working methods.
+- The branch of logic that studies the general principles of the formation of knowledge.
+
+In philosophy, methodology can be divided into two statuses: Descriptive and Prescriptive. The branch relevant to this model analysis is Prescriptive Methodology - which evaluates methods through established rules and standards. It concerns detailed analysis of these processes and includes evaluative aspects by comparing different methods within the same contexts. This way, it is assessed what advantages and disadvantages they have and for what goals they may be used. These descriptions and evaluations depend on background assumptions (in the matter of context, goals, and nature of process). Examples are how to conceptualise the studied phenomena and what constitutes evidence for or against them.
+
+The importance of Methodology universally lies in conducting efficient and reliable research as well as being able to validate knowledge claims by others, which directly connects to fictional analysis. The goal of this process is to find reliable means to acquire knowledge in contrast to mere opinions acquired by unreliable means. It has also been argued that methods are needed to simplify the complexity of worldly entities and the relations between them, and find a way of mastering it. On the other hand, criticism of Methodology cites a purposelessness in the discussions of methods or that it can lead to counterproductive results such as scepticism or reflection leading to avoidable mistakes.
+
+Thus, it is important to consider this model of Methodology as a viable case study alternative to Outsmarting. It focuses on extradiegetic accuracy and measurement strictly regarding implementation of methods of writing fictional intelligence. This is not an approach branding itself as epistemically the best and the truest formalisation of fictional intelligence models, as it cannot be, by definition.
+_________________________________________________________________________
+
+Methodology covers the validation of the procedures used to acquire reproducible knowledge about an objective reality. In the real world, science is governed by empirical evidence, where flaws in methods are inevitably exposed by reality through testing and reproducibility.
+
+In fiction, as there is no objective reality for testing against flawed methods in their given context, only the author’s plot direction, Methodology cannot be empirical. Thus, Methodology in fiction takes an analytical route that is most closely related to Formal Methodology you see applied to mathematics or computer science. It takes the story’s established foundations as arbitrary axioms and evaluates the coherence, validity, and soundness of the procedures derived from them using similar approaches as other formal sciences. While it is possible to apply this kind of Analytical Methodology within other fictional procedures or domains, this guide explicitly focuses on cognitive processes, being a counterpart to regular Outsmarting Scaling.
+
+To put it within the scope of the scientific definition - the main difference between measurement of Methodology within fiction and real perspectives is how it treats the background assumptions used as baselines for critique. In practice, real world uses of methodology fully overlap with philosophy when making background assumptions explicit and presenting arguments for and against them. Whereas in fiction, the philosophical background assumptions that methodological evaluations hinge on are inherently established by diegetics, albeit still in a lens that can be philosophically criticised. In other words, the narrative has a role in contextualising information for methodological processes to arbitrate, but not within the rules of arbitration themselves (unlike in Outsmarting, where diegetics openly dictate character evaluation and interpretation).
+
+Because of the lack of empiricism, outcome based validation doesn’t function in fiction when evaluating methodology. A method cannot be empirically validated or debunked. All validations, debunks or counterexamples are possible to formalise if an independent observer can trace the necessary variables and causal steps to verify whether the conclusion follows, either by necessity or probabilistically. This arbitration process is done purely through argumentation, as every analytical statement only carries weight insofar as the scaler can logically construct and defend it.
+
+________________________________________________________________________
+Methodology Scaling - Definition & Evaluation Guide:
+“dubito ergo cogito, cogito, ergo sum”
+
+The Scaling of Methodology is the case study of a character's cognitive processes in extradiegetic compression, validating its qualities in adherence to functional applicability outside of story projection, to arbitrate its rigour and value from its core story foundations.
+
+But what does it mean?
+
+1. Understanding Story Foundation - Because Methodology still functions taking the story’s rules, information and foundational concepts as axioms, it is important to understand them when scaling, which requires the scaler’s ability to break down information in text:
+
+A Rule is any universal, constraining mechanism within a text that dictates how the environment operates and transitions from one state to another.
+
+Structure: "Whenever  occurs under condition ,  must follow."
+
+Rules help establish the fixed boundaries, available moves, and constraints of the scenario. Because of this, methodology accepts these rules as axioms within the respective piece of fiction (regardless of whether they are realistically grounded or not) and uses them as the baseline to audit whether a character's logical links are valid derivations.
+
+Rules can be dictated in text either implicitly, through extradiegetic inferences, or explicitly, through direct story statements.
+Explicitly: A statement is an expression of facts, opinions, or intentions. Any statement that is informative, objective and constrains the environment is a rule.
+Implicitly: Underlying constraints never declared, but consistently obeyed by the text's internal cause and effect. These are extracted via abductively inferring the rule that best explains observed patterns and is strictly bounded by textual constraints so it does not cross into speculation or, worse, clash with the story’s given facts.
+
+While Methodology by definition must intake axioms as basis for contextual arbitration, the scaler should be aware that diegetically dictated rules might show logical inconsistencies that could crash the rigour of a process. While some inconsistencies within the story do not affect a character’s process and therefore can be contained or ignored, if a character's procedure presents a direct contradiction in the established axioms, the methodological rigour collapses and the process can be branded as logically contradictory or inconsistent from a methodological standpoint.
+
+A Fact is any contingent information within a text that truthfully describes a specific state of affairs at a given point in time. They define conditions and variables and can be found either implicitly or explicitly in text, similarly to rules.
+
+Structure: "Entity  possesses property  at time ."
+Facts allow the analyst to separate canon reality from available information when analysing a character, and help determine other relevant metrics such as completeness and the level of complexity of a character’s performance.
+The collection of facts a character has access to at time T is called “the epistemic baseline at time T”.
+
+Canonical statements not designated as story foundations but as output assertions highlighting a character’s performance without any process (for example, instantly processing 100 card positions), while factually true, hold no value in methodology. We can call them nullified assertions.
+
+A nullified assertion is only methodologically null for the agent performing it. When that assertion acts as an external obstacle or variable that another agent must explicitly navigate, it serves as a canonical fact (for example, a character adapting to an opponent processing numbers fast, a constraint) for the opposing agent's audit in methodology. This is different from a framework argument (where only context is judged), as for the nullified ability to actually add value to the opponent's methodology, the opponent's process must structurally engage with that constraint.
+When a nullified assertion appears in the middle of a process, it does not invalidate the entire chain but neither does it add value to it. The scaler should treat its output as a given fact while considering the traceable steps built around it.
+
+This process of breaking down the story is called Conceptual Analysis within philosophical methodology.
+
+2. Extradiegetic Compression - condensing of all diegetic factors (narrative structure, authorial intent, etc) to a perspective outside the story, such as the structuring of a story’s events into a teleo-causal chain that exposes the logical links between the premises and conclusions reached. Compression helps to strip away all bloat coming from the narrative enhancements that portray what would be a potentially weak process extradiegetically as something strong according to the story. This is done even when there is nothing to disprove the method being strong as the story pushes it to be, as there may be nothing to prove it either due to a lack of depiction of its process. The one way this ambiguity is solved is if the story is structured in a way which allows inferences and logical interpretations to be made which help in uncovering the processes thus highlighting its methodology. This is a principle not guaranteed to be present in all fictional media, with some processes remaining utterly untraceable, and thus worthless in a methodological lens. The most famous genre encouraging readers to solve methodology through text clues is “whodunit” detective novels.
+
+In the case of conflicts of canonical interpretations or methodological compressions between scalers, the correct argument is established through philosophical razors.
+
+This process, if particularly made into a causal chain, is called logical formalisation.
+
+3. Verification - Testing whether the compressed links actually hold up under formal scrutiny outside the story, regardless of inference type. It basically answers if the process still functions if you hand the exact premises and steps to an independent observer.
+
+4. Arbitration - Measuring the process based on the quality of those verified steps, rather than letting the author's scripted outcome arbitrate whether the character was "smart." Rigour is a primary metric of arbitration, and it is judged relatively, often with regard to other processes during comparison.
+A rigorous process of thought must fulfil four criteria:
+A) Internal Consistency: Free of self-contradiction.
+B) Completeness: This process accounts for the entire scope of the character's epistemic baseline, including logically derivable alternative explanations. For example, a plan that only succeeds because it ignores an obvious loophole which the author conveniently never uses, is weak in rigour even if it is internally consistent.
+C) Scepticism: Rooted in Cartesian Foundationalism. It critically evaluates the available information by stress testing to strip away everything that could be false, biased, or baselessly assumed, specifically so an undoubtable foundation remains isolated, to build reliable knowledge upon.
+D) Traceability: Leaves no inferential gaps between premises and conclusion.
+
+We can simply summarise this breakdown of the definition into 4 linear steps a scaler ought to follow when doing Methodology.
+Analysis -> Formalisation -> Verification -> Arbitration
+
+(!) - A shared aspect of these processes is that they are all integrally constructed by the analyst using their own argumentation, as part of individual scaling. There is no template or default metric regarding analysis, formatting, verification and constructing the evaluation. The burden of justification falls entirely on the scaler to defend their mental model while upholding the structural integrity of Methodology.
+________________________________________________________________________
+Methodology Scaling - Comparisons
+
+After evaluating the collection of methods a character possesses, it can be used in comparisons against other evaluated processes. Unlike Outsmarting, Methodology does not simulate matchups, thus asking “How well would Character A perform in Character B's situation?” isn’t methodologically valid, as it introduces interdiegetic assumptions. An accurate comparison places the processes of two characters together to evaluate which is more “smartly written” within an extradiegetic lens. This is different from Outsmarting Scaling, which measures ability/capacity using diegetics.
+
+Because characters operate under different Story Foundations, a scaler cannot compare the content of their axioms as there is no way to translate that within this field. In Methodology, the metrics of comparison stem from how well each character utilises their system’s properties, the formal quality of a process, or how intelligently the author wrote the character's process.
+
+Here are some out of many examples of process appreciations within methodology:
+1. Maintaining rigour relative to the complexity factor - Maintaining structural rigour as the number of variables, entries, layers increases. The accounting of complexity within methodology follows the same rules as the breakdown of all information within the text.
+2. Counterintuitiveness and presentation of creativity - non-obvious discoveries that engage the reader’s mind, processes that manage to fool the reader, etc, that follow their established axioms
+3. Interdependencies between variables, knowledge application in multiple fields of study - processes that navigate multiple branches of applications such as human psychology, politics, game theory, biology etc, are more impressive than rigid systems.
+4. Operational engagement - strategic implementations, preparation, individual tactics, preventive actions, countering moves are in principle more methodologically loaded since they are defined by processes.
+
+The scaler has the full freedom to measure these process applications through their own arguments, as long as it respects logic, the principles of methodology and the integrity of scaling, as otherwise their arguments end up as weak points that others can destroy using the written fundamentals. Here are some examples of Methodological fallacies a scaler should avoid:
+
+Outcome Bias - valuing a character's method higher simply because it achieved a grander result or was more efficient within the narrative.
+Framework Bias - allowing arbitrary diegetic factors to upscale or downscale the extracted methodology.
+Hindsight Critique - debunking a character's method using facts or outcomes that were not part of their available epistemic baseline at the time of execution.
+Axiom Violation - importing real world physics or external assumptions to penalise a method that obeys its own text's established rules.
+
+Methodology is a framework open for everyone to apply universally as long as they uphold its formal constraints. There is no single rigid model for how categories or metrics of appreciation must be structured. Even the process appreciation examples given above, amongst others, could be argued to represent a specific form of methodology scaling more or less, depending on the scaler’s focus. Every scaler is free to construct their own personal scaling model, select their own categories or emphasise different process appreciations. Within these boundaries, the following section outlines my personal model for evaluating and organising these processes:
+
+________________________________________________________________________
+Personal Scaling Model - Structure and Categories:
+
+My approach to Methodology is an accumulation of the verified methods to determine who has better grounding in the aforementioned principles, measured in a set of handpicked categories that evaluate principles of outsmarting within a methodological framework.
+
+The distribution is split into domain oriented categories and general metrics, which are applied to domain orientation.
+General Metrics - Composed of optimization, modality, rigour, formal applicability and complexity. Directly describe process quality within a field that a category covers, and thus is applied as a framework to the domain oriented category individually.
+
+Rigour - Soundness of a process, evaluated through its internal consistency, completeness of variables, resistance to scepticism, and inferential traceability.
+
+Formal Applicability - Degree to which a process holds up independently when tested outside the story’s protective context and the general versatility of being applied cross scenario extradiegetically. It measures whether the logical structure of the process is transferable (not to be confused with axioms).
+
+Complexity - Factoring of variables, layers and connections actively affecting a process.
+
+Modality - Capacity to calibrate distinct approaches to match the specific axioms and constraints of the scenario.
+
+Optimization - Process of refining a method to maximize effectiveness while reducing number of steps, exposure or resources.
+
+Domain Categories - Areas of expertise where a character’s methods manifest:
+
+NCPS - Novel Complex Problem Solving, the measurement for resolving unfamiliar and complex problems where no prior routine applies. It evaluates how a character builds a working procedure from scratch.
+
+Knowledge Application - Process of translating specialized expertise into functional steps within a scenario. It rewards principles that are accurately applied to the story's constraints.
+
+Theory of Mind - Approach to modelling the mental states of other agents, tracking their beliefs, motives, vulnerabilities, etc. It tests whether a character's predictions about someone else are grounded in inferrable behaviour and established psychology.
+
+Socialization - Practice of reading interpersonal dynamics to blend into an environment using appropriate approaches. An example is the calibration of behaviour to match a specific social context.
+
+Metacognition - Mental practice of measuring one's own cognitive processes for the sake of adjusting them accordingly and eliminating lapses. An example is a character having concrete internal reasoning whenever evidence contradicts a prior belief.
+
+Logical Reasoning - Process of linking established facts and rules through valid inferential steps (deductive, inductive, or abductive) to reach defensible conclusions. It focuses on the structural integrity of the argument.
+
+Analysis - Set of methods for breaking data into its core components to uncover causal links. It measures how thoroughly an agent opts to arrange information before trying to act on it.
+
+Heuristics - Approach to using rules of thumb to make decisions when time or information are scarce. This category evaluates both the correct selection and quality of the mental shortcuts a character chooses.
+
+Preparation - Process of building logistical groundwork before implementation, either actively or passively. It rewards planning that uses the scenario’s variables to their fullest potential.
+
+Strategy - Implemented approach to designing a series of multiple steps aligned toward fulfilling a central objective. It evaluates how individual actions serve a broader trajectory.
+
+Tactics - Implemented direct execution of single sets of steps towards a goal. Multiple tactics compose a strategy. This category focuses on measuring their individual worth.
+
+Adaptability - Practice of actively revising thought processes when new variables change the original setup.
+
+Info Gathering - Process of acquiring and verifying facts from the environment or other agents.
+
+Deception - Process of handling information to induce false conclusions within an opponent's judgement. It evaluates how well a character limits an opponent's ability to form accurate conclusions.
+
+Influence Skills - Process of using social resources by controlling the actions of others through various approaches to leverage and manipulation.
+
+Setting Traps - Process of making scenarios that lure opponents into specific choices by exploiting their responses or constraints.
+
+Ingenuity - Formulation of methods that exploit a system's rules in unexpected ways from an external perspective.
+
+Risk Management - Process of evaluating potential dangers or downsides in one’s actions and using them to get optimal outcomes. Good management is avoiding unnecessary risks while having the ability to take them to maximize outcomes when possible.
+_________________________________________________________________________
+
+The winning character’s process is decided based on the general domination in the five general metrics expressed by the domains and how they affect the matchup. The domains themselves all have different weights with a gap in the most methodologically loaded domains (like operational categories) being more important than edges in the most specialized ones.
+The level of depth is expressed as a difference in the comparison of the five metrics and the overall winner, different from the simulated difficulty used in Outsmarting:
+
+Very Small Difference - Comparable general metrics, the edge hinges on minor advantages in specific domains.
+Small Difference - Clear edge in metrics, though the opponent remains competitive in several domains.
+Medium Difference - A definite gap in metrics.
+Large Difference - Clear domination, with the other character being competitive only in isolated areas.
+Very Large Difference - A complete gap in domains and metrics, with one character exhibiting leagues better processes compared to the other.
+
+_________________________________________________________________________
+
+Process Distribution:
+
+Placed here for Copy+Paste access:
+
+NCPS -
+Knowledge Application -
+Theory of Mind -
+Socialization -
+Metacognition -
+Logical Reasoning -
+Analysis -
+Heuristics -
+Preparation -
+Strategy -
+Tactics -
+Adaptability -
+Info Gathering -
+Deception -
+Influence Skills -
+Setting Traps -
+Ingenuity -
+Risk Management -
+
+Rigour -
+Formal Applicability -
+Complexity -
+Modality -
+Optimization -
+
+_________________________________________________________________________
+
+Dictionary:
+
+Diegetic: An element inside of the story bound by the constraints of the fictional world.
+Extradiegetic: An element outside of the story viewed beyond the constraints of the narrative.
+Interdiegetic: An element carried and translated from a story’s narrative to another.
+
+_________________________________________________________________________
+
+Endnote:
+
+Thanks for reading. 🙂
