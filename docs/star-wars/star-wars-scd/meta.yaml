@@ -3,11 +3,12 @@ schema_version: 1
 id: star-wars-scd
 category: doc
 title: Star Wars SCD
-authors:
+authors: []
+shared_by:
 - name: Ok_Cardiologist_5925
   reddit: Ok_Cardiologist_5925
   id: ok-cardiologist-5925
-  source: doc-text
+  source: reddit-post
 series:
 - star-wars
 characters: []
@@ -22,18 +23,18 @@ parts:
     google_id: 1L2XkBl90eWVwabuz1Re9TIk3hZIR_Dv528DKEQN0jek
   capture:
     status: complete
-    date: '2026-12-01'
+    date: '2026-12-06'
     pages: 4
-    words: 649
+    words: 657
     files:
     - format: pdf
       name: document.pdf
-      bytes: 121899
-      sha256: d4f36870e2bf323c465113fed490c85985984e822aa7e154bc7135ee10e6f24c
+      bytes: 123434
+      sha256: 266afc52d676716c9028c58c3585e912ef90454b21c62a72bf255adb0aea5b23
     - format: docx
       name: document.docx
-      bytes: 11871
-      sha256: d72936ecf14462077dc53f1a0652ecf3d5b372ddb9f9d5d3c5a471bdfe2618b6
+      bytes: 12005
+      sha256: 1b07c59c61ea0d4dfde943bc7c1c19fa9d63af81ce755c13f36435e11e72b173
     text:
       file: text.txt
       method: google-export

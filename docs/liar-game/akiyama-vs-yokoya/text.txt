@@ -11,11 +11,11 @@ Trap Evasion - A
 Tactics - A(>=)
 Adaptability - A
 Formulation Speed - A(>=)
-Versatility - Y(>=)
+Versatility - Y(>=) [——>] A(>=)
 Higher Strengths - A
 Countering - A
 Akiyama v high diff Yokoya
 reviewed & rescaled.
-[——>] Akiyama high diff Yokoya
+[——>] Akiyama high diff(-) Yokoya
 [context]
 downsizing_contraband_yokoya_vs_100m_yen

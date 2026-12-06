@@ -1,13 +1,13 @@
-{"v":1,"gid":"1WKa4XJcfD3qBeEWQ7jmZ9TVKUMWVhM_rvDvsHn6Zcag","words":68,"pal":{},"img":{},"b":[
+{"v":1,"gid":"1WKa4XJcfD3qBeEWQ7jmZ9TVKUMWVhM_rvDvsHn6Zcag","words":70,"pal":{},"img":{},"b":[
 {"k":"p","w":0,"r":[{"t":"Senses - Y\u000aSensory - Y"}]},
-{"k":"p","w":6,"r":[{"t":"Inference - Y(>=) [——>] A"}]},
+{"k":"p","w":6,"r":[{"t":"Inference - Y(>=) [——>] "},{"t":"A","b":1}]},
 {"k":"p","w":11,"r":[{"t":"Foresight - A"}]},
 {"k":"p","w":14,"r":[{"t":"Misdirection - A\u000aBluffing - A\u000aDeception - A"}]},
 {"k":"p","w":23,"r":[{"t":"Strategy - A\u000aPlanning - A"}]},
 {"k":"p","w":29,"r":[{"t":"Trap Evasion - A\u000aTactics - A(>=)\u000aAdaptability - A\u000aFormulation Speed - A(>=)"}]},
-{"k":"p","w":43,"r":[{"t":"Versatility - Y(>=)\u000aHigher Strengths - A\u000aCountering - A"}]},
-{"k":"p","w":53,"r":[{"t":"Akiyama "},{"t":"v","u":1,"a":"https://ibb.co/WNqCN2gR"},{"t":" high diff Yokoya"}]},
-{"k":"p","w":58,"r":[{"t":"reviewed & rescaled.","b":1}]},
-{"k":"p","w":62,"r":[{"t":"[——>] "},{"t":"Akiyama high diff Yokoya","b":1}]},
-{"k":"p","w":66,"r":[{"t":"[context]","u":1,"a":"https://www.reddit.com/r/IntelligenceScaling/s/R432UFv3Zj"},{"t":"\u000a"},{"t":"downsizing_contraband_yokoya_vs_100m_yen","u":1,"a":"https://docs.google.com/document/d/1mO5Ysvf5BVGmwHALz2RqOAK_ehY840sE3PcIjE0_qKw/edit?tab=t.0"}]}
+{"k":"p","w":43,"r":[{"t":"Versatility - Y(>=) [——>] "},{"t":"A(>=)","b":1},{"t":"\u000aHigher Strengths - A\u000aCountering - A"}]},
+{"k":"p","w":55,"r":[{"t":"Akiyama "},{"t":"v","u":1,"a":"https://ibb.co/WNqCN2gR"},{"t":" high diff Yokoya"}]},
+{"k":"p","w":60,"r":[{"t":"reviewed & rescaled.","b":1}]},
+{"k":"p","w":64,"r":[{"t":"[——>] "},{"t":"Akiyama high diff(-) Yokoya","b":1}]},
+{"k":"p","w":68,"r":[{"t":"[context]","u":1,"a":"https://www.reddit.com/r/IntelligenceScaling/s/R432UFv3Zj"},{"t":"\u000a"},{"t":"downsizing_contraband_yokoya_vs_100m_yen","u":1,"a":"https://docs.google.com/document/d/1mO5Ysvf5BVGmwHALz2RqOAK_ehY840sE3PcIjE0_qKw/edit?tab=t.0"}]}
 ]}

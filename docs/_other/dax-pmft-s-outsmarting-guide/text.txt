@@ -120,7 +120,7 @@ Extreme Diff - Character A’s victory would be no guarantee, this represents th
 Could Go Either Way - Represents a 50/50 matchup. In this case the matchup is too close to declare an overall winner. Neither character’s full effort would be enough to guarantee victory against the other without some kind of additional circumstances. One character ever so slightly underestimating the other for example may be the difference between victory and defeat.
 
 Personal stance on the factor of ontology within diegetic outsmarting:
-I believe that Fictional Outsmarting is evaluated strictly as the contextual act of outwitting or overcoming an adversary through the superior application of mental abilities presented by diegetics. However diegetic standing cannot perturb the definition of outsmarting or the principles established to evaluate fiction itself. As such, the concept of outsmarting is a substrate neutral metric that fundamentally supersedes ontological hierarchy to focus on its own made metrics.
+I believe that Fictional Outsmarting is evaluated strictly as the contextual act of outwitting or overcoming an adversary through the superior application of mental abilities presented by diegetics. However diegetic standing cannot distort the definition of outsmarting or the principles established to evaluate fiction itself. As such, the concept of outsmarting is a substrate neutral metric that fundamentally supersedes ontological hierarchy to focus on its own made metrics.
 
 ___________________________________________________________________
 
@@ -144,7 +144,7 @@ The standard that is used from General Factor theory into a practical quantifica
 The standard IQ test used for scaling is the one by Wechsler, specifically WAIS-V (featuring 5 primary indexes in the form of WMI, PSI, VSI, FRI, VCI). While only some subtests of various indexes are FSIQ determinants, this model prefers a more expansive view of ability that is not burdened by realistic constraints during testing. While GI already covers a model of intelligence, this is a quantified measurement framework that breaks down cognitive performance.
 
 Working Memory Index
-WMI measures one’s ability to take in, retain, and recall pieces of information. Working memory is a mental control process characterised as a system which can actively retain quantities of information for a short period of time. New information in working memory is temporary. It is either encoded into long-term memory, or it decays or is replaced. Information in working memory has a short duration of around 20+ seconds unless we rehearse it or attend to it.
+WMI covers one’s ability to take in, retain, and recall pieces of information. Working memory is a mental control process characterised as a system which can actively retain quantities of information for a short period of time. New information in working memory is temporary. It is either encoded into long-term memory, or it decays or is replaced. Information in working memory has a short duration of around 20+ seconds unless we rehearse it or attend to it.
 Working Memory is involved to a degree in any cognitive task, as they all require information storage. Feats in working memory, either taking in info, retaining it for periods of time, or recalling information from LTM, are measured based on how much information was worked with and how little the timeframe of the execution/memory storage was.
 For a complete distillation of the category, WAIS-5 uses specific primary and secondary subtests to measure WM:
 Digit Sequencing - assessing one’s ability to recall and manipulate sequences of numbers they were given to listen to. (Auditory + Verbal)
@@ -160,18 +160,18 @@ Symbol Search - assessment through scanning a visual row in a limited period of 
 Naming Speed Quantity - assessment measuring numerical processing fluency and the ability to rapidly visually recognise, group, and label quantities.
 
 Verbal Comprehension Index
-VCI measures the individual’s ability to access and apply acquired word knowledge, meaning accessing their vocabulary, expressing themselves in a meaningful manner, and applying reasoning skills to information presented verbally. It also demonstrates the breadth and depth of knowledge acquired from one’s environment, as it measures the retrieval from long-term memory of such information.
+VCI tests the individual’s ability to access and apply acquired word knowledge, meaning accessing their vocabulary, expressing themselves in a meaningful manner, and applying reasoning skills to information presented verbally. It also demonstrates the breadth and depth of knowledge acquired from one’s environment, as it measures the retrieval from long-term memory of such information.
 VCI has 4 relevant subtests (Primary and Secondary):
 
 Similarities - assessment through viewing a set of words and then describing how they are specifically similar. It primarily involves use of verbal analogies. So, feats of solving verbal puzzles usually provide primary scaling for this subtest.
-Vocabulary - assessment through understanding the meanings of words. Generally measures specific word knowledge and understanding in a single language, and does not encompass general linguistic skills.
+Vocabulary - assessment through understanding the meanings of words. Generally evaluates specific word knowledge and understanding in a single language, and does not encompass general linguistic skills.
 Information - assessment of general cultural knowledge, long-term memory, and acquired facts.
 Comprehension - assessment of environmental knowledge, knowledge of general principles, practical judgement in various situations encountered daily, social maturation, and development of moral conscience.
 
 Fluid Reasoning Index
 FRI measures one’s ability to detect conceptual relationships and use reasoning to identify and apply rules.
 
-Matrix Reasoning - assessment through analysing coloured matrices and visual patterns with something missing, and then selecting the missing piece from a range of options. Matrix Reasoning measures visual processing, abstract reasoning, and problem solving. Most importantly, it has a very high use of Inductive Reasoning.
+Matrix Reasoning - assessment through analysing coloured matrices and visual patterns with something missing, and then selecting the missing piece from a range of options. Matrix Reasoning evaluates visual processing, abstract reasoning, and problem solving. Most importantly, it has a very high use of Inductive Reasoning.
 Figure Weights - assessment through presenting several balance scales with objects placed on each scale to make them balance, with one side of one scale left blank. The individual will select an item from a list of objects that can be placed in the blank space to balance that particular scale. These items also become increasingly complex as the subtest progresses. It has a high use of both Inductive and Deductive Reasoning.
 Set Relations - assessment identifying patterns and deductive relationships among abstract visual shapes. It heavily measures pure deductive reasoning and logical thinking.
 Arithmetic - assessment of one’s numerical accuracy, logical reasoning, and mental arithmetic ability. This is a supplemental subtest with high correlation for not only FRI, but WMI as well. Additionally, it has a very high use of Deductive Reasoning.
@@ -197,13 +197,13 @@ Inter - The ability to perceive emotions in other people through senses, some ex
 
 Intra - The capacity to identify emotions within one's own physical states, feelings, and thoughts, alongside the ability to accurately express those emotions when desired.
 
-Emotional Understanding - Measures the capacity to comprehend emotions on a conceptual level, examples include the ability to analyse causal-intentional relationships of emotions, comprehend emotional language, and recognise how feelings combine and progress over time.
+Emotional Understanding - Covers the capacity to comprehend emotions on a conceptual level, examples include the ability to analyse causal-intentional relationships of emotions, comprehend emotional language, and recognise how feelings combine and progress over time.
 
 Inter - The ability to comprehend nuances of emotion in others, recognise likely transitions among their emotional states and forecast emotional changes under certain conditions. It also involves appraising external situations that elicit emotions and recognising cultural differences in emotional evaluation.
 
 Intra - The internal capacity to determine the antecedents, meanings, and consequences of one's own emotions. This includes affective labelling, recognising the relationships among emotions, and differentiating between overarching moods and emotional states.
 
-Emotional Facilitation - Measures how effectively an individual channels or weaponises emotional states to optimise cognitive processing and guide behaviour.
+Emotional Facilitation - Focuses on how effectively an individual channels or leverages emotional states to optimise cognitive processing and guide behaviour.
 
 Inter - The capacity to generate or leverage emotions as a means to relate to the experiences of another person, as well as the ability to channel interpersonal emotional resonance to influence social dynamics. This involves utilising projected emotional states to foster mutual perspectives, guide interactions, or strategically drive someone toward a specific cognitive conclusion or action.
 
@@ -222,8 +222,8 @@ _________________________________________________________________________
 Social Intelligence
 SI is an intelligence concept measuring the capacity to navigate complex social relationships and environments. Rooted in psychometric dichotomies such as Edward Thorndike’s original dual criteria of "understanding" and "managing" human relations, it conceptualises social intelligence as a 2 category system. It separates the internal cognitive processing of social information (awareness) from the external behavioural application required to interact with or influence social dynamics (execution).
 
-Social Cognition - Measures the capacity to perceive and interpret social information on a conceptual level. Examples include the ability to accurately read situational cues, implicitly understand unwritten cultural and social rules, model the mental states and intentions of collective groups (ToM), and infer social hierarchies and shifting interpersonal allegiances within an environment.
-Social Integration - Measures the behavioural capacity to seamlessly insert oneself into, adapt to, or manipulate social environments. Examples include the ability to adapt self-presentation to fit diverse contexts, cultivate rapid rapport, manage external impressions, synchronise interpersonal behaviours, and exert influence over group dynamics, collective morale, or cultural norms to achieve intended outcomes.
+Social Cognition - Refers to the capacity to perceive and interpret social information on a conceptual level. Examples include the ability to accurately read situational cues, implicitly understand unwritten cultural and social rules, model the mental states and intentions of collective groups (ToM), and infer social hierarchies and shifting interpersonal allegiances within an environment.
+Social Integration - Focuses on the behavioural capacity to seamlessly insert oneself into, adapt to, or manipulate social environments. Examples include the ability to adapt self-presentation to fit diverse contexts, cultivate rapid rapport, manage external impressions, synchronise interpersonal behaviours, and exert influence over group dynamics, collective morale, or cultural norms to achieve intended outcomes.
 
 _________________________________________________________________________
 
@@ -232,9 +232,9 @@ _________________________________________________________________________
 Adversity Capacity
 AC is a psychology model stemming from Paul Stoltz’s Adversity Quotient theory, which measures an individual's mental resilience when confronted with forms of friction, crises, and failure. It evaluates the active ability to process, compartmentalise, and dismantle adversity without suffering degradation in other cognitive faculties.
 
-Control - Measures the applied capacity to influence an adverse situation. Examples include maintaining cognitive agency during a crisis, resisting learned helplessness, and altering variables to mitigate negative impacts rather than submitting to the environment.
+Control - Tests the applied capacity to influence an adverse situation. Examples include maintaining judgement during a crisis, resisting learned helplessness, and altering variables to mitigate negative impacts rather than submitting to the environment.
 Ownership - Measures the degree of accountability assumed for resolving a situation, regardless of its origin. Examples include maintaining a strong internal locus of control regarding the solution, initiating recovery efforts, and rejecting passivity in favour of immediate problem solving.
-Reach - Measures the ability to compartmentalise setbacks and prevent them from contaminating other psychological areas. Examples include limiting the internal damage of a localised failure to select mental compartments, maintaining absolute clarity in parallel tasks, and stopping a specific deficit from escalating into panic.
+Reach - Evaluates the ability to compartmentalise setbacks and prevent them from contaminating other psychological areas. Examples include limiting the internal damage of a localised failure to select mental compartments, maintaining absolute clarity in parallel tasks, and stopping a specific deficit from escalating into panic.
 Endurance - Measures the psychological stamina to sustain optimal cognitive functioning through prolonged friction. Examples include maintaining a rational perspective on the nature of a crisis, resisting mental or physical fatigue during hardship, and preserving focus despite continuous pressure. The more prolonged the adversity is, the more impressive the endurance capacity is.
 
 _________________________________________________________________________
@@ -243,18 +243,18 @@ _________________________________________________________________________
 (1.0x Multiplier)
 General Intelligence
 General Intelligence is rooted in Raymond Cattell’s model, which traditionally divides cognitive capacity into two interacting vectors: fluid and crystallised intelligence. This particular category is a deviation of the original, which has been enhanced by introducing a third structural pillar. This addition specifically accounts for biological/metaphysical assets that dictates the baseline efficiency of the other two intelligences. While FSIQ already covers a model of intelligence, this represents a theoretical model of how intelligence divides into broad types for functionality.
-Crystallised Intelligence - Measures the depth, breadth, and retrieval efficiency of acquired knowledge and accumulated experience. It represents a character's repository of learned information. Examples include mastery over specialised fields, expansive vocabulary, and memorised procedural skills. It also dictates how effectively an individual can retrieve and apply historical information to navigate familiar situations.
-Fluid Intelligence - Measures the capacity to analyse novel problems, identify patterns, and extrapolate logical solutions independent of prior learning. It represents raw processing power in newfound scenarios. Examples include applied deductive reasoning and the ability to conceptualise unfamiliar systems.
-Cognitive Assets - Measures the architectural advantages that facilitate cognitive function for both fluid and crystallised processes. Examples include accelerated neuroplasticity, expanded memory retention capacities, enhanced mental bandwidth, resistance to cognitive load, etc.
+Crystallised Intelligence - Evaluates the depth, breadth, and retrieval efficiency of acquired knowledge and accumulated experience. It represents a character's repository of learned information. Examples include mastery over specialised fields, expansive vocabulary, and memorised procedural skills. It also dictates how effectively an individual can retrieve and apply historical information to navigate familiar situations.
+Fluid Intelligence - Tests the capacity to analyse novel problems, identify patterns, and extrapolate logical solutions independent of prior learning. It represents raw processing power in newfound scenarios. Examples include applied deductive reasoning and the ability to conceptualise unfamiliar systems.
+Cognitive Assets - Covers the architectural advantages that facilitate cognitive function for both fluid and crystallised processes. Examples include accelerated neuroplasticity, expanded memory retention capacities, enhanced mental bandwidth, resistance to cognitive load, etc.
 _________________________________________________________________________
 
 (1.0x Multiplier)
 Observation
-Observation is the baseline capacity to gather and process environmental stimuli. It dictates the raw data intake an individual relies on before higher-order cognitive processing can occur.
+Observation is the baseline capacity to gather and process environmental stimuli. It covers raw data intake an individual relies on before higher-order cognitive processing can occur.
 
 Visual - Measures the capacity to detect and process optical stimuli with high precision. Examples include perceiving minuscule details in a surrounding area and tracking rapid movements.
-Auditory - Measures the capacity to detect, isolate, and analyse acoustic information. Examples include isolating specific vocal frequencies within a chaotic environment and interpreting spatial layouts through sound reverberation.
-Proximal - Measures the capacity to perceive environmental data through kinetic shifts, involving the senses of touch, taste and smell. Examples include detecting changes in air pressure or determining various nuances of taste. This allows an individual to map their immediate surroundings or anticipate unseen movements without relying on sight or sound.
+Auditory - Covers the capacity to detect, isolate, and analyse acoustic information. Examples include isolating specific vocal frequencies within a chaotic environment and interpreting spatial layouts through sound reverberation.
+Proximal - Evaluates the capacity to perceive environmental data through kinetic shifts, involving the senses of touch, taste and smell. Examples include detecting changes in air pressure or determining various nuances of taste. This allows an individual to map their immediate surroundings or anticipate unseen movements without relying on sight or sound.
 (*) Extrasensory - Measures the capacity to gather stimuli through supernatural, or non-physical channels. Examples include perceiving unseen energy signatures, reading localised auras, and detection through a specialised sixth sense. This subcategory operates outside standard biological limits and is utilised only when specific fictional abilities are present.
 _________________________________________________________________________
 
@@ -262,10 +262,10 @@ _________________________________________________________________________
 Perception
 Perception measures the cognitive capacity to interpret raw information gathered through Observation. It dictates how efficiently an individual transforms environmental stimuli into premises before engaging in higher-order reasoning.
 
-Resolution - Measures the precision and acuity with which an individual distinguishes minute details within a stimulus. Examples include isolating structural flaws and parsing densely layered information without losing mental clarity. It determines the depth of meaning extracted from a single focal point.
-Invariance - Measures the capacity to consistently identify concepts despite distortions in orientation, scale, or context. Examples include recognising heavily obscured variables and maintaining a stable model of a rapidly shifting target. This prevents cognitive deception by illusions or alterations.
+Resolution - Evaluates the precision and acuity with which an individual distinguishes minute details within a stimulus. Examples include isolating structural flaws and parsing densely layered information without losing mental clarity. It determines the depth of meaning extracted from a single focal point.
+Invariance - Tests the capacity to consistently identify concepts despite distortions in orientation, scale, or context. Examples include recognising heavily obscured variables and maintaining a stable model of a rapidly shifting target. This prevents cognitive deception by illusions or alterations.
 Synthesis -  Measures the ability to merge information fragments into a cohesive mental picture without the use of higher order reasoning. Examples include assembling clues into a complete sequence and integrating distinct sensory inputs simultaneously.
-Reframing - Measures the flexibility to deliberately alter a perceptual lens and interpret data from a completely novel angle. An example is inverting the perceived context of a threat to uncover an advantage.
+Reframing - Views the flexibility to deliberately alter a perceptual lens and interpret data from a completely novel angle. An example is inverting the perceived context of a threat to uncover an advantage.
 
 (*) - In the 16 Row and 24 Row Distribution, Perception and Observation are measured in a single category named Sensory.
 
@@ -273,105 +273,105 @@ _________________________________________________________________________
 
 (1.6x Multiplier)
 Thinking
-Thinking measures the active cognitive processes used to organise information, generate ideas and evaluate. It dictates various mind frameworks an individual can deploy to interact with internal knowledge and external stimuli before arriving at a final judgement.
-Critical - Measures the capacity to evaluate the soundness, validity, and structural integrity of information. Examples include verifying the factual reliability of a premise, inferring potential points of failure, and accurately weighing the practical risks of a decision before execution.
-Abstract - Measures the capacity to reason effectively in scenarios lacking concrete parameters, established precedents, or tangible metrics. Examples include navigating highly ambiguous environments, forming operational concepts out of incomplete or shapeless data, and extrapolating principles from unfamiliar variables.
-Applicative - Measures the capacity to translate broad theories, knowledge, or conceptual advantages into practice. An example is weaponising a known environmental rule to force a specific outcome and adapting knowledge into actionable tactics.
+Thinking measures the active cognitive processes used to organise information, generate ideas and evaluate. It presents various mind frameworks an individual can deploy to interact with internal knowledge and external stimuli before arriving at a final judgement.
+Critical - Tests the capacity to evaluate the soundness, validity, and structural integrity of information. Examples include verifying the factual reliability of a premise, inferring potential points of failure, and accurately weighing the practical risks of a decision before execution.
+Abstract - Assesses the capacity to reason effectively in scenarios lacking concrete parameters, established precedents, or tangible metrics. Examples include navigating highly ambiguous environments, forming operational concepts out of incomplete or shapeless data, and extrapolating principles from unfamiliar variables.
+Applicative - Evaluates the capacity to translate broad theories, knowledge, or conceptual advantages into practice. An example is exploiting a known environmental rule to force a specific outcome and adapting knowledge into actionable tactics.
 Systematic - Measures the capacity to process environments, organisations, or opposing strategies as interconnected networks. Examples include identifying the pillar of an opponent's plan and exploiting a single pressure point to trigger a framework collapse.
-Associative - Measures the capacity to link variables to synthesise a new approach. Examples include drawing immediate parallels between an opponent's current behaviour and past patterns, or combining two seemingly unrelated resources to generate an improvised solution.
+Associative - Covers the capacity to link variables to synthesise a new approach. Examples include drawing immediate parallels between an opponent's current behaviour and past patterns, or combining two seemingly unrelated resources to generate an improvised solution.
 Convergent - Measures the capacity to filter variables down to a single conclusion. Examples include reasoning through noisy information to isolate a loophole and deducing an opponent's exact objective from a wide range of potential actions.
-Divergent - Measures the capacity to extrapolate multiple viable solutions from a single starting variable. Examples include formulating distinct strategies on the spot and rapidly branching a plan to account for constraints.
+Divergent - Evaluates the capacity to extrapolate multiple viable solutions from a single starting variable. Examples include formulating distinct strategies on the spot and rapidly branching a plan to account for constraints.
 Lateral - Measures the capacity to solve problems through non-sequential methods. Examples include shifting the perspective away from the obvious focal point and using unconventional concepts to break established patterns.
-Holistic - Measures the capacity to comprehend a system as a complete entity rather than isolated parts. Examples include understanding how a localised action affects the entire environment and analysing a scenario based on total context. _________________________________________________________________________
+Holistic - Views the capacity to comprehend a system as a complete entity rather than isolated parts. Examples include understanding how a localised action affects the entire environment and analysing a scenario based on total context. _________________________________________________________________________
 
 (1.4x Multiplier)
 Reasoning
-Reasoning measures the formal logical processes used to evaluate premises, extrapolate conclusions, and construct arguments. It dictates how an individual handles evidence and variables to arrive at a judgement.
-Deductive - Measures the capacity to apply general rules or established premises to specific instances to extract logically certain conclusions. The conclusion is guaranteed to be true if and only if the initial variables are true. Examples include determining an exact location by systematically eliminating all other spatial possibilities, or applying a known environmental law to predict an immediate outcome.
-Inductive - Measures the capacity to synthesise specific observations into generalised rules or overarching theories. It generates probabilistic conclusions based on accumulated evidence and recognised patterns. Examples include observing specific reactions to various stimuli to map an overall behavioural baseline, or predicting future shifts based on past data.
-Abductive - Measures the capacity to formulate the most plausible hypothesis from an incomplete set of observations. It processes information by working backward from an effect to infer the most rational cause, focusing on a degree of cogency when logical certainty is impossible. Examples include reconstructing the sequence of events at a scene with missing evidence, or inferring a motive based on a mere contradiction.
+Reasoning measures the formal logical processes used to evaluate premises, extrapolate conclusions, and construct arguments. It showcases how an individual handles evidence and variables to arrive at a judgement.
+Deductive - Tests the capacity to apply general rules or established premises to specific instances to extract logically certain conclusions. The conclusion is guaranteed to be true if and only if the initial variables are true. Examples include determining an exact location by systematically eliminating all other spatial possibilities, or applying a known environmental law to predict an immediate outcome.
+Inductive - Evaluates the capacity to synthesise specific observations into generalised rules or overarching theories. It generates probabilistic conclusions based on accumulated evidence and recognised patterns. Examples include observing specific reactions to various stimuli to map an overall behavioural baseline, or predicting future shifts based on past data.
+Abductive - Views the capacity to formulate the most plausible hypothesis from an incomplete set of observations. It processes information by working backward from an effect to infer the most rational cause, focusing on a degree of cogency when logical certainty is impossible. Examples include reconstructing the sequence of events at a scene with missing evidence, or inferring a motive based on a mere contradiction.
 
 _________________________________________________________________________
 
 (1.1x Multiplier)
 Analysis
 Analysis measures the efficiency of the specific approaches an individual employs to break down, organise and extract value from information or complex systems.
-Deconstruction - Measures the approach of systematically breaking down information into its foundational components. Examples include isolating the individual tactics of a strategy to identify lapses in judgement, or dismantling a multistep argument to isolate its core premises.
-Tracing - Measures the approach of following threads of information across a sequence. Examples include tracking a chain of events backward to pinpoint an exact origin point, or monitoring a continuous flow of data to infer a destination.
-Probing - Measures the approach of applying controlled stimuli to a target to extract hidden information from the resulting reaction. Examples include executing a minor feint to expose an opponent's priorities, or deliberately testing a boundary to measure response times.
+Deconstruction - Assesses the approach of systematically breaking down information into its foundational components. Examples include isolating the individual tactics of a strategy to identify lapses in judgement, or dismantling a multistep argument to isolate its core premises.
+Tracing - Evaluates the approach of following threads of information across a sequence. Examples include tracking a chain of events backward to pinpoint an exact origin point, or monitoring a continuous flow of data to infer a destination.
+Probing - Tests the approach of applying controlled stimuli to a target to extract hidden information from the resulting reaction. Examples include executing a minor feint to expose an opponent's priorities, or deliberately testing a boundary to measure response times.
 Mapping - Measures the approach of conceptually charting the connections between multiple variables. Examples include plotting the interpersonal nodes within a social network, or outlining the architecture of an environment to visualise total coverage.
-Classification - Measures the approach of organising unstructured data into distinct hierarchies, types, or categories based on shared attributes. Examples include sorting threats by severity and grouping resources based on their utility.
+Classification - Focuses on the approach of organising unstructured data into distinct hierarchies, types, or categories based on shared attributes. Examples include sorting threats by severity and grouping resources based on their utility.
 
 _________________________________________________________________________
 
 (1.3x Multiplier)
 Insight
-Insight measures the capacity to manage, structure, and optimise the reasoning process itself. It dictates how efficiently an individual directs their logical frameworks to arrive at accurate conclusions.
-Calibration - Measures the ability to select and apply the correct reasoning approach (deductive, inductive, or abductive) based on the specific constraints and available data of a situation. Examples include the initiative to make an early abductive inference upon the possibility without waiting for additional information when put in a time constraint.
-Integration - Measures the capacity to link multiple distinct reasoning processes into a cohesive inferential chain. Examples include synthesising initial inductive observations into a hypothesis, and then proving it through a sequence of deductive steps to form a sound argument.
-Updating - Measures the ability to update and reorganise an established reasoning process upon the introduction of new information. Examples include applying Bayesian updating to instantly adjust the probability of a previously held conclusion as novel variables and contradictory evidence emerge.
-Expertise - Measures the accelerated application of reasoning fuelled by domain specific familiarity. Examples include causal-intentional affinity to instantly grasp the purpose behind an opponent's action, or possessing structural affinity to rapidly decode a mechanical system.
-Heuristics - Measures the deployment of efficient mental shortcuts and cognitive models to arrive at rapid conclusions. Examples include using rules of thumb to bypass rigorous analysis and make functional judgements during time constrained or data poor scenarios.
+Insight measures the capacity to manage, structure, and optimise the reasoning process itself. It oversees how an individual directs their logical frameworks to arrive at accurate conclusions.
+Calibration - Evaluates the ability to select and apply the correct reasoning approach (deductive, inductive, or abductive) based on the specific constraints and available data of a situation. Examples include the initiative to make an early abductive inference upon the possibility without waiting for additional information when put in a time constraint.
+Integration - Focuses on the capacity to link multiple distinct reasoning processes into a cohesive inferential chain. Examples include synthesising initial inductive observations into a hypothesis, and then proving it through a sequence of deductive steps to form a sound argument.
+Updating - Means the ability to update and reorganise an established reasoning process upon the introduction of new information. Examples include applying Bayesian updating to instantly adjust the probability of a previously held conclusion as novel variables and contradictory evidence emerge.
+Expertise - Views the accelerated application of reasoning fuelled by domain specific familiarity. Examples include causal-intentional affinity to instantly grasp the purpose behind an opponent's action, or possessing structural affinity to rapidly decode a mechanical system.
+Heuristics - Reflects the deployment of efficient mental shortcuts and cognitive models to arrive at rapid conclusions. Examples include using rules of thumb to bypass rigorous analysis and make functional judgements during time constrained or data poor scenarios.
 _________________________________________________________________________
 
 (1.5x Multiplier)
 Foresight
 Foresight measures the capacity to project future outcomes and trajectories, allowing an individual to navigate variables and future states.
-Anticipation - Measures the proactive and generally offensive application of foresight where an individual actively takes steps to force, guide, or set up a specific future outcome. Examples include manoeuvring an opponent into a predetermined sequence of moves, or preemptively placing resources to exploit an event the individual is bringing about.
+Anticipation - Tests the proactive and generally offensive application of foresight where an individual actively takes steps to force, guide, or set up a specific future outcome. Examples include manoeuvring an opponent into a predetermined sequence of moves, or preemptively placing resources to exploit an event the individual is bringing about.
 Prediction - Measures the passive and reactive capacity to accurately infer future events or choices based on current trajectories and variables. Examples include calculating the natural progression of an environmental hazard, or forecasting an opponent's next decision without interfering upon it until necessary.
-Preclusion - Measures the active and defensive application of reactive foresight utilised specifically to prevent or neutralise adverse outcomes. Examples include deploying a countermeasure precisely as an opponent schemes an attack or neutralising a threat just before unwanted damage will happen, in this case the damage was precluded.
-Obviation - Measures the capacity to handle future uncertainty by accounting for all viable possibilities rather than committing to a single foreseen outcome. It is a safeguard that can be proactive or reactive. An example is structuring a framework of outcomes that remains sound regardless of which specific choice an opponent makes.
+Preclusion - Evaluates the active and defensive application of reactive foresight utilised specifically to prevent or neutralise adverse outcomes. Examples include deploying a countermeasure precisely as an opponent schemes an attack or neutralising a threat just before unwanted damage will happen, in this case the damage was precluded.
+Obviation - Focuses on the capacity to handle future uncertainty by accounting for all viable possibilities rather than committing to a single foreseen outcome. It is a safeguard that can be proactive or reactive. An example is structuring a framework of outcomes that remains sound regardless of which specific choice an opponent makes.
 _________________________________________________________________________
 
 (1.1x Multiplier)
 Mental Warfare
-Mental Warfare measures the capacity to assault or defend the psychological stability and cognitive agency of individuals during conflict. It is a skillset oriented category.
-Coercion - Measures the capacity to force compliance or dictate actions through the application of pressure, threats, or removal of alternatives. Examples include compelling a target to make a disadvantageous choice by holding a resource hostage or engineering a scenario where all other options result in unacceptable losses.
-Mind Control - Measures the subjugation of a target's cognitive autonomy. Examples include employing extreme psychological conditioning to entirely strip away independent free will, or scheming to indirectly hijack another entity's thoughts.
-Inducement - Measures the capacity to guide a target into willingly executing an action through temptation, incentives, or appeals to their baseline nature. An example includes manipulating a target's desires so they advance an agenda, believing the decision was their own.
-Exploitation - Measures the weaponisation of a target's pre-existing cognitive biases or psychological traumas. Examples include leveraging a known phobia to paralyse someone's decision making, or using their insecurities to bait them into a predictable mistake.
-Reinforcements - Measures the defensive application of mental warfare utilised to fortify the psychological state of oneself, allies, or proxies. Examples include destroying doubt to maintain collective morale during a crisis, or anchoring a specific belief to defend a proxy against enemy coercion.
+Mental Warfare measures the capacity to assault or defend the psychological stability and control of individuals during conflict. It is a skillset oriented category.
+Coercion - Checks the capacity to force compliance or dictate actions through the application of pressure, threats, or removal of alternatives. Examples include compelling a target to make a disadvantageous choice by holding a resource hostage or engineering a scenario where all other options result in unacceptable losses.
+Mind Control - Focuses on the subjugation of a target's cognitive autonomy. Examples include employing extreme psychological conditioning to entirely strip away independent free will, or scheming to indirectly hijack another entity's thoughts.
+Inducement - Views the capacity to guide a target into willingly executing an action through temptation, incentives, or appeals to their baseline nature. An example includes manipulating a target's desires so they advance an agenda, believing the decision was their own.
+Exploitation - Measures the leveraging of a target's pre-existing cognitive biases or psychological traumas. Examples include leveraging a known phobia to paralyse someone's decision making, or using their insecurities to bait them into a predictable mistake.
+Reinforcements - Reflects the defensive application of mental warfare utilised to fortify the psychological state of oneself, allies, or proxies. Examples include destroying doubt to maintain collective morale during a crisis, or anchoring a specific belief to defend a proxy against enemy coercion.
 
 _________________________________________________________________________
 
 (1.3x Multiplier)
 Manipulation
 Manipulation measures the capacity to influence or control the actions, thoughts and perceptions of others to achieve a strategically advantageous outcome.
-Direct - Measures the capacity to influence a target through direct interaction or explicit communication. An example includes guiding a conversation to plant a specific idea.
-Indirect - Measures the capacity to influence a target covertly, without direct confrontation. An example includes orchestrating events that push the target toward a specific decision.
+Direct - Evaluates the capacity to influence a target through direct interaction or explicit communication. An example includes guiding a conversation to plant a specific idea.
+Indirect - Tests the capacity to influence a target covertly, without direct confrontation. An example includes orchestrating events that push the target toward a specific decision.
 Logical - Measures the capacity to manipulate a target by appealing to their reason. An example includes structuring a negotiation where the mathematically "optimal" choice secretly benefits the manipulator.
-Emotional - Measures the capacity to manipulate a target by exploiting their feelings and psychological states. Examples include feigning vulnerability to elicit sympathy or baiting someone into anger to cloud their judgement.
-Methods - Measures the application of specific psychological techniques and structures used to execute manipulation. Examples include gaslighting to destabilise a target's grip on reality, employing persuasion and negotiation tactics, or adopting acts like the White Knight to manufacture trust.
+Emotional - Reflects the capacity to manipulate a target by exploiting their feelings and psychological states. Examples include feigning vulnerability to elicit sympathy or baiting someone into anger to cloud their judgement.
+Methods - Means the application of specific psychological techniques and structures used to execute manipulation. Examples include gaslighting to destabilise a target's grip on reality, employing persuasion and negotiation tactics, or adopting acts like the White Knight to manufacture trust.
 
 _________________________________________________________________________
 
 (1.4x Multiplier)
 Deception
 Deception measures the capacity to intentionally mess with truth, information and induce false conclusions within an opponent's judgement. It is the ability to force an adversary into operating on incorrect variables.
-Misdirection -  Measures the drawing of a target's attention onto a different factor on stake in comparison to their objective. Examples include alerting a secondary threat from the main focus to draw resources away or scheming to ensure the opponent looks at the right variables at the wrong time.
-Fabrication -  A method oriented category that measures the creation and calibration of novel variables, evidence and scenarios into an environment to be used as misdirection. An example includes constructing a falsity that the opponent mistakenly accepts as reality.
-Concealment - Measures the suppression of accurate variables, true intentions or resources. Examples include omitting details or indulging in schemes that prevent information gathering in a particular area.
+Misdirection -  Reflects the drawing of a target's attention onto a different factor on stake in comparison to their objective. Examples include alerting a secondary threat from the main focus to draw resources away or scheming to ensure the opponent looks at the right variables at the wrong time.
+Fabrication -  A method oriented category that assesses the creation and calibration of novel variables, evidence and scenarios into an environment to be used as misdirection. An example includes constructing a falsity that the opponent mistakenly accepts as reality.
+Concealment - Tests the suppression of accurate variables, true intentions or resources. Examples include omitting details or indulging in schemes that prevent information gathering in a particular area.
 Masking - A method oriented category which measures the projection of a false baseline or identity to distort or conceal the truth. Examples include traditional acting, decoys, limiting one’s own processing speed to present a limitation of ability or deliberately losing minor engagements to trick an observer into miscalculating.
-Sophistry -  Measures the deceptive weaponisation of communication. Examples include bluffs, constructing arguments that are structurally valid but built on false premises or using semantics to alter rules without the opponent noticing.
+Sophistry -  Reflects the deceptive exploitation of communication. Examples include bluffs, constructing arguments that are structurally valid but built on false premises or using semantics to alter rules without the opponent noticing.
 
 _________________________________________________________________________
 
 (1.0x Multiplier)
 Unpredictability
 Unpredictability measures the capacity to bypass or break an opponent's forecasting with their current information. It dictates how effectively an individual can operate outside of recognisable patterns or expected behavioural norms.
-Volatility - Measures the capacity to intentionally fluctuate pace, objectives or behaviour patterns to prevent the establishment of a baseline. Examples include abandoning a winning position to execute a more complex strategy without explicit reason or introducing deliberate randomness into a system so that an opponent's reasoning fails to map a coherent line.
-Creativity -  Measures the capacity to generate novel and unconventional solutions that defy standard implementations. Examples include repurposing a specialised resource for an entirely unrelated objective, or inventing a spontaneous strategy that has no previous precedent for the opponent to reference.
-Asymmetry - Measures the capacity to operate outside of standards and expected tradeoffs. An example includes attacking an opponent's structural foundation using methods that fundamentally ignore the agreed upon rules of engagement.
-Risk Management - Measures the capacity to evaluate and execute statistically dangerous manoeuvres that an opponent would instantly dismiss as unviable. Examples include willingly absorbing a seemingly fatal blow to secure an unexpected counteraction, or staking an entire operation on a chance to blindside a risk-averse adversary.
+Volatility - Means the capacity to intentionally fluctuate pace, objectives or behaviour patterns to prevent the establishment of a baseline. Examples include abandoning a winning position to execute a more complex strategy without explicit reason or introducing deliberate randomness into a system so that an opponent's reasoning fails to map a coherent line.
+Creativity -  Reflects the capacity to generate novel and unconventional solutions that defy standard implementations. Examples include repurposing a specialised resource for an entirely unrelated objective, or inventing a spontaneous strategy that has no previous precedent for the opponent to reference.
+Asymmetry - Focuses on the capacity to operate outside of standards and expected tradeoffs. An example includes attacking an opponent's structural foundation using methods that fundamentally ignore the agreed upon rules of engagement.
+Risk Management - Verifies the capacity to evaluate and execute statistically dangerous manoeuvres that an opponent would instantly dismiss as unviable. Examples include willingly absorbing a seemingly fatal blow to secure an unexpected counteraction, or staking an entire operation on a chance to blindside a risk-averse adversary.
 _________________________________________________________________________
 
 (1.2x Multiplier)
 Psychology
-Psychology measures the capacity to process and apply methods to influence the mental frameworks of individuals. It dictates how effectively one can utilise the human element of an engagement.
-Theory of Mind - Measures the capacity to accurately model the mental states of others. Examples include empathising with an individual's point of view to anticipate their exact rationalisations and recognising the specific info gaps between what you know and what another individual believes to be true.
-Psychoanalysis - Measures the capacity to fully break down an opponent's psychological architecture to uncover subconscious drivers through retrospective analysis. Examples include identifying repressed traumas & insecurities that dictate an opponent's behaviour and tracing their decisions back to a basic psychological root.
-Profiling - Measures the capacity to generalise a psychological baseline from limited data or historical evidence. Examples include constructing an accurate model of an opponent's habits and moral boundaries based purely on the remnants of their past actions or an environmental footprint.
-Reading - Measures the capacity to decode immediate physiological and behavioural cues to determine a target's current mental state using techniques like Cold Reading and Hot Reading.
+Psychology measures the capacity to process and apply methods to influence the mental frameworks of individuals. It presents effective use of the human element of an engagement.
+Theory of Mind - Tests the capacity to accurately model the mental states of others. Examples include empathising with an individual's point of view to anticipate their exact rationalisations and recognising the specific info gaps between what you know and what another individual believes to be true.
+Psychoanalysis - Checks the capacity to fully break down an opponent's psychological architecture to uncover subconscious drivers through retrospective analysis. Examples include identifying repressed traumas & insecurities that dictate an opponent's behaviour and tracing their decisions back to a basic psychological root.
+Profiling - Evaluates the capacity to generalise a psychological baseline from limited data or historical evidence. Examples include constructing an accurate model of an opponent's habits and moral boundaries based purely on the remnants of their past actions or an environmental footprint.
+Reading - Verifies the capacity to decode immediate physiological and behavioural cues to determine a target's current mental state using techniques like Cold Reading and Hot Reading.
 Conditioning - Measures the capacity to alter a target's responses or habits over time through controlled stimuli. Examples include employing operant conditioning to implant a subconscious psychological trigger, or establishing an artificial pattern to train an opponent to instinctively react in a desired manner.
 
 _________________________________________________________________________
@@ -379,47 +379,47 @@ _________________________________________________________________________
 (1.1x Multiplier)
 Influence Skills
 Influence Skills measure the capacity to command social resources. As a category, it dictates an individual's ability to project their strategic will outward and synchronise collective action to achieve objectives.
-Leadership - Measures the capacity to assert authority and direct the actions of a group. Examples include sustaining collective morale and discipline during difficult scenarios and enforcing coordination across diverse subordinate elements to ensure operation.
-Allocation - Measures the capacity to distribute resources to maximise efficiency. Examples include assigning subordinates to specific roles that align well with their aptitudes and redistributing assets to cover for sudden vulnerabilities.
-Networking - Measures the capacity to build, maintain, and weaponise a web of interpersonal connections. An example includes leveraging factions under a single connected cause.
-Narrativisation - Measures the capacity to construct and propagate storylines and use them to shift perception on a grand scale. Examples include framing a defeat as a necessary heroic sacrifice to gather public support and synthesising a motive to bind individuals together to a singular cause.
-Accumulation - Measures the capacity to build and project leverage over time. Examples include making oneself a pillar within a foreign hierarchy or shifting the norms of an environment so they inherently favour one's own objectives.
+Leadership - Scales the capacity to assert authority and direct the actions of a group. Examples include sustaining collective morale and discipline during difficult scenarios and enforcing coordination across diverse subordinate elements to ensure operation.
+Allocation - Reflects the capacity to distribute resources to maximise efficiency. Examples include assigning subordinates to specific roles that align well with their aptitudes and redistributing assets to cover for sudden vulnerabilities.
+Networking - Means the capacity to build, maintain, and weaponise a web of interpersonal connections. An example includes leveraging factions under a single connected cause.
+Narrativisation - Verifies the capacity to construct and propagate storylines and use them to shift perception on a grand scale. Examples include framing a defeat as a necessary heroic sacrifice to gather public support and synthesising a motive to bind individuals together to a singular cause.
+Accumulation - Tests the capacity to build and project leverage over time. Examples include making oneself a pillar within a foreign hierarchy or shifting the norms of an environment so they inherently favour one's own objectives.
 ____________________________________________________________________
 
 (1.3x Multiplier)
 Subversion
-Subversion measures the capacity to undermine an opponent's operational systems. It dictates how effectively an individual can dismantle and influence an adversary's framework using either direct or indirect approaches.
-Proxies - Measures the capacity to utilise intermediaries to execute operations on one's behalf. Examples include launching an attack through an expendable third party to mask origins or operating through a puppet agent to outscheme an adversary without exposing oneself.
-Info Control - Measures the capacity to regulate the flow of intelligence within an environment. Examples include selectively leaking partial truths to bait a specific response or severing an opponent’s contacts to force them into making controlled decisions.
-Setting Traps - Measures the capacity to engineer hazards that trigger based on an opponent's anticipated actions. An example includes leaving a valuable resource vulnerable to lure an adversary into a danger zone.
-Breaching - Measures the capacity to compromise established defences of any kind. An example includes using a blind spot in an opponent's sensory perimeter to set a trap.
+Subversion measures the capacity to undermine an opponent's operational systems. This covers both direct and indirect ways an individual can dismantle and influence an adversary's framework.
+Proxies - Reflects the capacity to utilise intermediaries to execute operations on one's behalf. Examples include launching an attack through an expendable third party to mask origins or operating through a puppet agent to outscheme an adversary without exposing oneself.
+Info Control - Means the capacity to regulate the flow of intelligence within an environment. Examples include selectively leaking partial truths to bait a specific response or severing an opponent’s contacts to force them into making controlled decisions.
+Setting Traps - Tests the capacity to engineer hazards that trigger based on an opponent's anticipated actions. An example includes leaving a valuable resource vulnerable to lure an adversary into a danger zone.
+Breaching - Views the capacity to compromise established defences of any kind. An example includes using a blind spot in an opponent's sensory perimeter to set a trap.
 _________________________________________________________________________
 
 (1.4x Multiplier)
 Tactics
-Tactics are the implementation of a single set of coordinated and closely linked actions directed toward an immediate goal. It dictates how effectively an individual can execute shorter schemes and operational components.
-Potency - Measures the capacity to maximise the direct impact and efficacy of tactics. Examples include executing a manoeuvre with such precision that it instantly overwhelms a target's defences, or implementing a targeted action that secures an objective regardless of external variables.
-Synergy - Measures the capacity to implement a specific tactic so that it interlocks with other distinct tactics within a broader structure, be it plan or strategy. Examples include executing a manoeuvre that naturally establishes the conditions for a secondary trap, or designing an action whose resolution inherently bridges the gap to the next sequence of tactics.
+Tactics are the implementation of a single set of coordinated and closely linked actions directed toward an immediate goal. It focuses on executing shorter schemes and operational components.
+Potency - Focuses on the capacity to maximise the direct impact and efficacy of tactics. Examples include executing a manoeuvre with such precision that it instantly overwhelms a target's defences, or implementing a targeted action that secures an objective regardless of external variables.
+Synergy - Means the capacity to implement a specific tactic so that it interlocks with other distinct tactics within a broader structure, be it plan or strategy. Examples include executing a manoeuvre that naturally establishes the conditions for a secondary trap, or designing an action whose resolution inherently bridges the gap to the next sequence of tactics.
 Management - Measures the capacity to control the operational flow of a manoeuvre while it is being actively executed. An example includes adjusting the active variables of a sequence to maintain constant pressure on a target. _________________________________________________________________________
 
 (1.3x Multiplier)
 Field Skills
-Field Skills function as a collection of foundational qualities that support operations. It dictates how effectively an individual manages the internal mechanics, pace, and structural transitions required to hold a complex scheme together.
-Info Gathering - Measures the capacity to acquire and assimilate necessary intelligence from a given environment or target. An example includes tracking a relevant agent, then using cold reading to extract information.
-Pacecraft - Measures the capacity to control the rhythm of operational engagements to dictate how events unfold. An example includes accelerating a sequence of actions to cause cognitive load in an adversary.
-Transitioning - Measures the capacity to shift between separate phases, tactics, or full schemes without broader goal alterations or losing momentum.
-Multitasking - Measures the capacity to simultaneously manage and execute multiple operational sequences. An example includes managing several schemes through linked tactics that have relevance to multiple objectives.
-Formulation - Measures the context relevant speed to synthesise info and resources into active implementations. Examples include implementing a layered trap using only immediate variables stumbled upon in minutes.
+Field Skills function as a collection of foundational qualities that support operations. It showcases how effectively an individual manages the internal mechanics, pace, and structural transitions required to hold a complex scheme together.
+Info Gathering - Checks the capacity to acquire and assimilate necessary intelligence from a given environment or target. An example includes tracking a relevant agent, then using cold reading to extract information.
+Pacecraft - Focuses on the capacity to control the rhythm of operational engagements to dictate how events unfold. An example includes accelerating a sequence of actions to cause cognitive load in an adversary.
+Transitioning - Means the capacity to shift between separate phases, tactics, or full schemes without broader goal alterations or losing momentum.
+Multitasking - Verifies the capacity to simultaneously manage and execute multiple operational sequences. An example includes managing several schemes through linked tactics that have relevance to multiple objectives.
+Formulation - Checks the context relevant speed to synthesise info and resources into active implementations. Examples include implementing a layered trap using only immediate variables stumbled upon in minutes.
 _________________________________________________________________________
 
 (1.3x Multiplier)
 Counteraction
-Counteraction measures the capacity to implement reactionary actions against adversary scheming that aims to serve as adaptation or counterattack. It dictates how effectively an individual can navigate, endure, and exploit novel variables with no room for adjustment.
-Trap Evasion - Measures the capacity to identify and bypass enemy hazards or adversarial setups. Trap Evasion is scaled based on factors like the difficulty of seeing through the trap, difficulty of bypassing the trap and the sheer cost of resources to avoid the trap by how the character performed.
-Improvising - Measures the capacity to synthesise immediate solutions without prior preparation, under constraints and when established frameworks collapse. An example includes generating a coherent countertactic on the spot.
-Shielding - Measures the capacity to actively deploy reactive offensive measures to insulate variables from interference. An example includes deploying a secondary deceptive framework to protect an intelligence stream from being compromised.
-Responsiveness - Measures the capacity to react to sudden shifts in active variables with optimal timing and precision. An example includes instantly calibrating a position to scheme the moment an adversarial mechanism activates.
-Capitalisation - Measures the capacity to exploit the openings or momentum generated by an external action and convert it into an advantage. An example includes utilising an opponent's lack of coverage to compromise their defence.
+Counteraction measures the capacity to implement reactionary actions against adversary scheming that aims to serve as adaptation or counterattack. It presents the handling of novel variables with no room for adjustment.
+Trap Evasion - Evaluates the capacity to identify and bypass enemy hazards or adversarial setups. Trap Evasion is scaled based on factors like the difficulty of seeing through the trap, difficulty of bypassing the trap and the sheer cost of resources to avoid the trap by how the character performed.
+Improvising - Tests the capacity to synthesise immediate solutions without prior preparation, under constraints and when established frameworks collapse. An example includes generating a coherent countertactic on the spot.
+Shielding - Reflects the capacity to actively deploy reactive offensive measures to insulate variables from interference. An example includes deploying a secondary deceptive framework to protect an intelligence stream from being compromised.
+Responsiveness - Verifies the capacity to react to sudden shifts in active variables with optimal timing and precision. An example includes instantly calibrating a position to scheme the moment an adversarial mechanism activates.
+Capitalisation - Checks the capacity to exploit the openings or momentum generated by an external action and convert it into an advantage. An example includes utilising an opponent's lack of coverage to compromise their defence.
 
 _________________________________________________________________________
 
@@ -427,70 +427,70 @@ _________________________________________________________________________
 Strategy
 Strategy measures the implementation of multiple coordinated sets of actions unified under a coherent set of logic to achieve an objective. Strategy is the active deployment that links disparate tactics to a desired outcome.
 The borders of a single strategy are defined by two parameters: primary objective consistency and logical coherence (the central mechanism and assumptions connecting the actions to the outcome remain intact). Adjusting specific methods represents a shift in tactics within the same strategy, however, if the core approach used to pursue the goal fundamentally changes, the original strategy ends.
-Logistics - Measures the capacity to orchestrate and synchronise multiple tactical sets as efficiently as possible to the objective. An example includes managing the flow of a deployment to ensure distinct manoeuvres execute in sequence.
-Building -  Measures the capacity to construct operational advantages and consolidate control over the lifespan of a deployment. Examples include incrementally accumulating leverage across tactical phases or establishing networks that restrict an adversary's options in the long term.
+Logistics - Handles the capacity to orchestrate and synchronise multiple tactical sets as efficiently as possible to the objective. An example includes managing the flow of a deployment to ensure distinct manoeuvres execute in sequence.
+Building -  Evaluates the capacity to construct operational advantages and consolidate control over the lifespan of a deployment. Examples include incrementally accumulating leverage across tactical phases or establishing networks that restrict an adversary's options in the long term.
 Fortitude - Measures the capacity to maximise the success rate and reliability of a strategic framework when the context permits it. Examples include crafting a sequence of actions with such high internal validity that its resolution is virtually guaranteed or minimising a scheme's reliance on unpredictable factors to ensure consistent outcomes.
-Flexibility - Measures the capacity to construct components that permit adaptation to agents without breaking, alongside the active ability to alter executions while preserving the coherence of the scheme. An example includes successfully adjusting the sequence of actions in response to a shifting environment without abandoning the primary objective.
-Forecasting - Measures the capacity to utilise the active execution of a strategy to project and control future variables. Examples include implementing initial tactical phases that inherently map out a system's subsequent responses or using the structure of the strategy to force future conditions that make a system easier to predict.
-Balancing - Measures the capacity to contextually adjust the structural complexity and efficiency of a strategy based on situational demands. Examples include stripping a scheme down to its most efficient components to eliminate unnecessary risk or deliberately elevating a strategy's complexity factors to control layered systems.
+Flexibility - Checks the capacity to construct components that permit adaptation to agents without breaking, alongside the active ability to alter executions while preserving the coherence of the scheme. An example includes successfully adjusting the sequence of actions in response to a shifting environment without abandoning the primary objective.
+Forecasting - Assesses the capacity to utilise the active execution of a strategy to project and control future variables. Examples include implementing initial tactical phases that inherently map out a system's subsequent responses or using the structure of the strategy to force future conditions that make a system easier to predict.
+Balancing - Focuses on the capacity to contextually adjust the structural complexity and efficiency of a strategy based on situational demands. Examples include stripping a scheme down to its most efficient components to eliminate unnecessary risk or deliberately elevating a strategy's complexity factors to control layered systems.
 _________________________________________________________________________
 
 (1.5x Multiplier)
 Planning
-Planning represents the conceptual formation of a scheme and its structural preparation prior to its active execution. It dictates how effectively an individual can organise and formulate a comprehensive operation to bridge the gap between a current baseline and a designated objective.
-Aim - Measures the capacity to conceptualise and target objectives by anchoring them within a feasible preparatory process. An example includes successfully calculating the exact conditions required to make a seemingly unreachable goal. A goal having an unfeasible process represents a demerit in Planning Aim, such as actioned goals that can be considered far fetched from the start.
+Planning represents the conceptual formation of a scheme and its structural preparation prior to its active execution. It covers the organisation and formulation of a comprehensive operation to bridge the gap between a current baseline and a designated objective.
+Aim - Tests the capacity to conceptualise and target objectives by anchoring them within a feasible preparatory process. An example includes successfully calculating the exact conditions required to make a seemingly unreachable goal. A goal having an unfeasible process represents a demerit in Planning Aim, such as actioned goals that can be considered far fetched from the start.
 Structure - Measures the capacity to design and execute a coherent and applicable preparation process to the selected goal, driven by efficient internal mechanisms. Examples include constructing a plan where every component seamlessly triggers the next without resource waste or ensuring that a model will translate flawlessly into practical execution.
-Intricacies - Measures the capacity to weave mechanisms into a plan in strict proportion to the objective's demands. Describes the complexity factor, with variable entries and layering per entry. Examples include managing a massive volume of tactics and strategies within a single plan or establishing multiple layers for each individual variable to secure a complex goal.
-Coverage - Measures the capacity to account for and mitigate external variables that possess the potential to perturb the preparation process. Examples include integrating specific countermeasures into the preparation to protect the scheme from risks or mapping out all potential disruptions to ensure control over volatile elements.
-Acclimation - Measures the capacity to leave room for adaptation factors directly into a plan's foundation to facilitate fluctuations in execution. Examples include designing a plan with components that can be altered prior to execution or building sufficient leeway into the framework so it remains stable even if parts of the initial structure falters.
+Intricacies - Oversees the capacity to weave mechanisms into a plan in strict proportion to the objective's demands. Describes the complexity factor, with variable entries and layering per entry. Examples include managing a massive volume of tactics and strategies within a single plan or establishing multiple layers for each individual variable to secure a complex goal.
+Coverage - Evaluates the capacity to account for and mitigate external variables that possess the potential to disrupt the preparation process. Examples include integrating specific countermeasures into the preparation to protect the scheme from risks or mapping out all potential disruptions to ensure control over volatile elements.
+Acclimation - Verifies the capacity to leave room for adaptation factors directly into a plan's foundation to facilitate fluctuations in execution. Examples include designing a plan with components that can be altered prior to execution or building sufficient leeway into the framework so it remains stable even if parts of the initial structure falters.
 Versatility - Measures the capacity to craft diverse types of processes across different contexts or environments. A character with high versatility is able to calibrate any approaches of preparation to fit various goals and positions, depending on the context.
 _________________________________________________________________________
 
 (1.3x Multiplier)
 Architecture
 Architecture measures the capacity of one’s scheming to operate within constructs or structures and efficiently exploit systems. It dictates how effectively an individual can integrate resources, exploit rules and design frameworks using the environment to support their objectives.
-Fluency - Measures the capacity to comprehend and internalise the rules, logic, and limitations of established complex systems. Examples include mapping the hierarchical power dynamics of an organisation without exposure or identifying loopholes within an economically tied system that allows one to capitalise.
-Operational Fit - Measures the capacity to align a scheme or active operation into the parameters and constraints of a preexisting system. An example includes calibrating a string of deception to perturb an adversary’s created system in a way that allows the acting agent to take over.
-Scalability - Measures the capacity to expand or contract a systemic framework dynamically without compromising its foundational structural integrity. It consists of exploiting systemic connections to other fields that allow certain forms of leverage performed at certain scales of influence to impact other spaces that have no direct access. Examples include doing a series of actions on a local scale that trigger a domino effect which affect outcomes on a macro scale, or implementing a tactic in an elevated position that is so precise that it can affect a tiny outcome on a localised scale it would normally have no direct access to.
-Optimisation - Measures the capacity to continuously refine a system's constructs to maximise operational output while minimising steps taken and friction. Examples include restructuring a communication network to eliminate redundancies or altering a procedural chain of schemes to accelerate outcomes while reducing the number of implementations.
-Resourcefulness - Measures the capacity to construct and sustain functional systems using severely limited assets. An example includes establishing an operational field that impacts the system it operates into using only mundane variables.
+Fluency - Tests the capacity to comprehend and internalise the rules, logic, and limitations of established complex systems. Examples include mapping the hierarchical power dynamics of an organisation without exposure or identifying loopholes within an economically tied system that allows one to capitalise.
+Operational Fit - Means the capacity to align a scheme or active operation into the parameters and constraints of a preexisting system. An example includes calibrating a string of deception to distort an adversary’s created system in a way that allows the acting agent to take over.
+Scalability - Focuses on the capacity to expand or contract a systemic framework dynamically without compromising its foundation. It consists of exploiting systemic connections to other fields that allow certain forms of leverage performed at certain scales of influence to impact other spaces that have no direct access. Examples include doing a series of actions on a local scale that trigger a domino effect which affect outcomes on a macro scale, or implementing a tactic in an elevated position that is so precise that it can affect a tiny outcome on a localised scale it would normally have no direct access to.
+Optimisation - Deals with the capacity to continuously refine a system's constructs to maximise operational output while minimising steps taken and friction. Examples include restructuring a communication network to eliminate redundancies or altering a procedural chain of schemes to accelerate outcomes while reducing the number of implementations.
+Resourcefulness - Tests the capacity to construct and sustain functional systems using severely limited assets. An example includes establishing an operational field that impacts the system it operates into using only mundane variables.
 
 _________________________________________________________________________
 
 (1.2x Multiplier)
 Prevention
-Prevention represents the implementation of defensive and preemptive measures designed to protect assets and structural integrity from external threats. It dictates how effectively an individual can secure their baseline against targeted disruptions and the volatility of the environment.
-Contingencies - Measures the capacity to establish secondary operational protocols that activate upon the compromise of primary systems. An example includes preparing an automatic win condition in the case of the most beneficial outcome being disrupted.
-Foundation - Measures the capacity to establish a resilient operational position that allows an individual to scheme without exposing themselves to inherent risk from the start. An example includes getting rid of all possible dangers prior to an operation that could allow them to become hazardous.
-Filtering - Measures the capacity to monitor and regulate information strings and agents to prevent deception, sabotage or noise from penetrating the operational core. Examples include implementing means to verify information sources and preventing information leaks from controlled proxies through various means.
-Positioning - Measures the capacity to secure contextual placement that inherently minimises exposure to hazards and systemic risks. Examples include organising conflicting assets in a dispersed formation to prevent errors from tainting the entire operation or remaining strictly outside the operational reach of hostile variables while maintaining info superiority.
-Safeguarding - Measures the capacity to directly protect proxies, information or resources from external compromise. An example includes utilising decoys to draw hostile attention away from main vulnerabilities.
+Prevention represents the implementation of defensive and preemptive measures designed to protect assets and structural integrity from external threats. Its focus is securing a baseline against targeted disruptions and the volatility of the environment.
+Contingencies - Evaluates the capacity to establish secondary operational protocols that activate upon the compromise of primary systems. An example includes preparing an automatic win condition in the case of the most beneficial outcome being disrupted.
+Foundation - Handles the capacity to establish a resilient operational position that allows an individual to scheme without exposing themselves to inherent risk from the start. An example includes getting rid of all possible dangers prior to an operation that could allow them to become hazardous.
+Filtering - Measures the capacity to monitor and regulate information strings and agents to prevent deception, sabotage or noise from penetrating the operation. Examples include implementing means to verify information sources and preventing information leaks from controlled proxies through various means.
+Positioning - Oversees the capacity to secure contextual placement that inherently minimises exposure to hazards and systemic risks. Examples include organising conflicting assets in a dispersed formation to prevent errors from tainting the entire operation or remaining strictly outside the operational reach of hostile variables while maintaining info superiority.
+Safeguarding - Tests the capacity to directly protect proxies, information or resources from external compromise. An example includes utilising decoys to draw hostile attention away from main vulnerabilities.
 _________________________________________________________________________
 
 (1.3x Multiplier)
 Adaptability
-Adaptability measures the individual capacity to recalibrate cognition and behavioural responses when confronted with novel or volatile variables. It dictates how efficiently an individual can shift their internal processes and external methods to maintain efficacy, independent of any prior operational preparation.
-Input - Measures the capacity to assimilate novel or contradictory information and recontextualise it cognitively without any form of dissonance. Examples include instantly discarding an assumption the moment new intelligence renders it obsolete or integrating rapidly switching factors into a functional mental model that the individual can calculate on.
-Output - Measures the capacity to recalibrate scheming, interpersonal contact or responses to align with an entirely newly established baseline. An example includes executing an altered sequence of actions on the fly to navigate an unforeseen barrier.
+Adaptability measures the individual capacity to recalibrate cognition and behavioural responses when confronted with novel or volatile variables. It handles how efficiently an individual can shift their internal processes and external methods to maintain efficacy, independent of any prior operational preparation.
+Input - Checks the capacity to assimilate novel or contradictory information and recontextualise it cognitively without any form of dissonance. Examples include instantly discarding an assumption the moment new intelligence renders it obsolete or integrating rapidly switching factors into a functional mental model that the individual can calculate on.
+Output - Evaluates the capacity to recalibrate scheming, interpersonal contact or responses to align with an entirely newly established baseline. An example includes executing an altered sequence of actions on the fly to navigate an unforeseen barrier.
 _________________________________________________________________________
 
 (1.5x Multiplier)
 Judgement
-Judgement represents the cognitive capacity to accurately evaluate variables, regulate mentalisation and select the optimal course of action. It dictates how effectively an individual navigates environments through internal deliberation, context reading and decision making.
-Decisions - Measures the capacity to make evaluations based on context and select the most optimal course of action to achieve a desired outcome.
-Awareness - Measures the capacity to maintain constant contextual vigilance and keep cognitive defences active across all possible circumstances.
+Judgement represents the cognitive capacity to accurately evaluate variables, regulate mentalisation and select the optimal course of action. Individually navigating environments through internal deliberation, context reading and decision making is optimal.
+Decisions - Focuses on the capacity to make evaluations based on context and select the most optimal course of action to achieve a desired outcome.
+Awareness - Verifies the capacity to maintain constant contextual vigilance and keep cognitive defences active across all possible circumstances.
 Intuition - Measures the capacity to synthesise information into immediate conclusions without deliberate conscious reasoning.
-Metacognition - Measures the capacity to monitor, evaluate, and regulate one's own cognitive processes. An example includes identifying and correcting a logical error before it influences an active decision.
-Modality - Measures the capacity to apply the specific methodical approach that best aligns with the immediate contextual demands. Examples include shifting from a rigid approach to a lateral thinking driven method when confronting chaotic variables.
+Metacognition - Tests the capacity to monitor, evaluate, and regulate one's own cognitive processes. An example includes identifying and correcting a logical error before it influences an active decision.
+Modality - Means the capacity to apply the specific methodical approach that best aligns with the immediate contextual demands. Examples include shifting from a rigid approach to a lateral thinking driven method when confronting chaotic variables.
 _________________________________________________________________________
 
 (1.1x Multiplier)
 Resistances
-Resistances represent the internal psychological and cognitive barriers that protect an individual's mental framework from psychological warfare. It dictates how effectively an individual can withstand manipulation, obscure their internal state, and maintain coherence under pressure or behavioural profiling.
-Mentality - Measures the capacity to leverage inherent behavioural traits and psychological dispositions to facilitate outsmarting prowess. An example includes utilising neuroticism to maintain extra vigilance in the position of a spy.
-Autonomy - Measures the capacity to maintain control and reject direct or indirect attempts at psychological manipulation. Examples include identifying and nullifying an emotional inducement designed to force a specific decision or recognising when internal desires or biases are being weaponised by an external source.
-Clarity - Measures the capacity to preserve mental coherence and grounding when subjected to cognitive dissonance or overwhelming psychological stress. An example includes advancing inferences despite being fed contradictory intelligence.
-Inscrutability - Measures the capacity to obscure thoughts, behavioural cues and emotional states from psychological profiling. Examples include projecting a controlled external emotional state to ruin an opponent's attempt to read microexpressions or deliberately feeding inconsistent behavioural info to tamper with an adversary's Theory of Mind models.
+Resistances represent the internal psychological and cognitive barriers that protect an individual's mental framework from psychological warfare. It showcases how effectively an individual can withstand manipulation, obscure their internal state, and maintain coherence under pressure or behavioural profiling.
+Mentality - Verifies the capacity to leverage inherent behavioural traits and psychological dispositions to facilitate outsmarting prowess. An example includes utilising neuroticism to maintain extra vigilance in the position of a spy.
+Autonomy - Measures the capacity to maintain control and reject direct or indirect attempts at psychological manipulation. Examples include identifying and nullifying an emotional inducement designed to force a specific decision or recognising when internal desires or biases are being exploited by an external source.
+Clarity - Tests the capacity to preserve mental coherence and grounding when subjected to cognitive dissonance or overwhelming psychological stress. An example includes advancing inferences despite being fed contradictory intelligence.
+Inscrutability - Checks the capacity to obscure thoughts, behavioural cues and emotional states from psychological profiling. Examples include projecting a controlled external emotional state to ruin an opponent's attempt to read microexpressions or deliberately feeding inconsistent behavioural info to tamper with an adversary's Theory of Mind models.
 _________________________________________________________________________
 
 Ancillary Quantifiers:
@@ -498,15 +498,15 @@ Ancillary Quantifiers:
 Framework
 Framework evaluates the qualitative weight of a specific argument in a specific category. Because Outsmarting spans highly distinct domains, this framework does not apply all pillars equally to every action. Instead, the analyst must assess the relevancy of each pillar based on the category being scaled.
 All framework arguments are judged according to respective results on a relative scale. Arguing a character had very high opposition when they were crushed doesn’t inherently mean they can handle high opposition, since they were outclassed.
-Opposition - Measures the cognitive, psychological, or systemic resistance of the target. A feat’s value argumentatively scales higher if executed against an adversary with high perceptual or strategic capabilities.
+Opposition - Evaluates the cognitive, psychological, or systemic resistance of the target. A feat’s value argumentatively scales higher if executed against an adversary with high perceptual or strategic capabilities.
 (Primary anchor for: Deception, Subversion, Manipulation, Resistances).
-Complexity - Measures the interdependency and sheer load of the feat. Evaluated by various branches of complexity. Structural Complexity oversees the number of active variables, layers per variable, and the operational precision required to keep the scheme from collapsing. Multi-Agent Complexity is an enhancer coming from the difficulty of synchronising or outmanoeuvring multiple independent and intelligent actors whose autonomous decisions continuously alter the system. Meta-System Complexity is a goal dependent enhancer derived from the technical self imposed requirements to achieve the winning condition.
+Complexity - Handles the interdependency and sheer load of the feat. Evaluated by various branches of complexity. Structural Complexity oversees the number of active variables, layers per variable, and the operational precision required to keep the scheme from collapsing. Multi-Agent Complexity is an enhancer coming from the difficulty of synchronising or outmanoeuvring multiple independent and intelligent actors whose autonomous decisions continuously alter the system. Meta-System Complexity is a goal dependent enhancer derived from the technical self imposed requirements to achieve the winning condition.
 (Primary anchor for: Planning, Architecture, Foresight).
-Friction - Measures the environmental pressure actively working against the character. This includes time constraints, physical degradation, sensory deprivation, or chaotic noise tampering with reasoning.
+Friction - Tests the environmental pressure actively working against the character. This includes time constraints, physical degradation, sensory deprivation, or chaotic noise tampering with reasoning.
 (Primary anchor for: Adaptability, Counteraction, Field Skills).
-Constraints - Measures the systemic limitations the character operated under. A feat performed with severe material deficits, restricted information, or self-imposed rules scales higher.
+Constraints - Focuses on the systemic limitations the character operated under. A feat performed with severe material deficits, restricted information, or self-imposed rules scales higher.
 (Primary anchor for: Architecture, Unpredictability).
-Efficiency - Measures the ratio of energy or number of actions spent versus the result, according to Occam's Razor. Optimal efficiency utilises the exact minimum variables required to bypass the opposition. Unnecessary complexity or bloat represents a demerit in efficiency.
+Efficiency - Means the ratio of energy or number of actions spent versus the result, according to Occam's Razor. Optimal efficiency utilises the exact minimum variables required to bypass the opposition. Unnecessary complexity or bloat represents a demerit in efficiency.
 (Primary anchor for: Strategy, Insight).
 Effectiveness - Measures the contextual payload of the result. A scheme that fundamentally destroys an adversary scales higher than a temporary victory.
 (Primary anchor for: Determinant Outcomes and Matchup Value).
@@ -555,7 +555,7 @@ Reactive: Scenarios with zero preparation time, demanding adaptability.
 Proactive: Scenarios with vast timeframes, rewarding deep foresight, structuring and planning.
 
 Specialisation - (0.50 ) - Conclusion on the established axis that measures the absolute peak of a character's outsmarting ability when operating strictly within their favoured extremes on these spectrums.
-Versatility - (0.50 )  - Conclusion on the established axis that measures their capacity to maintain high performance across all spectrums without suffering a drop in efficacy.
+Versatility - (0.50 )  - Conclusion on the established axis that scales their capacity to maintain high performance across all spectrums without suffering a drop in efficacy.
 
 Modifier:
 For each axis relevant to the Scenario Setting, the character better aligned with the active extreme receives +0.50, +0.25 or +0.0, yielding a maximum modifier of +3.50. After that, determining the nature of the scenario adds another modifier in the form of Versatility or Specialisation.
@@ -626,9 +626,9 @@ This modifier is determined by the degree of domination across each of the 3 sep
 
 Variants:
 +0.00 (Neutral)
-+0.50 (Slight Counter)
-+1.00 (Counter)
-+1.50 (Hard Counter)
++1.50 (Slight Counter)
++3.00 (Counter)
++4.50 (Hard Counter)
 
 _________________________________________________________________________
 
@@ -967,7 +967,7 @@ Justification: As Outsmarting ascends into intersystemic or cosmological scales,
 
 A character of this tiering is evaluated by the pure framework with which they manage metaconceptual variables rather than processes. The Specialised Distribution replaces standard categories with cognitive composites necessary to measure intellect across higher order existence. That being said, outsmarting remains performative.
 
-A character part of Advanced Tiering is any character that is able to warp reality to pose it as an outsmarting advantage. A character in Advanced Tiering is transcendent into the meta-conceptual.
+A character part of Advanced Tiering is any character that is able to warp reality to pose it as an outsmarting advantage. A character in Advanced Tiering operates on a meta-conceptual level.
 
 16 Row Distribution - Specialised:
 Intelligence
