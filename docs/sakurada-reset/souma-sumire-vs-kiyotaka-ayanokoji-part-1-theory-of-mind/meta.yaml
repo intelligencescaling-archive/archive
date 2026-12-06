@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: souma-sumire-vs-kiyotaka-ayanokoji-part-1-theory-of-mind
+category: doc
+title: 'Souma Sumire vs Kiyotaka Ayanokoji, Part 1: Theory of Mind (Sakurada Reset vs Classroom of the Elite)'
+alt_titles:
+- Souma Sumire[sakurada reset] vs Ayanokoji kiyotaka [Classroom of the elite] on Theory of mind and AC/Metacognition part - 1
+authors:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series:
+- sakurada-reset
+- classroom-of-the-elite
+characters:
+- souma-sumire
+- kiyotaka-ayanokoji
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yclb0n/souma_sumiresakurada_reset_vs_ayanokoji_kiyotaka/
+  capture:
+    status: complete
+    date: '2026-12-06'
+    words: 750
+    files:
+    - format: png
+      name: image-1.png
+      media_id: 1pr45ky9wi5i1
+      px:
+      - 966
+      - 1755
+      bytes: 1216024
+      sha256: e573bf9bb31b3909be789358b1eb8b28682f4d2a0730467fc53e0f4641120e54
+    - format: png
+      name: image-2.png
+      media_id: ssobx1mhwi5i1
+      px:
+      - 1080
+      - 607
+      bytes: 608267
+      sha256: 280d81e4e4c61e6cb729023878985155a94d70beb436ade74d87d4e600905ea2
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

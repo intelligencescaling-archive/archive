@@ -1,0 +1,87 @@
+Mathematics in the games of Alice in Borderland
+
+Blackjack:
+
+The deck consists of 52 cards, divided into two groups: the low group (2 to 8) — favorable to the dealer. The high group (9 to ace) — favorable to the player, with 24 such cards in total.
+
+The dealer must draw cards until reaching at least 17 points. If the remaining deck has many high cards (the High group), the dealer's bust risk (losing) rises sharply.
+
+Using the coefficient formula: X = number of undealt cards / number of remaining high-group cards.
+
+This gives: 52/24 = 2.17.
+
+So what does this mean? If X > 2.17 — many high cards have been dealt, low cards remain in the deck. The dealer's bust chance drops, the deck favors the dealer → the bet should be lowered.
+
+If X < 2.17 — high cards are concentrated in the deck. The dealer's bust probability rises → the bet should be raised.
+
+In the second round, the dealer secretly discarded 3 high cards (jack, queen, king). Chishiya noticed this because 49 cards were played in the round, which reduces to 52-49 = 3.
+
+\---
+
+KING OF DIAMONDS.
+
+Nash equilibrium logic in the first 1-9 rounds:
+
+suppose all players choose 100; by the multiply-by-0.8 rule, 100×0.8 = 80. So the most profitable solution is to take 80, but what if 80 becomes everyone's choice in the next round? 80×0.8 = 64, and so on, tending toward zero. Thus, players would theoretically get stuck at 0.
+
+Since the game would reach a dead end, Chishiya deliberately chose 100 in round 5, skewing the average and establishing an unspoken cooperation.
+
+\---
+
+Combinatorics in round 11:
+
+With three players remaining, a new rule was introduced: if two or more players choose the same number, their choices are annulled (they lose points).
+
+Because of the collision risk, the choice narrowed to three categories: 0, 1, and Other (numbers from 2 to 100). For one player (A), there are 3² = 9 equally likely combinations of the two opponents' moves (B and C).
+
+\---
+
+We use the probability theory formula: P(event) = m/n.
+
+P is the probability of the event, m is the number of favorable outcomes, n is the total number of all possible outcomes.
+
+The answer is converted to decimal, e.g., 100% becomes 1.
+
+\---
+
+Choosing another number (say 2): Wins if the opponents chose the same numbers (0,0 or 1,1 — 2 combinations) or if at least one chose 2+ provided that 2 is less than their number (another 5 combinations with a negligible chance of collision).
+
+• Loses only on 0,1 and 1,0 (2 combinations).
+
+The hypothetical win rate of the number "2" is
+
+P(win rate with "2") = 7/9 ≈ 0.777
+
+• Trap: If all three decide that 2 is the best move and choose it, mutual destruction occurs. Then the real win rate drops to 2 out of 9 (≈ 22.2%).
+
+What if we take 1? Wins on 0,0, 2,2, 2,0, 0,2 (4 combinations).
+
+P("4") = 4/9 ≈ 0.044
+
+What if we choose 0? Wins only on 1,1 and 2,2 (2 combinations).
+
+P("0") = 2/9 ≈ 0.222.
+
+\---
+
+The sum of base chances (77.7% + 44.4% + 22.2%) exceeds 100%, but adjusted for the simultaneous collision of all three players (1/9 ≈ 11.1%), the real win rate of the number 2 under conditions of equal opponent intelligence balances out: 22.2% + 44.4% + 22.2% + 11.1% = 100%. All three concluded that 1 is the best move (44.4% > 22.2%), so they chose one and lost points.
+
+\---
+
+Calculation in round 12:
+
+Chishiya predicted both opponents' moves:
+
+King of Diamonds will choose 1 (he is not afraid of a collision because of his point reserve).
+
+Diamond will try to choose the "most random" number. By elimination (discarding 0–50, 90–100, round numbers, even numbers, prime numbers, numbers with smooth Japanese pronunciation 3, 5, 8, and pop-culture references like 64, 69, 72, 76), Chishiya narrowed her choice to 62 and 74, betting on 62.
+
+Knowing the two numbers (1 and 62), Chishiya set up an equation to find the number Y (the number to choose) for 3 players (hence 3Y) that would hit the target exactly:
+
+Y = (0.8×1 + 62 + Y)/3
+
+3Y = 0.8×(63 + Y)
+
+3Y = 0.54 + 0.8Y
+
+2.2 = 0.54 => Y ≈ 22.91. Chishiya chose 23. The average of the three numbers was (1 + 62 + 23)/3 ≈ 28.67. This gives 28.67×0.8 ≈ 22.93, rounded to 23.

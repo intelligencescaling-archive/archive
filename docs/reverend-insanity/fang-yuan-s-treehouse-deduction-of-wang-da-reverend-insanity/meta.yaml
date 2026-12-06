@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: fang-yuan-s-treehouse-deduction-of-wang-da-reverend-insanity
+category: doc
+title: Fang Yuan's Treehouse Deduction of Wang Da (Reverend Insanity)
+alt_titles:
+- Fang yuan Wang Da feat
+authors:
+- name: Valxn1e
+  reddit: Valxn1e
+  id: valxn1e
+  source: reddit-post
+series:
+- reverend-insanity
+characters:
+- fang-yuan
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ycww2b/fang_yuan_wang_da_feat/
+  capture:
+    status: complete
+    date: '2026-12-06'
+    words: 2708
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 18t1wppnfl5i1
+      bytes: 139038
+      sha256: 0c1e59361a0607c01fb834860a42ad9bb094763c82ac322e81ebd96dfa031f14
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

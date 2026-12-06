@@ -1,0 +1,64 @@
+DAX's document problems
+
+I first want to preface this by saying that DAX PMFT has done serious work with the content he made and added several good points, establishing important foundations like hwo it defines the limits of scheming, conditions, oppositions and the necessity of efficiency compared to complexity.
+However, the cons outweights the pros for me by a lot, hence why I made this post in the 1st place (though I would like to be corrected) :
+
+# 1- This document throws away margins/gaps in matchup between characters in an outsmarting battle.
+
+Winning a category gives you the same amont of points no matter if the gap between your opponent for this cat is close or not. Whether Akiyama high diffs or no diffs the opponent in strategy for example, he recieves the same amount of points.
+
+This is an issue because by that logic, Character A can win a matchup if he wins 15 categories by a hair while heavily losing the 14 other cats by a lot against Character B. Yes the weights are different, but most of them are between 1.0x and 1.5x so it doesn't change the issue much.
+
+The doc has the difficulty scale and the Framework to show gaps, but none of it is used in the score formula, so it doesn't fix the problem.
+
+# 2- The modifiers mentioned in the document (like countering) don't match how the doc describes them.
+
+When you add the 29 base weights together, you get 36.3 but countering (that flips the tiering according to the doc) is only worth 1.5 points so 4% of 36.3. Then the "Scenario proficiency" is only worth 4 points.
+
+I get that they are made for close matchups, but the doc says they are decisive and a hard counter can "flip the tiering"?
+
+# 3- How do you connect the score to the matchups difficulty ?
+
+We saw before that the score is a sum of points (36.3), but how exactly do you know when it should be a mid diff or high diff according to the sum of the points distributed?
+
+The doc never gives any link between the score and the difficulty, so the "Matchup Difficulty" part is basically separated from the maths.
+
+Do we need to do maths and arithmetics to reach this? This brings me to my 4th point
+
+# 4- Why are some categories valued higher than other cats in the 1st place ?
+
+Why is Thinking (1.6×) worth more than Strategy (1.5×)? Why are Deception and Reasoning tied at 1.4×? Why is Unpredictability at 1.0×?
+
+The doc says the scaler has to argue and defend everything, but the doc itself doesn't show any justifications.
+
+# 5- DAX's doc explains that all evidence should be treated as equal but this erases nuance for scaling in the 1st place.
+
+We have to treat evidence by how reliable it is and how important the context of that evidence is (for example, a liar, a biased person...). It also doesn't give rules for how you separate interpretation from speculation?
+
+It just says that interpretation is what "logically defines what actually occurred," but we have so many different interpretations for multiple works in the 1st place (like COTE or DN).
+
+# 6- At one point, it says that if there's a clear gap between the characters, you can skip the distribution and assume a winner.
+
+But the distribution of the doc is supposed to present that GAP in the 1st place, so here the gap is decided without any tool of the doc and just by feeling.
+
+If the gap can be decided like that, then why would the distribution be the thing that decides the outcome?
+
+# 7- Antifeats are not present in his scaling.
+
+The difficulty scale describes winning with "full scaling potential" and "best depictions.", whicherases the worst moments of characters and their antifeats, making the comparaison close to something IDEALISTIC, rather than accurate.
+
+Scenario Proficiency and Matchup can show some weaknesses, but they don't replace actually handling antifeats.
+
+# 8- A strictly diegetic analysis is impossible despite what the doc seems to claim.
+
+Every analysis brings in outside logic, to see a contradiction, you need formal logic which comes from OUTSIDE THE WORK. For example, for a manipulation to be clever, you need real-world psychology.
+
+Sometimes, the text will leave out a lot of details and readers will have to add details from their experience in the real world. DAX's doc forbids all of this (it allows some outside intervention but only for clear contradictions, which is not enough).
+
+When scaling characters, it is indispensable that you have to assume the real world's rules unless the work overrides them. The work can override reality, but reality fills whatever the work leaves as flaws.
+
+DAX's point also omits the author being unable to properly convey outsmarting feats within a work. It moves straight from "this happened in the story" to "the character's intelligence caused it," with nothing to ask about what actually caused the result. In other words, two characters with the same real reasoning get different scores depending on how generous each author was within DAX's scaling. But it shouldn't be working like this.
+
+You can accept everything the author wrote as true in the story and still give the character little points, because what produced the outcome was the world being helpful, not the character's reasoning. Flaws are often present within works and we should acknowledge their presence for scaling outsmarting.
+
+I do respect DAX for the efforts he made to this work, but from my perspective, this is a scaling too complex to use for a community, with some contradictions and a lack of justifications that need to be fixed to be used.

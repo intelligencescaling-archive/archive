@@ -1,0 +1,52 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: canon-william-afton-doc-five-nights-at-freddy-s
+category: doc
+title: Canon William Afton Doc (Five Nights at Freddy's)
+alt_titles:
+- Canon William Afton Analysis Doc
+authors:
+- name: ConfidentFee5609
+  reddit: ConfidentFee5609
+  id: confidentfee5609
+  source: submission
+series:
+- five-nights-at-freddy-s
+characters:
+- william-afton
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1lvBp-GaVGHXcqIlgnuESGpnLI6FRGmQ1FQjFf21IkiA
+    google_id: 1lvBp-GaVGHXcqIlgnuESGpnLI6FRGmQ1FQjFf21IkiA
+  capture:
+    status: complete
+    date: '2026-12-06'
+    pages: 22
+    words: 4853
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 218610
+      sha256: 7204e4a0408ae00ab6f5ffecc807e60ed5f16bc45def4b45de4475b51afccf6c
+    - format: docx
+      name: document.docx
+      bytes: 21599
+      sha256: 54663cca2e28504ed4bdfa25e2a595d9ad19560cd45b450b7bba516ac46a5e3f
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

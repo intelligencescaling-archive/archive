@@ -2020,6 +2020,10 @@
   name: RolloNotOver
 - id: rorokelly
   name: rorokelly
+- id: roytagliafero
+  name: roytagliafero
+  reddit:
+  - roytagliafero
 - id: russaltiansanes
   name: RussAltianSanes
   reddit:
@@ -2440,6 +2444,10 @@
   name: TTT948
   reddit:
   - TTT948
+- id: tubjacob
+  name: TUBJacob
+  reddit:
+  - TUBJacob
 - id: typicalanomaly101
   name: TypicalAnomaly101
   reddit:

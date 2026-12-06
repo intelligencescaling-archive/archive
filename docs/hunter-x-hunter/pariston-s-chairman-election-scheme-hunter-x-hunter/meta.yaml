@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: pariston-s-chairman-election-scheme-hunter-x-hunter
+category: doc
+title: Pariston's Chairman Election Scheme (Hunter x Hunter)
+alt_titles:
+- Pariston 's chairman election arc scheme/shenanigans explain
+authors:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series:
+- hunter-x-hunter
+characters:
+- pariston-hill
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ye2jcp/pariston_s_chairman_election_arc/
+  capture:
+    status: complete
+    date: '2026-12-06'
+    words: 3246
+    files:
+    - format: png
+      name: image-1.png
+      media_id: xfzaoex9ov5i1
+      bytes: 617454
+      sha256: 2a0a0b976ce5d2c7d2dfd98e0b719caf70c1bb84a302838b98aef7e44f841f92
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

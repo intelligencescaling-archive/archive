@@ -1,0 +1,55 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: theodore-s-manipulation-of-valt-wakiya-rantaro-and-daigo
+category: doc
+title: 'Theodore''s Manipulation of Valt, Wakiya, Rantaro and Daigo (Beyblade Burst: Search for Shu)'
+alt_titles:
+- Theodore's Manipulation of Valt, Wakiya, Rantaro, and Daigo (Search for Shu)
+authors:
+- name: Quiet_Apricot7175
+  reddit: Quiet_Apricot7175
+  id: quiet-apricot7175
+  source: reddit-post
+series:
+- beyblade-burst
+characters:
+- theodore-glass
+- shu-kurenai
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yde8ka/theodores_manipulation_of_valt_wakiya_rantaro_and/
+  capture:
+    status: complete
+    date: '2026-12-06'
+    words: 1736
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: a6reypbjrp5i1
+      px:
+      - 533
+      - 800
+      bytes: 44491
+      sha256: 7bc0f1fe8d06403675c77751cfd7cb047433e2743cf3974112bbb886038f3c35
+    - format: jpg
+      name: image-2.jpg
+      media_id: pxruftbjrp5i1
+      px:
+      - 736
+      - 735
+      bytes: 90088
+      sha256: bf91d43f4c1f48378eeadd82bd9a0bd3ddf2ee927271f02b85e2fe2e05631d09
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

@@ -5,6 +5,7 @@ category: doc
 title: What Actually Happened in Surpass the Leader (Usogui)
 alt_titles:
 - What actually happened in Surpassing The Leader?
+- What actually happened in Surpassing The Leader? Part 2.
 authors:
 - name: Fun-Fold9539
   reddit: Fun-Fold9539
@@ -20,7 +21,8 @@ tags:
 language: en
 completion: unknown
 parts:
-- source:
+- title: Part 1
+  source:
     type: reddit-post
     url: https://www.reddit.com/r/IntelligenceScaling/comments/1yazrts/what_actually_happened_in_surpassing_the_leader/
   capture:
@@ -34,7 +36,24 @@ parts:
       bytes: 1396310
       sha256: 47165cfcfbf152ada9f739f3b1b7322bcf5b60f6936ed353ee9db637ac3512f7
     text:
-      file: text.txt
+      file: text-1.txt
+      method: reddit-text
+- title: Part 2
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ycmdrm/what_actually_happened_in_surpassing_the_leader/
+  capture:
+    status: complete
+    date: '2026-12-06'
+    words: 5303
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 55t2tm3z7j5i1
+      bytes: 145738
+      sha256: b227d08259defe025eb2a7b7671fdaab25b2e47c3cbb38cc0fe6cf3a9479baf5
+    text:
+      file: text-2.txt
       method: reddit-text
 found_in: []
 added: '2026-12-03'

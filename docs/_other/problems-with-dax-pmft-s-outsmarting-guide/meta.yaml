@@ -1,0 +1,42 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: problems-with-dax-pmft-s-outsmarting-guide
+category: doc
+title: Problems with DAX PMFT's Outsmarting Guide
+alt_titles:
+- DAX's document problems
+authors:
+- name: Antique-Contract-315
+  reddit: Antique-Contract-315
+  id: antique-contract-315
+  source: reddit-post
+series: []
+characters: []
+tags:
+- debunk
+- guide
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ycnhnk/daxs_document_problems/
+  capture:
+    status: complete
+    date: '2026-12-06'
+    words: 976
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: a18ok1eqij5i1
+      bytes: 6546
+      sha256: d1b863c6cb56daf008d6ca6bde3813ed831fa36762f564fc7454e94bce2f3343
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

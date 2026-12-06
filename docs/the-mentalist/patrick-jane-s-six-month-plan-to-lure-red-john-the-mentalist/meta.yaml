@@ -1,0 +1,52 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: patrick-jane-s-six-month-plan-to-lure-red-john-the-mentalist
+category: doc
+title: Patrick Jane's Six-Month Plan to Lure Red John (The Mentalist)
+alt_titles:
+- Patrick Jane 6 month Plan Analysis
+- Finally done! 6-month plan full analysis
+authors:
+- name: TUBJacob
+  reddit: TUBJacob
+  id: tubjacob
+  source: reddit-post
+series:
+- the-mentalist
+characters:
+- patrick-jane
+- red-john
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-drive-file
+    url: https://drive.google.com/open?id=1R9D2dStaAqW5drFS56GGwqgsHuzzZlX9
+    google_id: 1R9D2dStaAqW5drFS56GGwqgsHuzzZlX9
+  capture:
+    status: complete
+    date: '2026-12-06'
+    words: 2438
+    files:
+    - format: docx
+      name: Patrick Jane 6-month Plan Analysis.docx
+      bytes: 14786
+      sha256: e1150a334d94582f2a497b2a4d8cc4663d0da9bd228c308f580a2fa6bbccb200
+    text:
+      file: text.txt
+      method: docx-extract
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ydg9cg/
+  note: 'Shared by u/TUBJacob in a post on 2026-12-05: Finally done! 6-month plan full analysis'
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: changgyu-kim-scd-doc-dr-frost
+category: doc
+title: Changgyu Kim SCD Doc (Dr. Frost)
+alt_titles:
+- Changgyu Kim SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- dr-frost
+characters:
+- changgyu-kim
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1C__QYj2X0MiAxfgY3PwOA4UVvpEZm0VBfZCVmp_LcDw
+    google_id: 1C__QYj2X0MiAxfgY3PwOA4UVvpEZm0VBfZCVmp_LcDw
+  capture:
+    status: complete
+    date: '2026-12-06'
+    pages: 8
+    words: 2110
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 358681
+      sha256: c677e23df9275a8fb35d6d964a3cc2530b17d3b0fafd5e77f3a74df9b94abb1e
+    - format: docx
+      name: document.docx
+      bytes: 556335
+      sha256: 875c63472698e05e02fe524faab80b1e97eb6549fd05c034848153c9701d6990
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yconm2/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-04: Changgyu Kim SCD Doc'
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

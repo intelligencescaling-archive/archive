@@ -1,0 +1,50 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: air-poker-rebunk-usogui
+category: doc
+title: Air Poker Rebunk (Usogui)
+alt_titles:
+- Case study of media illiteracy
+- Air poker rebunk
+authors:
+- name: roytagliafero
+  reddit: roytagliafero
+  id: roytagliafero
+  source: reddit-post
+series:
+- usogui
+characters:
+- baku-madarame
+- vincent-lalo
+tags:
+- rebunk
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-drive-file
+    url: https://drive.google.com/open?id=1mVhhOlkpUcVMh-8p01f-CNR3CsrIE7y8
+    google_id: 1mVhhOlkpUcVMh-8p01f-CNR3CsrIE7y8
+  capture:
+    status: complete
+    date: '2026-12-06'
+    pages: 48
+    words: 3349
+    files:
+    - format: pdf
+      name: Case study of media illiteracy.pdf
+      bytes: 49779460
+      sha256: e35c72ae3fe0de2260f082b70646017117121680f9d99581e9121c3e6181c83f
+    text:
+      file: text.txt
+      method: pdf-extract
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ycj293/
+  note: 'Shared by u/roytagliafero in a post on 2026-12-04: Air poker rebunk'
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

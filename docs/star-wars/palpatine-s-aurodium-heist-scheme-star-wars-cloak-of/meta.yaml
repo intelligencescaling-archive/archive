@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: palpatine-s-aurodium-heist-scheme-star-wars-cloak-of
+category: doc
+title: 'Palpatine''s Aurodium Heist Scheme (Star Wars: Cloak of Deception)'
+alt_titles:
+- Palpatine’s Aurodium Heist Scheme
+authors:
+- name: Ok_Cardiologist_5925
+  reddit: Ok_Cardiologist_5925
+  id: ok-cardiologist-5925
+  source: doc-text
+series:
+- star-wars
+characters:
+- emperor-palpatine
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1DncCJu9LiTXKvlXxRmE3HaIhVC_KQSG0WpNGREfRZjg
+    google_id: 1DncCJu9LiTXKvlXxRmE3HaIhVC_KQSG0WpNGREfRZjg
+  capture:
+    status: complete
+    date: '2026-12-06'
+    pages: 16
+    words: 8634
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 4055094
+      sha256: ce1f9c33cd43c33422a109df6b6ecd64baa38aabaf08e7dfcfa90e312f6a58b4
+    - format: docx
+      name: document.docx
+      bytes: 4293456
+      sha256: cc24ef4dcfbe5b254b37e5027f6a470453db55ce64e0a878ea1ac821287e5627
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ye7fm1/
+  note: 'Shared by u/Ok_Cardiologist_5925 in a post on 2026-12-06: Palpatine’s Aurodium Heist Scheme'
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

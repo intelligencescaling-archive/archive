@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: dalek-sec-scd-doc-doctor-who
+category: doc
+title: Dalek Sec SCD Doc (Doctor Who)
+alt_titles:
+- Dalek Sec SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- doctor-who
+characters:
+- dalek-sec
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1m_DINc3NLLa7mphhvx6RW5oUeVvFg39G3okZWAzAAEA
+    google_id: 1m_DINc3NLLa7mphhvx6RW5oUeVvFg39G3okZWAzAAEA
+  capture:
+    status: complete
+    date: '2026-12-06'
+    pages: 6
+    words: 1369
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 319759
+      sha256: c16652669323e9a14de143caf478c06bef2b7d1ac7510d251653fb197d66ddb5
+    - format: docx
+      name: document.docx
+      bytes: 629751
+      sha256: b19bbedad117d541a08fa849d70dcaf657e26868e11f8fb8ecbdb704fde7fb5c
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yegp13/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-06: Dalek Sec SCD Doc'
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

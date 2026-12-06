@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: seonga-yoon-scd-doc-dr-frost
+category: doc
+title: Seonga Yoon SCD Doc (Dr. Frost)
+alt_titles:
+- Seonga Yoon SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- dr-frost
+characters:
+- seonga-yoon
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1Gh3_R6lxpHH_JsG60vZG-Mg_x-bf8CSztvGXCssNs_o
+    google_id: 1Gh3_R6lxpHH_JsG60vZG-Mg_x-bf8CSztvGXCssNs_o
+  capture:
+    status: complete
+    date: '2026-12-06'
+    pages: 21
+    words: 6241
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 491259
+      sha256: 02db5a6c89b42ab7debee536fce3260fe832484c2be731fccff9539e85362cac
+    - format: docx
+      name: document.docx
+      bytes: 539613
+      sha256: 57e0c3f9aa1ad2f63818dcb247b641ed5109b490d0abe843127739b6983320cf
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ydjmf1/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-05: Seonga Yoon SCD Doc'
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

@@ -1,0 +1,50 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: artosh-scaling-no-game-no-life
+category: doc
+title: Artosh Scaling (No Game No Life)
+alt_titles:
+- The Strongest Old Deus—Scaling
+authors:
+- name: Checkmate
+  id: checkmate
+  source: doc-text
+series:
+- no-game-no-life
+characters:
+- artosh
+tags:
+- powerscaling
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1N1r2h8RAAgTMSJ8Zk2tjFwg3TPSvtvER7iY458a_mOg
+    google_id: 1N1r2h8RAAgTMSJ8Zk2tjFwg3TPSvtvER7iY458a_mOg
+  capture:
+    status: complete
+    date: '2026-12-06'
+    pages: 7
+    words: 745
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 5229743
+      sha256: c5e95ba90d03202eb29f69446c7bffb65bb82f50b4d85e42b2963cd95126ca85
+    - format: docx
+      name: document.docx
+      bytes: 4898091
+      sha256: 648eda719882d6fb4c4bf483840c893084db13fa3e3378e749584f6136fedd1d
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,36 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: mathematics-in-the-games-of-alice-in-borderland
+category: doc
+title: Mathematics in the Games of Alice in Borderland
+authors:
+- name: IllRegister5884
+  reddit: IllRegister5884
+  id: illregister5884
+  source: reddit-post
+series:
+- alice-in-borderland
+characters:
+- shuntaro-chishiya
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ydf36g/mathematics_in_the_games_of_alice_in_borderland/
+  capture:
+    status: complete
+    date: '2026-12-06'
+    words: 766
+    files: []
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

@@ -130,6 +130,9 @@
 - id: arsene-lupin-scp-foundation
   name: Arsene Lupin
   series: scp-foundation
+- id: artosh
+  name: Artosh
+  series: no-game-no-life
 - id: asai-kei
   name: Asai Kei
   series: sakurada-reset
@@ -259,6 +262,9 @@
   name: Cesare Borgia
   series: history
   real: true
+- id: changgyu-kim
+  name: Changgyu Kim
+  series: dr-frost
 - id: chara-dreemurr
   name: Chara Dreemurr
   series: undertale
@@ -331,6 +337,9 @@
 - id: dahlia-hawthorne
   name: Dahlia Hawthorne
   series: ace-attorney
+- id: dalek-sec
+  name: Dalek Sec
+  series: doctor-who
 - id: damon-gant
   name: Damon Gant
   series: ace-attorney
@@ -1645,6 +1654,9 @@
 - id: seong-suji
   name: Seong Suji
   series: pyramid-game
+- id: seonga-yoon
+  name: Seonga Yoon
+  series: dr-frost
 - id: shawn-spencer
   name: Shawn Spencer
   series: psych
