@@ -1,0 +1,55 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: akiyama-vs-baku
+category: doc
+title: Akiyama vs Baku
+alt_titles:
+- Akiyama vs Baku • u/IncidentIll7680
+authors:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: submission
+series:
+- liar-game
+- usogui
+characters:
+- akiyama-shinichi
+- baku-madarame
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1t3pdGRvlbJUQ9975KN1EVXeAefqEKW67DyL1A0kwQ7Y
+    google_id: 1t3pdGRvlbJUQ9975KN1EVXeAefqEKW67DyL1A0kwQ7Y
+  capture:
+    status: complete
+    date: '2026-12-07'
+    pages: 8
+    words: 3267
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 255511
+      sha256: e7b1ee55dcbc31704a87bdaca9326d6d2c1add49947bc6d47592f0d8c138cf2c
+    - format: docx
+      name: document.docx
+      bytes: 23383
+      sha256: f9a3488f838224629db3584d5241e06badb54deec8f804cea9fd447a44d3c444
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - authors
+  - characters
+  - tags
