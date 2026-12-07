@@ -3,8 +3,6 @@ schema_version: 1
 id: scd-vn-system-vietnamese-scaling-system-english
 category: doc
 title: SCD VN System (Vietnamese Scaling System, English)
-alt_titles:
-- 'Methodology Scaling guide progress # 1'
 authors: []
 shared_by:
 - name: Similar_Incident8433
@@ -42,7 +40,7 @@ links:
   note: 'Shared by u/Similar_Incident8433 in a post on 2026-11-29: Methodology Scaling guide progress # 1'
 added: '2026-12-06'
 review:
-  status: auto
+  status: reviewed
   check:
   - authors
   - characters
