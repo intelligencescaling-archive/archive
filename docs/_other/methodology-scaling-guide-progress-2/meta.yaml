@@ -1,0 +1,41 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: methodology-scaling-guide-progress-2
+category: doc
+title: Methodology Scaling Guide Progress 2
+alt_titles:
+- 'Methodology Scaling guide progress # 2'
+authors:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series: []
+characters: []
+tags:
+- guide
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/MethodologyScaling/comments/1ycgrzw/methodology_scaling_guide_progress_2/
+  capture:
+    status: complete
+    date: '2026-12-07'
+    words: 1561
+    files:
+    - format: png
+      name: image-1.png
+      media_id: h5z78qq5hh5i1
+      bytes: 332898
+      sha256: 979c441f4d7c74f9cee9cede20b1cf672a326bccab74997381e6f8a40048d780
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

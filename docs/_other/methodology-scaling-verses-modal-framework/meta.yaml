@@ -1,0 +1,50 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: methodology-scaling-verses-modal-framework
+category: doc
+title: 'Methodology Scaling: Verses (Modal Framework)'
+alt_titles:
+- Methodology Scaling (Modal Framework)
+- What type of verses i think should be valid
+authors:
+- name: TUBJacob
+  reddit: TUBJacob
+  id: tubjacob
+  source: reddit-post
+series: []
+characters: []
+tags:
+- guide
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-drive-file
+    url: https://drive.google.com/open?id=16grZytLpLrwfHdxY35NRQ788Lu7RWpFr
+    google_id: 16grZytLpLrwfHdxY35NRQ788Lu7RWpFr
+  capture:
+    status: complete
+    date: '2026-12-07'
+    words: 1459
+    files:
+    - format: docx
+      name: Methodology Scaling (Modal Framework).docx
+      bytes: 12129
+      sha256: fc5bf09c5cbfb61a623dcb89a070780cfc67e273d792e40d60942a4db7761b35
+    text:
+      file: text.txt
+      method: docx-extract
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1y9xw3p/
+  note: 'Shared by u/TUBJacob in a post on 2026-12-01: What type of verses i think should be valid'
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

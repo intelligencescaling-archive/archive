@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: why-liar-game-is-a-masterpiece-in-writing-a-genius
+category: doc
+title: Why Liar Game Is a Masterpiece in Writing a Genius
+alt_titles:
+- Why Liar Game is a masterpiece in its writing of a Genius.
+authors:
+- name: Enough-Champion-3805
+  reddit: Enough-Champion-3805
+  id: enough-champion-3805
+  source: reddit-post
+series:
+- liar-game
+characters: []
+tags:
+- writing
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/MethodologyScaling/comments/1xqamtx/why_liar_game_is_a_masterpiece_in_its_writing_of/
+  capture:
+    status: complete
+    date: '2026-12-07'
+    words: 1301
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: xfs98wdix70i1
+      bytes: 112309
+      sha256: 1eb5ea05d08dd40be66e7c40d93c97dcb43824e6ec0ae75e967f971359d69c73
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

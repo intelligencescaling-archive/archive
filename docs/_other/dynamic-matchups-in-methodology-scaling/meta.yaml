@@ -1,0 +1,41 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: dynamic-matchups-in-methodology-scaling
+category: doc
+title: Dynamic Matchups in Methodology Scaling
+alt_titles:
+- Is it possible to have dynamic matchups in Methodology Scaling?
+authors:
+- name: dark-synapse7394
+  reddit: dark-synapse7394
+  id: dark-synapse7394
+  source: reddit-post
+series: []
+characters: []
+tags:
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/MethodologyScaling/comments/1xl21o6/is_it_possible_to_have_dynamic_matchups_in/
+  capture:
+    status: complete
+    date: '2026-12-07'
+    words: 858
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: xp0mngakxzyh1
+      bytes: 109985
+      sha256: 4dc1a66c3da8b30ff3389b50d700c161c4a1175b79b5f648304309edecbc2fff
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

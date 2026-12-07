@@ -1,0 +1,48 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: scd-vn-system-vietnamese-scaling-system-english
+category: doc
+title: SCD VN System (Vietnamese Scaling System, English)
+alt_titles:
+- 'Methodology Scaling guide progress # 1'
+authors: []
+shared_by:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series: []
+characters: []
+tags:
+- guide
+- translation
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc-published
+    url: https://docs.google.com/document/d/e/2PACX-1vRu5DAjmOZ3EylMugRmp_tLKi0ztA3IcGRQLAG_KUQBQR7XgfGh_yXnWPaG6Qbi-g/pub
+    google_id: docs.google.com/document/d/e/2PACX-1vRu5DAjmOZ3EylMugRmp_tLKi0ztA3IcGRQLAG_KUQBQR7XgfGh_yXnWPaG6Qbi-g/pub
+  capture:
+    status: complete
+    date: '2026-12-07'
+    words: 14888
+    files:
+    - format: html
+      name: published.html
+      bytes: 336719
+      sha256: 5d4dcbc686a3887e0e398fa54791b32ca8251dee377abb4550b9166b468548fc
+    text:
+      file: text.txt
+      method: html-extract
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1y8fxy6/
+  note: 'Shared by u/Similar_Incident8433 in a post on 2026-11-29: Methodology Scaling guide progress # 1'
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

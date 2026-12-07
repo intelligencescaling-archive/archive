@@ -1,0 +1,39 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: how-much-does-efficiency-matter-in-methodology-scaling
+category: doc
+title: How Much Does Efficiency Matter in Methodology Scaling?
+authors:
+- name: Ambitious-Drama-880
+  reddit: Ambitious-Drama-880
+  id: ambitious-drama-880
+  source: reddit-post
+series: []
+characters: []
+tags:
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/MethodologyScaling/comments/1ydffpm/how_much_does_efficiency_matter_in_methodology/
+  capture:
+    status: complete
+    date: '2026-12-07'
+    words: 690
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: ar92c0quyp5i1
+      bytes: 42130
+      sha256: f3b1b8ec78756210cffde86aea8265b4c47fdfc56522314ee13b9a9eedb588cd
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-06'
+review:
+  status: auto
+  check:
+  - characters

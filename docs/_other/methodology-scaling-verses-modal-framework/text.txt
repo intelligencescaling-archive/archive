@@ -1,0 +1,96 @@
+Methodology Scaling: Verses (Modal Framework)
+Assumes "non-modal realism" means actualism. Revise when needed.
+1. Purpose
+Viewpoints 1 to 3 justify methodology scaling by scope, interpretation, and matchup premise. This viewpoint gives it a metaphysical foundation.
+The claim: if we treat verses as worlds, only the logical structure of a verse can be compared across verses. Methodology scaling is the scaling that operates on exactly that structure.
+2. Definitions
+D1. Verse. A fictional world specified by a set of premises (abilities, events, rules, narrative stipulations).
+Ex. (D1): Reverand insanity
+D2. Logical structure. The logical links within a verse: the reasoning, inferences, and causal connections that integrate its premises. This matches Definition 2 of Methodology Scaling.
+Ex. (D2):
+Setup: Fang Yuan holds a captive fake will of Mo Yao inside his aperture and fights it repeatedly.
+
+Premises (don't scale):
+
+• Mo Yao was a refinement grandmaster and once a legendary Gu Immortal.
+• In pure will battles he loses a hundred portions of star will for each one she loses.
+
+Logical link (scales):
+
+• Her will has no source to replenish from, but his does.
+• Because of that asymmetry, a 100:1 losing exchange rate is still a winning strategy. He sends in batches until she is nearly depleted, then nourishes her so she recovers and he can search her again next time.
+D3. Standpoint. The position from which a verse is evaluated. A diegetic standpoint is inside the verse. An extradiegetic standpoint is outside every verse.
+Ex. (D3):
+• Setup: Fang Yuan beats Mo Yao's captive will despite a 100:1 loss rate in pure will combat.
+• Diegetic standpoint: The story opens with him already five hundred years into the world. His experience makes the win expected, and the verse credits him for it.
+• Extradiegetic standpoint: Ignore the age and the in-story praise. Extract only the reasoning: he has a replenishing resource, she doesn't, so a losing exchange rate still wins overall.
+• Result: The two standpoints grade the same feat on different content. Methodology scaling uses the second.
+D4. Variation test. Replace a premise-level magnitude with an arbitrarily larger or smaller one ("a hundred equations" to "a trillion"). If the logical structure is unchanged, the magnitude is narrative and carries no methodological value.
+Ex.(D4):
+• Setup: The same feat, with two substitutions.
+• Substitution 1: Change 100:1 to 1000:1. The inference is unchanged, so the number is narrative.
+• Substitution 2: Change his age from 500 to 10. The inference is unchanged, so age is narrative.
+• Substitution 3: Give her will a source of replenishment. The inference now fails, so this is a logical link, not a magnitude.
+• Result: The test separates what can be inflated (numbers, age) from what carries the argument (the resource asymmetry).
+D5. Methodology domain (M). The set of verses reduced to their logical structure, with narrative magnitude removed. Methodology scaling ranks verses and characters within M.
+• Setup: Compare two feats from different verses.
+• Reduction to M: Strip each to its logical structure.
+  ◦ Fang Yuan: asymmetric resources → a losing rate is acceptable → keep her alive and recovering so repeated extraction works.
+  ◦ A character with "infinite IQ" and no stated reasoning: no links can be extracted, so it reduces to an empty structure (Type C, refer to section 3.3).
+• Result: The first has an evaluable structure and the second has none, so the first ranks higher in M no matter how large the second's in-story claims are.
+• Limit: One link is modest on complexity. Ranking Fang Yuan against a feat like Akiyama's Musical Chairs needs the full set of feats, because M compares structures, not single lines.
+3. Three frameworks, three roles
+3.1 Modal realism: why the standpoint must be extradiegetic
+Claim: All possible worlds exist equally. None is privileged, and facts true in one world are true only relative to it.
+Role: Every verse is one world among many. A verse's own stipulations ("he is the smartest being") hold only inside it. No verse is the default, so comparing verses needs a standpoint outside all of them.
+Consequence: Diegetic facts cannot be exported across verses. Logical structure can, because it survives the variation test.
+3.2 Non-modal realism (actualism): what a verse is for the evaluator
+Claim: Only the actual world is concrete. Other worlds are abstract representations, such as sets of propositions.
+Role: For the evaluator, a verse is a set of propositions, not a place. Splitting it into premises and logical links (Definition 2) is a direct operation on that set.
+Consequence: The scaler never claims a verse exists. They extract its structure and evaluate it, which is why the scaling makes no claim about in-story outcomes.
+3.3 Impossible worlds: how failure is handled
+Claim: Some worlds are impossible in a way that can still be represented and reasoned about.
+Role: They supply a classification for verses and feats that break rules:
+Type A (nomologically impossible). Breaks our physical laws but is internally consistent (Reverend Insanity, 18LoH). Fully admissible, judged on internal rigour.
+Type B (logically inconsistent, non-trivial). Contains contradictions, but not everything is true in it. Admissible with a penalty. Reasoning inside it is judged locally, so a flawed feat keeps its valid parts.
+Type C (trivial). Everything is true, so nothing can be inferred. No methodology can be extracted, which scores bottom or null. This is the infinite-IQ character with no evaluable method.
+Consequence. Realism is irrelevant (Type A is not penalized). Logical failure is penalized in proportion to how much it breaks the inference (Type B). Having no extractable logic is the floor (Type C).
+4. The core argument
+A verse is a world specified by premises. (D1)
+Under modal realism, a world's internal facts hold only relative to that world.
+So cross-verse comparison requires an extradiegetic standpoint. (From 2)
+Narrative magnitudes can be changed without changing the inference. (Variation test)
+So narrative magnitudes carry no cross-verse information. (From 3, 4)
+Logical structure is invariant under that change.
+So logical structure is the only content comparable across verses. (From 5, 6)
+Methodology scaling evaluates exactly that content. (D2, D5)
+Therefore methodology scaling is the valid cross-verse scaling of intellectual feats.
+Steps 2 and 4 carry the argument. Objections should target them.
+5. Corollaries
+Each ruling in the main document follows from the framework:
+Age and experience are irrelevant. They are narrative premises and fail the variation test.
+Processing speed, narrative working memory, and visualization scale are invalid. They can be inflated arbitrarily without changing the logic.
+Realism is not required. Type A worlds are admissible.
+Flawed feats are not discarded. In a Type B world, inference is judged locally.
+Post hoc planning scores low. Justification added after the outcome adds premises, not logical links.
+Author-forced nonsense (the iPhone password) is a Type B or Type C feat. The links do not hold under scrutiny.
+6. A compatibility problem
+Lewis rejected impossible worlds, because he held that true contradictions are incoherent. Modal realism and impossible worlds therefore do not form one metaphysics.
+Resolution. Use the three frameworks as layers with separate jobs, not as one theory:
+Modal realism sets the standpoint.
+Actualism sets the object of evaluation.
+Impossible worlds set the classification of failure.
+No layer needs the others to be true. Each only needs to be a coherent way to model the evaluation.
+7. Objections and replies
+Objection 1: Circularity. Restricting scaling to worlds that fit the method makes the conclusion true by stipulation.
+Reply. The framework does not claim that only such worlds exist. It claims they are the only content comparable across verses (step 7). That conclusion follows from the argument and is not assumed.
+Objection 2: Why pick this standpoint?
+Reply. Under modal realism no verse's standpoint is privileged, so any diegetic choice is arbitrary. The extradiegetic standpoint is the only one that does not favor a verse.
+Objection 3: Does a higher scale imply winning in-story?
+Reply. No. Under actualism the scaler evaluates representations and makes no claim about in-world outcomes. This agrees with Viewpoint 3.
+8. Open questions(I still need opinion)
+Is the Type B penalty fixed or proportional to how central the contradiction is to the feat?
+Should Type A worlds get credit for rule-building complexity beyond internal consistency?
+Does the variation test need a threshold, to separate a magnitude that matters from one that does not?
+9. Author's notes
+This is just my idea, i am not deeply literate or knowledgeable about philosophy. I can accept any counterarguement, debunk, or refuttal. Additionally, I would like to point out that i did not intend to add unnecessary complexity, just ideas on what type of verses should be valid for methodology scaling.

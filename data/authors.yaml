@@ -117,6 +117,10 @@
   name: Amazing-Champion-615
   reddit:
   - Amazing-Champion-615
+- id: ambitious-drama-880
+  name: Ambitious-Drama-880
+  reddit:
+  - Ambitious-Drama-880
 - id: amcogito
   name: amcogito
   reddit:
@@ -566,11 +570,8 @@
   name: DAX PMFT
   reddit:
   - Permafrost-Il
-  note: name + handle on the same credit
-- id: dax-pmft-2
-  name: DAX-PMFT
-  reddit:
   - DAX-PMFT
+  note: 'maintainer 2026-12-06: one person (DAX PMFT = u/Permafrost-Il = u/DAX-PMFT)'
 - id: dbtrf
   name: DBTRF
   reddit:
