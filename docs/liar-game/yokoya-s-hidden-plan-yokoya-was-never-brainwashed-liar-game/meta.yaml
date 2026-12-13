@@ -1,0 +1,55 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: yokoya-s-hidden-plan-yokoya-was-never-brainwashed-liar-game
+category: doc
+title: 'Yokoya''s Hidden Plan: Yokoya Was Never Brainwashed (Liar Game)'
+alt_titles:
+- the only way for Yokoya to truly victimize PM Hal.
+authors:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: reddit-post
+series:
+- liar-game
+characters:
+- yokoya-norihiko
+- akiyama-shinichi
+tags:
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ygaq4w/the_only_way_for_yokoya_to_truly_victimize_pm_hal/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 1056
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: sfdbaevsze6i1
+      px:
+      - 535
+      - 495
+      bytes: 63064
+      sha256: 143636dbceff48441a3d766cdd4bf5cf37eb27a795cb9b876880530fb110c98c
+    - format: jpg
+      name: image-2.jpg
+      media_id: 943e8f8tze6i1
+      px:
+      - 1024
+      - 1024
+      bytes: 146290
+      sha256: 792b3139f9c2f12b126dbf342f3b6acd2a43c90466324ebf317d1fc28920686c
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

@@ -38,4 +38,6 @@ parts:
 found_in: []
 added: '2026-12-12'
 review:
-  status: reviewed
+  status: auto
+  check:
+  - characters
