@@ -4,7 +4,7 @@
 {"k":"gap","w":6},
 {"k":"p","w":6,"r":[{"t":"Inference - L"}]},
 {"k":"gap","w":9},
-{"k":"p","w":9,"r":[{"t":"Foresight - K"}]},
+{"k":"p","w":9,"r":[{"t":"Foresight - L(>=)"}]},
 {"k":"gap","w":12},
 {"k":"p","w":12,"r":[{"t":"Misdirection - K"}]},
 {"k":"p","w":15,"r":[{"t":"Bluffing - L"}]},

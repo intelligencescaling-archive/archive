@@ -10,7 +10,7 @@ Bluffing - YK([?]>=)
 Deception - Y(>=)
 
 Strategy - Y
-Planning - Y(>=)
+Planning - YK(>=)
 
 Trap Evasion - Y(>=)
 Tactics - Y(>=)
@@ -21,7 +21,7 @@ Versatility - Y
 Higher Strengths - YK(>=)
 Countering - >=<
 
-Yokoya high-v high diff Yuuichi
+Yokoya high-v high diff(-) Yuuichi
 
 MISCELLEANOUS: “What would be the diff without the interpretation?”
 DIFF: Y vs FG interpretation YK (the interpretation that YK had control over the admin tasks)
