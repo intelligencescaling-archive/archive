@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: case-scaling-and-feat-northern-yuzuru-2-3-murder-case
+category: doc
+title: 'Case Scaling and Feat: Northern Yuzuru, 2/3 Murder Case (Takeshi Yoshiki, Soji Shimada)'
+alt_titles:
+- 'Case Scaling + Feat: Northern Yuzuru: 2/3 Murder Case.'
+authors:
+- name: IntrepidWar219
+  reddit: IntrepidWar219
+  id: intrepidwar219
+  source: reddit-post
+series:
+- detective-yoshiki
+characters:
+- takeshi-yoshiki
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yifk3v/case_scaling_feat_northern_yuzuru_23_murder_case/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 1032
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 39oy3iywhy6i1
+      bytes: 37253
+      sha256: c33c99a054bf42ae9ae10cc7ff5b0b1275d57d04df0359bc1bd33822da2e5b27
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

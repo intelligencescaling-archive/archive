@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: guren-saijou-gem-appraisal-doc-jishou-f-rank
+category: doc
+title: Guren Saijou Gem Appraisal Doc (Jishou F-Rank)
+alt_titles:
+- Guren Saijou Gem Appraisal CPI
+- Guren Saijou Gem Appraisal Doc
+authors:
+- name: Business_Island_7993
+  reddit: Business_Island_7993
+  id: business-island-7993
+  source: doc-text
+series:
+- jishou-f-rank
+characters:
+- guren-saijou
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1go-reYO9Gkgb0Xd9Y2nNqsNFRkHi9hWlHIujGlQKKyc
+    google_id: 1go-reYO9Gkgb0Xd9Y2nNqsNFRkHi9hWlHIujGlQKKyc
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 14
+    words: 1409
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 3564470
+      sha256: 1cb1be592fc70086cf38ad591baae8cac5bc77f4f0f59e88204607c82e63a4d3
+    - format: docx
+      name: document.docx
+      bytes: 3402861
+      sha256: 5e88cf6ebfef86d646fd34588d4fd4f6e876350bb54c1399c8276c395cd1b0e7
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yit6ku/
+  note: 'Shared by u/Business_Island_7993 in a post on 2026-12-12: Guren Saijou Gem Appraisal Doc'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

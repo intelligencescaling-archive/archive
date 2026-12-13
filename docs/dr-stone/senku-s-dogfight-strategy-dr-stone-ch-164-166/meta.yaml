@@ -1,0 +1,92 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: senku-s-dogfight-strategy-dr-stone-ch-164-166
+category: doc
+title: Senku's Dogfight Strategy (Dr. Stone ch. 164-166)
+alt_titles:
+- Senku's Dogfight strategy analysis (Dr Stone ch 164-166)
+authors:
+- name: Murky_Possibility655
+  reddit: Murky_Possibility655
+  id: murky-possibility655
+  source: reddit-post
+series:
+- dr-stone
+characters:
+- senku-ishigami
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yf1jpx/senkus_dogfight_strategy_analysis_dr_stone_ch/
+  capture:
+    status: partial
+    date: '2026-12-13'
+    words: 594
+    files:
+    - format: png
+      name: image-3.png
+      media_id: evws8oeym46i1
+      px:
+      - 475
+      - 426
+      bytes: 196747
+      sha256: dd7df49228c300692f2df7adbb4d0be4db87770b7c3cfe64b2576508c1ad4e79
+    - format: png
+      name: image-4.png
+      media_id: gn7wwheym46i1
+      px:
+      - 617
+      - 586
+      bytes: 334015
+      sha256: 29a9be551df1591705de176a89b5c133a191bf50edc65edf14b2b9c9f0394317
+    - format: png
+      name: image-6.png
+      media_id: jnv48teym46i1
+      px:
+      - 521
+      - 718
+      bytes: 396802
+      sha256: d0161fccebcfd99dfb2554a0ee72537c3bb9560cf2b14d4b6f08d0376ab8d6c6
+    - format: png
+      name: image-7.png
+      media_id: kp6jvweym46i1
+      px:
+      - 585
+      - 652
+      bytes: 454390
+      sha256: dd7e96201fae070b7d88fcfe27cafc8a1eaee6eaaf6685f520b2dc01d86305c1
+    - format: png
+      name: image-9.png
+      media_id: rqgweveym46i1
+      px:
+      - 472
+      - 730
+      bytes: 425657
+      sha256: 7df047f726a49b06e538c2ad20de4fde471bc94a99f0bf6d443b8744485ee0a6
+    - format: png
+      name: image-11.png
+      media_id: uns9uweym46i1
+      px:
+      - 737
+      - 1145
+      bytes: 1242598
+      sha256: aeeb9a7ca775f3827fa28fb100e00b43426c4c6e0a6d1253bd4aa27c56a3c173
+    text:
+      file: text.txt
+      method: reddit-text
+    missing:
+      image-1: HTTP 404
+      image-2: HTTP 404
+      image-5: HTTP 404
+      image-8: HTTP 404
+      image-10: HTTP 404
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

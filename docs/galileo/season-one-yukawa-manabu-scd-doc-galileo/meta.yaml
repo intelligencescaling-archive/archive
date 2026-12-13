@@ -1,0 +1,57 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: season-one-yukawa-manabu-scd-doc-galileo
+category: doc
+title: Season One Yukawa Manabu SCD Doc (Galileo)
+alt_titles:
+- Season One Yukawa Manabu SCD Doc
+- S1 Yukawa Manabu SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- galileo
+characters:
+- manabu-yukawa
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1RUoVGdDVoKIuLVH4MBBUERPz2m8xuFwhB9kfU_QVLvk
+    google_id: 1RUoVGdDVoKIuLVH4MBBUERPz2m8xuFwhB9kfU_QVLvk
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 25
+    words: 8235
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 1230035
+      sha256: f55c3480e965c1e605e994282a470b49240bfeed35598c05981412e0cc228470
+    - format: docx
+      name: document.docx
+      bytes: 708874
+      sha256: 49ea54e14eaf24311d51cac75c9d5534115901529e9154cd8a1d2156a7d872fe
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yj2kfr/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-12: S1 Yukawa Manabu SCD Doc'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

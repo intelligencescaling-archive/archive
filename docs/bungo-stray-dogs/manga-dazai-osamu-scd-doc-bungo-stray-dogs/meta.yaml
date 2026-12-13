@@ -1,0 +1,57 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: manga-dazai-osamu-scd-doc-bungo-stray-dogs
+category: doc
+title: Manga Dazai Osamu SCD Doc (Bungo Stray Dogs)
+alt_titles:
+- TRUE Manga Dazai Osamu SCD Doc
+- True Manga Dazai SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- bungo-stray-dogs
+characters:
+- dazai-osamu
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1udjrV5Igv2d9RpPHTRtTY8hqmV_gPcz-yx67I2vk2Xs
+    google_id: 1udjrV5Igv2d9RpPHTRtTY8hqmV_gPcz-yx67I2vk2Xs
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 21
+    words: 8465
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 401672
+      sha256: 5d6b670aff538e1291379af2b8eb8248c5b0b98bc7d978cabe10119304310343
+    - format: docx
+      name: document.docx
+      bytes: 416901
+      sha256: 7f648e7ca100a8d714af38a9bbc244205850f6639a88d2a15cf19eb6a139f21b
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yg46ch/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-08: True Manga Dazai SCD Doc'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

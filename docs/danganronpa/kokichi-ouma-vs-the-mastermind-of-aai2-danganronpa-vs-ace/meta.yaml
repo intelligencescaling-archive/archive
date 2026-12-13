@@ -1,0 +1,64 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: kokichi-ouma-vs-the-mastermind-of-aai2-danganronpa-vs-ace
+category: doc
+title: Kokichi Ouma vs the Mastermind of AAI2 (Danganronpa vs Ace Attorney Investigations 2)
+alt_titles:
+- Kokichi Ouma Vs The Mastermind of AAI2/Spoilers on Slide 3
+authors:
+- name: subjectively_normal
+  reddit: subjectively_normal
+  id: subjectively-normal
+  source: reddit-post
+series:
+- danganronpa
+- ace-attorney
+characters:
+- kokichi-oma
+- aai2-mastermind
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yjbtc4/kokichi_ouma_vs_the_mastermind_of_aai2spoilers_on/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 807
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: pory6973l67i1
+      px:
+      - 1200
+      - 680
+      bytes: 148953
+      sha256: b7169ef2d5708575404f88e740aaa94479089a61c53285554477636491c33ad4
+    - format: jpg
+      name: image-2.jpg
+      media_id: 9sbsv873l67i1
+      px:
+      - 980
+      - 980
+      bytes: 48834
+      sha256: c800da7f2540a433826d9efd2980bf99544f4db313de9dc156459306d0ff425c
+    - format: jpg
+      name: image-3.jpg
+      media_id: d0ms9873l67i1
+      px:
+      - 588
+      - 306
+      bytes: 28445
+      sha256: 773e0acea0b0ec38a31a0d2c634ad681cff50e06d72853cc7cfe8a3c167b784b
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

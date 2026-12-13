@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: scaling-cases-bedroom-express-obstacle-of-1-60-of-a-second
+category: doc
+title: 'Scaling Cases: Bedroom Express, Obstacle of 1/60 of a Second (Takeshi Yoshiki, Soji Shimada)'
+alt_titles:
+- 'Scaling Cases: "1/60 Of a Second Obstacle!"'
+authors:
+- name: IntrepidWar219
+  reddit: IntrepidWar219
+  id: intrepidwar219
+  source: reddit-post
+series:
+- detective-yoshiki
+characters:
+- takeshi-yoshiki
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yhaqpv/scaling_cases_160_of_a_second_obstacle/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 752
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: nd98vjao1o6i1
+      bytes: 43347
+      sha256: 50b8fd8ae337b8f5e8f6eb1b1e4be69fbacc0fbc957e0be4b3136558b749c4c7
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: reviewed
+  check:
+  - characters

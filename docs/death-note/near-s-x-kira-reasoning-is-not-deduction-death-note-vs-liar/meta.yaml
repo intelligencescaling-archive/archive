@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: near-s-x-kira-reasoning-is-not-deduction-death-note-vs-liar
+category: doc
+title: Near's X-Kira Reasoning Is Not Deduction (Death Note vs Liar Game)
+alt_titles:
+- For the Few people who need to know this.
+authors:
+- name: Enough-Champion-3805
+  reddit: Enough-Champion-3805
+  id: enough-champion-3805
+  source: reddit-post
+series:
+- death-note
+- liar-game
+characters:
+- nate-river
+- akiyama-shinichi
+tags:
+- debunk
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yf18pf/for_the_few_people_who_need_to_know_this/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 554
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: mq47uwodl46i1
+      px:
+      - 1079
+      - 2303
+      bytes: 328737
+      sha256: 9768f5c262ef7f1be4c5b33a1f06d3d00be0fde5028597d4253caba962cfbc96
+    - format: jpg
+      name: image-2.jpg
+      media_id: rlvufsxdl46i1
+      px:
+      - 1080
+      - 1984
+      bytes: 212227
+      sha256: f4c8c0d983d37119809fef5da7023e30fc6ad651005c6270b7f209ca798d5122
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

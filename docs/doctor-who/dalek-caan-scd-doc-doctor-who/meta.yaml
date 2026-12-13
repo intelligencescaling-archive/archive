@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: dalek-caan-scd-doc-doctor-who
+category: doc
+title: Dalek Caan SCD Doc (Doctor Who)
+alt_titles:
+- Dalek Caan SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- doctor-who
+characters:
+- dalek-caan
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1nRiCXdig5Bqym2RAe18OSDzYZB2CnBRsZftVrYoCW-4
+    google_id: 1nRiCXdig5Bqym2RAe18OSDzYZB2CnBRsZftVrYoCW-4
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 10
+    words: 2985
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 276516
+      sha256: a72adb9f78e2ef03757cf2d99216050f1cec7b6e6df4f18132f6c551f361d802
+    - format: docx
+      name: document.docx
+      bytes: 633099
+      sha256: 6371834699d464e5bfe450c8486fd4f68dd242a59a6956186e418516cac7d126
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yf4t14/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-07: Dalek Caan SCD Doc'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

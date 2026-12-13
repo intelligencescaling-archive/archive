@@ -1,0 +1,50 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: the-true-meaning-of-aschente-and-riku-s-backstory-no-game
+category: doc
+title: The True Meaning of Aschente and Riku's Backstory (No Game No Life)
+alt_titles:
+- The True Meaning of Aschéte & Riku's Backstory
+authors:
+- name: Writter|Moa
+  id: writter-moa
+  source: doc-text
+series:
+- no-game-no-life
+characters:
+- riku-dola
+tags:
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=12n1GTY_I4sDF6A55edIMiC4eOLBJaH0_AhpvEV7QdbI
+    google_id: 12n1GTY_I4sDF6A55edIMiC4eOLBJaH0_AhpvEV7QdbI
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 3
+    words: 848
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 189301
+      sha256: 320b39811e32ab9056d4cf0736550db133b49a498dd5eabea869e9cb516d48f4
+    - format: docx
+      name: document.docx
+      bytes: 1696245
+      sha256: bb3c6b9162b76ac82ae21daa7b8e20e287a9061192249046ee6c1dbfff582833
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

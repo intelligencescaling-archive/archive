@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: rumi-wakasa-vs-rum-kanenori-wakita-full-scale-detective
+category: doc
+title: 'Rumi Wakasa vs Rum (Kanenori Wakita): Full Scale (Detective Conan)'
+alt_titles:
+- Rumi Wakasa (Rachel Asaka) vs Wakita Kanenori (Rum). Full scale by current feats
+authors:
+- name: Rich-Group-9824
+  reddit: Rich-Group-9824
+  id: rich-group-9824
+  source: reddit-post
+series:
+- case-closed
+characters:
+- rumi-wakasa
+- rum
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yflfxp/rumi_wakasa_rachel_asaka_vs_wakita_kanenori_rum/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 823
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: fck640csv86i1
+      bytes: 58450
+      sha256: e296791d491410d597e62a3eec837e91c77857c57ec90b21c3867219a4f66f9f
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: mu-zixuan-s-7-step-plan-court-of-sword-treading
+category: doc
+title: Mu Zixuan's 7-Step Plan (Court of Sword Treading)
+alt_titles:
+- Mu Zixuan v1 Doc
+- Mu Zixuan - CoST v1 doc
+authors:
+- name: Business_Island_7993
+  reddit: Business_Island_7993
+  id: business-island-7993
+  source: reddit-post
+series:
+- court-of-sword-treading
+characters:
+- mu-zixuan
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1OU4bUUohx9YYHOHkIUXiT_e-ps1ZAfnlEQlqckZb-uQ
+    google_id: 1OU4bUUohx9YYHOHkIUXiT_e-ps1ZAfnlEQlqckZb-uQ
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 14
+    words: 3273
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 1491927
+      sha256: 56e08b6b84fac6fea70ea2dc6b3b09145bd8459b0ca1e6f9e4f5f6b00c0803e9
+    - format: docx
+      name: document.docx
+      bytes: 1596866
+      sha256: ce794c1a309b62b97b3b6cf9ee84e4b4a79ee146762929be77766825d22a7013
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yi7015/
+  note: 'Shared by u/Business_Island_7993 in a post on 2026-12-11: Mu Zixuan - CoST v1 doc'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

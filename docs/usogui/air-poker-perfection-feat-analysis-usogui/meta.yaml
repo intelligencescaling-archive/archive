@@ -1,0 +1,51 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: air-poker-perfection-feat-analysis-usogui
+category: doc
+title: Air Poker 'Perfection' Feat Analysis (Usogui)
+alt_titles:
+- Analysis of kiruma souichi's "perfection" feat.
+authors:
+- name: Blake
+  reddit: Thebr_victim
+  id: blake
+  source: doc-text
+series:
+- usogui
+characters:
+- kiruma-souichi
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1lpj1mfAhidLOKHW7o09cx7rpUl8KOnmvd5BNZf0vlJo
+    google_id: 1lpj1mfAhidLOKHW7o09cx7rpUl8KOnmvd5BNZf0vlJo
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 15
+    words: 836
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 1563604
+      sha256: 7ef601012424d59e8ac8c53520f05c77d14c9e9ee2dc61d305f408f9b5730de3
+    - format: docx
+      name: document.docx
+      bytes: 3938547
+      sha256: 3310675acd9532b733125a58118a289ff68500713377c340d8a8d5d215459eab
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,55 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: tooru-amuro-vs-shuichi-akai-full-scale-detective-conan
+category: doc
+title: 'Tooru Amuro vs Shuichi Akai: Full Scale (Detective Conan)'
+alt_titles:
+- Amuro Tooru (Zero) vs Akai Shuichi (Silver Bullet). Full scale (my take)
+authors:
+- name: Rich-Group-9824
+  reddit: Rich-Group-9824
+  id: rich-group-9824
+  source: reddit-post
+series:
+- case-closed
+characters:
+- tooru-amuro
+- shuichi-akai
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yhe6p0/amuro_tooru_zero_vs_akai_shuichi_silver_bullet/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 1668
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 8w5rgw6u4p6i1
+      px:
+      - 640
+      - 358
+      bytes: 20862
+      sha256: 204bd72a1d9c4093eab3890e1bf2599f95ca823a96a59abd98588d856c4c8adf
+    - format: png
+      name: image-2.png
+      media_id: 1hvko5du4p6i1
+      px:
+      - 640
+      - 358
+      bytes: 171842
+      sha256: dc751e34bbc83f7c4fe987f0c2a2136e5c2c8698570b95b5b6d04959238c0b3f
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: shizuka-kuze-scd-doc-takopi-s-original-sin
+category: doc
+title: Shizuka Kuze SCD Doc (Takopi's Original Sin)
+alt_titles:
+- Shizuka Kuze SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- takopi-s-original-sin
+characters:
+- shizuka-kuze
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1r63aTSzLr47GYNCzB8TR3w5GwjfiHc4xcynHk5HmvWI
+    google_id: 1r63aTSzLr47GYNCzB8TR3w5GwjfiHc4xcynHk5HmvWI
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 8
+    words: 2289
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 433290
+      sha256: f4f5359b7ba8d1f3ec75ce35c2375dd955eadd9516e2a709e37728ea75b15aa0
+    - format: docx
+      name: document.docx
+      bytes: 636110
+      sha256: cb5ab046bd6dc47445b18c93624ceec25da399b42d90d1a8d8b60a1f8211c6ff
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yipwws/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-11: Shizuka Kuze SCD Doc'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

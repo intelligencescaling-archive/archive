@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: heiji-hattori-vs-kaito-kid-full-scale-detective-conan
+category: doc
+title: 'Heiji Hattori vs Kaito Kid: Full Scale (Detective Conan)'
+alt_titles:
+- Heiji Hattori (The Great Detective of the West) vs Kuroba Kaito (Kaito Kid). Full scale (my take)
+authors:
+- name: Rich-Group-9824
+  reddit: Rich-Group-9824
+  id: rich-group-9824
+  source: reddit-post
+series:
+- case-closed
+- magic-kaito
+characters:
+- heiji-hattori
+- kaito-kuroba
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ygk0ku/heiji_hattori_the_great_detective_of_the_west_vs/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 928
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: wlrf8mn9hh6i1
+      px:
+      - 736
+      - 736
+      bytes: 43670
+      sha256: 6c22f17c1aa7c596ee99cab66bd08161649e35f361cf308574a6cd86943bcc9f
+    - format: jpg
+      name: image-2.jpg
+      media_id: wvd4kmt9hh6i1
+      px:
+      - 736
+      - 736
+      bytes: 61430
+      sha256: 789a9a62e2ed1f5ab7a400aad208aaa1083fa8080334b6ae77bcbe84160b34a2
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

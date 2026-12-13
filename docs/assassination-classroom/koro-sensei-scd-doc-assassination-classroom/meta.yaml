@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: koro-sensei-scd-doc-assassination-classroom
+category: doc
+title: Koro-sensei SCD Doc (Assassination Classroom)
+alt_titles:
+- Koro-Sensei SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- assassination-classroom
+characters:
+- koro-sensei
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1EzgpclN9KY2ludMckEApiLm316vIdS_dCNMIkpnvR7g
+    google_id: 1EzgpclN9KY2ludMckEApiLm316vIdS_dCNMIkpnvR7g
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 30
+    words: 10544
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 1399658
+      sha256: 554ebefa7574c2ea90a0ce18260e7a04aeec2488bdd07d13e54201959b73097c
+    - format: docx
+      name: document.docx
+      bytes: 945109
+      sha256: f581c138f5baa1ded6e9d40aa12f52ab4acece967527389a3940cc1bdeb32ed6
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yhpva0/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-10: Koro-Sensei SCD Doc'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

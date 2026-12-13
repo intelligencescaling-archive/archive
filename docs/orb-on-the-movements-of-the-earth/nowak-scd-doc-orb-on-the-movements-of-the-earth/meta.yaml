@@ -1,0 +1,57 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: nowak-scd-doc-orb-on-the-movements-of-the-earth
+category: doc
+title: 'Nowak SCD Doc (Orb: On the Movements of the Earth)'
+alt_titles:
+- Nowak SCD Document
+- Nowak SCD Doc
+authors:
+- name: Creepy-Ebb-3026
+  reddit: Creepy-Ebb-3026
+  id: creepy-ebb-3026
+  source: doc-text
+series:
+- orb-on-the-movements-of-the-earth
+characters:
+- nowak
+tags:
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1yTdTAQrTCmaUN3k3T8zIxt4Zm59wwTE0Gp09eZkXkgc
+    google_id: 1yTdTAQrTCmaUN3k3T8zIxt4Zm59wwTE0Gp09eZkXkgc
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 10
+    words: 3195
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 335213
+      sha256: c9a5267792c3b0c309f4ed6a7389c48ea1a1610bf3be0a0c93d154a32fd535df
+    - format: docx
+      name: document.docx
+      bytes: 1532352
+      sha256: b911248b3917d1c2e4516f2a0cece4d33529333955a8f21b0fd8222aae71f03f
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ygszpq/
+  note: 'Shared by u/Creepy-Ebb-3026 in a post on 2026-12-09: Nowak SCD Doc'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - authors
+  - characters

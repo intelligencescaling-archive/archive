@@ -249,6 +249,11 @@
   name: Counter:Side
   origin_language: ko
   origin_medium: game
+- id: court-of-sword-treading
+  name: Court of Sword Treading
+  aliases:
+  - CoST
+  origin_medium: web-novel
 - id: creepypasta
   name: Creepypasta
   origin_language: en
@@ -299,6 +304,13 @@
   origin_medium: manga
 - id: detective-mitarai
   name: Detective Mitarai
+  origin_language: ja
+  origin_medium: novel
+- id: detective-yoshiki
+  name: Detective Yoshiki
+  aliases:
+  - Takeshi Yoshiki series
+  - Yoshiki Takeshi series
   origin_language: ja
   origin_medium: novel
 - id: detroit-become-human
@@ -414,6 +426,13 @@
   name: Frieren
   origin_language: ja
   origin_medium: manga
+- id: galileo
+  name: Galileo
+  aliases:
+  - Detective Galileo
+  - Tantei Galileo
+  origin_language: ja
+  origin_medium: tv
 - id: gamble-fish
   name: Gamble Fish
   origin_language: ja
@@ -583,6 +602,12 @@
   name: Jack Reacher
   origin_language: en
   origin_medium: novel
+- id: jishou-f-rank
+  name: Jishou F-Rank
+  aliases:
+  - Jishou F-Rank no Oniisama ga Game de Hyouka sareru Gakuen no Chouten ni Kunrin suru Sou desu yo?
+  origin_language: ja
+  origin_medium: light-novel
 - id: jojo-s-bizarre-adventure
   name: JoJo's Bizarre Adventure
   origin_language: ja
@@ -815,6 +840,13 @@
   aliases:
   - Orokamono
   origin_medium: web-novel
+- id: orb-on-the-movements-of-the-earth
+  name: 'Orb: On the Movements of the Earth'
+  aliases:
+  - Chi. -Chikyuu no Undou ni Tsuite-
+  - 'Chi: On the Movements of the Earth'
+  origin_language: ja
+  origin_medium: manga
 - id: oshi-no-ko
   name: Oshi no Ko
   origin_language: ja
@@ -1074,6 +1106,13 @@
   name: Star Wars
   origin_language: en
   origin_medium: film
+- id: takopi-s-original-sin
+  name: Takopi's Original Sin
+  aliases:
+  - Takopii no Genzai
+  - Takopi no Genzai
+  origin_language: ja
+  origin_medium: manga
 - id: talentless-nana
   name: Talentless Nana
   origin_language: ja
@@ -1220,6 +1259,12 @@
   - 'THE MENTALIST:'
   origin_language: en
   origin_medium: tv
+- id: the-most-notorious-talker-runs-the-world-s-greatest-clan
+  name: The Most Notorious "Talker" Runs the World's Greatest Clan
+  aliases:
+  - The Most Notorious Talker
+  origin_language: ja
+  origin_medium: light-novel
 - id: the-owl-house
   name: The Owl House
   origin_language: en

@@ -324,6 +324,14 @@
   contacts:
   - platform: discord
     handle: Bittus
+- id: blake
+  name: Blake
+  reddit:
+  - Thebr_victim
+  contacts:
+  - platform: discord
+    handle: usomeone_123
+  note: 'submission #70 (2026-12-12): byline Blake (Discord usomeone_123), sent and posted on Reddit by u/Thebr_victim; one person assumed'
 - id: blank-face
   name: blank face
 - id: blazi
@@ -1150,6 +1158,10 @@
   name: InternalHouse1952
   reddit:
   - InternalHouse1952
+- id: intrepidwar219
+  name: IntrepidWar219
+  reddit:
+  - IntrepidWar219
 - id: iopt4chikonwig
   name: Iopt4ChikonWig
   reddit:
@@ -1587,6 +1599,8 @@
   - Munou-
 - id: murky-possibility655
   name: Murky_Possibility655
+  aliases:
+  - Murky Possibility655
   reddit:
   - Murky_Possibility655
 - id: mymyth
@@ -1993,6 +2007,10 @@
   name: RF532
 - id: rian
   name: Rian
+- id: rich-group-9824
+  name: Rich-Group-9824
+  reddit:
+  - Rich-Group-9824
 - id: rici
   name: -Rici-
   reddit:
@@ -2261,6 +2279,10 @@
   name: stas-za
   reddit:
   - stas-za
+- id: status-quit1460
+  name: Status-Quit1460
+  reddit:
+  - Status-Quit1460
 - id: stevec171
   name: SteveC171
   reddit:
@@ -2437,6 +2459,13 @@
     handle: trahai
 - id: travelingzebra
   name: TravelingZebra
+  aliases:
+  - Traveling Zebra
+  contacts:
+  - platform: discord
+    handle: Travelingzebra
+  - platform: youtube
+    handle: travelingzebra
 - id: trd
   name: TRD
 - id: trixie
@@ -2632,6 +2661,8 @@
   - Wild_Review_4177
 - id: wonderline
   name: wonderline
+- id: writter-moa
+  name: Writter|Moa
 - id: xamot113
   name: Xamot113
   reddit:
@@ -2706,6 +2737,8 @@
   - ZealousidealDance175
 - id: zef
   name: Zef
+- id: zenith
+  name: Zenith
 - id: zergursh
   name: zergursh
   reddit:

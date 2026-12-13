@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: scaling-cases-izumo-legend-7-8-of-a-body-takeshi-yoshiki
+category: doc
+title: 'Scaling Cases: Izumo Legend, 7/8 of a Body (Takeshi Yoshiki, Soji Shimada)'
+alt_titles:
+- 'Scaling Cases: "Izumo Legend - 7/8"'
+authors:
+- name: IntrepidWar219
+  reddit: IntrepidWar219
+  id: intrepidwar219
+  source: reddit-post
+series:
+- detective-yoshiki
+characters:
+- takeshi-yoshiki
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yhtb61/scaling_cases_izumo_legend_78/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 859
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: b6upsxidps6i1
+      bytes: 26619
+      sha256: 8df90f0f2026d5c4e0e3d04aa2d27cca0520ff162adcd31bdb5170775484f5c7
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: reviewed
+  check:
+  - characters

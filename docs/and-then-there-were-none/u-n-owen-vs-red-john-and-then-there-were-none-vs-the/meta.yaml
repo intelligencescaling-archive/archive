@@ -1,0 +1,56 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: u-n-owen-vs-red-john-and-then-there-were-none-vs-the
+category: doc
+title: U. N. Owen vs Red John (And Then There Were None vs The Mentalist)
+alt_titles:
+- U. N. Owen vs Red John (Hot take)
+authors:
+- name: Suspicious-Good2781
+  reddit: Suspicious-Good2781
+  id: suspicious-good2781
+  source: reddit-post
+series:
+- and-then-there-were-none
+- the-mentalist
+characters:
+- u-n-owen
+- red-john
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yf4jqp/u_n_owen_vs_red_john_hot_take/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 631
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: iwvtpsmwd56i1
+      px:
+      - 961
+      - 1379
+      bytes: 127691
+      sha256: b83c4a44b598fdf7960c48363a60d50e501e99b65f45c6e40b07b0ef71ed1d4c
+    - format: jpg
+      name: image-2.jpg
+      media_id: aaazbt3xd56i1
+      px:
+      - 1069
+      - 458
+      bytes: 44254
+      sha256: 59729135755fbfb4552e2eb959a77519e158d6fe47bceab5eea1ae99f5741d00
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

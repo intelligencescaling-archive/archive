@@ -1,0 +1,118 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: giant-sun-immortal-venerable-s-300k-year-schemes-reverend
+category: doc
+title: Giant Sun Immortal Venerable's 300k-Year Schemes (Reverend Insanity)
+alt_titles:
+- Giant Sun Immortal Venerable 300k year schemes
+authors:
+- name: God_killer1
+  reddit: God_killer1
+  id: god-killer1
+  source: reddit-post
+series:
+- reverend-insanity
+characters:
+- giant-sun
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yij4pb/giant_sun_immortal_venerable_300k_year_schemes/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 6605
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: j7f8ykqj7z6i1
+      px:
+      - 1216
+      - 860
+      bytes: 129448
+      sha256: 03257a1aa1628b1cfc161b314e737efcc3445f317c3cd04e40e1d8d745f50dad
+    - format: jpg
+      name: image-2.jpg
+      media_id: suucikqj7z6i1
+      px:
+      - 1170
+      - 1509
+      bytes: 146956
+      sha256: 08eb426cea074080db19fc2b24805ace0a075e84402a4620059adc429ba26c5b
+    - format: jpg
+      name: image-3.jpg
+      media_id: tacaxlqj7z6i1
+      px:
+      - 1170
+      - 1256
+      bytes: 171578
+      sha256: 04497c58274f7128b2bd3808e0ed470b770703c0137efb8203f82db6feb942dd
+    - format: jpg
+      name: image-4.jpg
+      media_id: 5hpc7kqj7z6i1
+      px:
+      - 700
+      - 412
+      bytes: 66088
+      sha256: 898facfdc706a0c64e80e6f543d22ab24ac88a2ff0530147ff7324de52ebda7d
+    - format: jpg
+      name: image-5.jpg
+      media_id: rh1v5kqj7z6i1
+      px:
+      - 637
+      - 661
+      bytes: 52570
+      sha256: 2a13f1f0d93c98c5ef89fb09b25f8f8a901affbd9eea911f03236f3760ce5bf3
+    - format: jpg
+      name: image-6.jpg
+      media_id: 38bv3kqj7z6i1
+      px:
+      - 2875
+      - 3520
+      bytes: 775016
+      sha256: 3d7efe56a548ab6f81490a22eb518ad891e97b224b0a381cfe0bdf0a48c5d392
+    - format: jpg
+      name: image-7.jpg
+      media_id: 27pmbkqj7z6i1
+      px:
+      - 640
+      - 455
+      bytes: 54079
+      sha256: 53adca50f29fe14be2803d11c183aa464e6a39bae12c0152a260795974d60551
+    - format: jpg
+      name: image-8.jpg
+      media_id: 62f71lqj7z6i1
+      px:
+      - 640
+      - 960
+      bytes: 121274
+      sha256: 3abcd1e79fc43ebe3f6d68b494588cc38507140a6c614381b89678414144a24d
+    - format: jpg
+      name: image-9.jpg
+      media_id: e8s1jlqj7z6i1
+      px:
+      - 600
+      - 841
+      bytes: 89576
+      sha256: fd55318df694264be4081a2e861f6d0be2db6053513e0d3c1cd93bb7be73eaf8
+    - format: jpg
+      name: image-10.jpg
+      media_id: uowb9lqj7z6i1
+      px:
+      - 1920
+      - 3411
+      bytes: 607798
+      sha256: 092a49938666e4ec231f9eee57021df68d2504744143eab406ec12ff9edf3786
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

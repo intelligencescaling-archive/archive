@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: noel-stollen-s-fixed-fight-feat-explained-the-most
+category: doc
+title: Noel Stollen's Fixed Fight Feat Explained (The Most Notorious Talker Runs the World's Greatest Clan)
+alt_titles:
+- Noel Stollen[the notorious talker] fixed fight feat explain
+authors:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series:
+- the-most-notorious-talker-runs-the-world-s-greatest-clan
+characters:
+- noel-stollen
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yic0mv/noel_stollenthe_notorious_talker_fixed_fight_feat/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 2082
+    files:
+    - format: png
+      name: image-1.png
+      media_id: 2l9iajcqqx6i1
+      bytes: 431403
+      sha256: cfc976f721af0289eedc160cef50462645c5f2f75032dca04eb048937a80f1ce
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

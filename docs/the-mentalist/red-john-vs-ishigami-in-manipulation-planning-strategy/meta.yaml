@@ -1,0 +1,80 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: red-john-vs-ishigami-in-manipulation-planning-strategy
+category: doc
+title: Red John vs Ishigami in Manipulation, Planning, Strategy, Deception and Psychology (The Mentalist vs The Devotion of Suspect X)
+alt_titles:
+- Red john (with list plan) vs Ishigami in manip, planning, strategy, deception and psychology
+authors:
+- name: Status-Quit1460
+  reddit: Status-Quit1460
+  id: status-quit1460
+  source: reddit-post
+series:
+- the-mentalist
+- the-devotion-of-suspect-x
+characters:
+- red-john
+- tetsuya-ishigami
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ygb98b/red_john_with_list_plan_vs_ishigami_in_manip/
+  capture:
+    status: complete
+    date: '2026-12-13'
+    words: 2446
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: mm9j5wb15f6i1
+      px:
+      - 1200
+      - 1200
+      bytes: 81363
+      sha256: 7c04d60a4ed2c917789cb7ef9b95838b413ccd4b0153fff788e92f868a19c865
+    - format: jpg
+      name: image-2.jpg
+      media_id: tavvmvb15f6i1
+      px:
+      - 1199
+      - 1203
+      bytes: 47594
+      sha256: 5c54d0c731bf474614fc047b9299b19bd56dd11a0345ede651b84974219c6060
+    - format: jpg
+      name: image-3.jpg
+      media_id: ydl4hub15f6i1
+      px:
+      - 570
+      - 570
+      bytes: 22517
+      sha256: 23fedf5d26d18d6b5a8540e89cb68cd1e1922107055eb300f1e1868549167397
+    - format: jpg
+      name: image-4.jpg
+      media_id: vxguhub15f6i1
+      px:
+      - 678
+      - 451
+      bytes: 22039
+      sha256: d20ca1d2094985e89587677dbd91e611ed5987aff92bea5f369009cbe8eec216
+    - format: jpg
+      name: image-5.jpg
+      media_id: 24u7uub15f6i1
+      px:
+      - 1200
+      - 675
+      bytes: 73340
+      sha256: 57edaf7af4fe59a0e810d1fd5c62386b126be4fab25b92f8fea2f29564254027
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters

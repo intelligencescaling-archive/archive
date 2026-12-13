@@ -127,9 +127,13 @@
 - id: arsene-lupin
   name: Arsene Lupin
   series: lupin
+  aliases:
+  - Arsenio Lupin
 - id: arsene-lupin-scp-foundation
   name: Arsene Lupin
   series: scp-foundation
+  aliases:
+  - Arsenio Lupin
 - id: artosh
   name: Artosh
   series: no-game-no-life
@@ -337,6 +341,9 @@
 - id: dahlia-hawthorne
   name: Dahlia Hawthorne
   series: ace-attorney
+- id: dalek-caan
+  name: Dalek Caan
+  series: doctor-who
 - id: dalek-sec
   name: Dalek Sec
   series: doctor-who
@@ -593,6 +600,11 @@
 - id: guo-jia
   name: Guo Jia
   series: ravages-of-time
+- id: guren-saijou
+  name: Guren Saijou
+  series: jishou-f-rank
+  aliases:
+  - Saijou Guren
 - id: gus-fring
   name: Gus Fring
   series: breaking-bad-better-call-saul
@@ -768,6 +780,8 @@
 - id: jack-the-ripper
   name: Jack the Ripper
   series: record-of-ragnarok
+  aliases:
+  - JTR
 - id: jacopo-bearzatti
   name: Jacopo Bearzatti
   series: the-house-in-fata-morgana
@@ -1022,6 +1036,11 @@
 - id: kokichi-oma
   name: Kokichi Oma
   series: danganronpa
+- id: koro-sensei
+  name: Koro-sensei
+  series: assassination-classroom
+  aliases:
+  - Korosensei
 - id: kotomine-kirei
   name: Kotomine Kirei
   series: fate
@@ -1188,6 +1207,11 @@
 - id: manabu-horikita
   name: Manabu Horikita
   series: classroom-of-the-elite
+- id: manabu-yukawa
+  name: Manabu Yukawa
+  series: galileo
+  aliases:
+  - Yukawa Manabu
 - id: manfred-von-karma
   name: Manfred von Karma
   series: ace-attorney
@@ -1298,6 +1322,9 @@
 - id: mr-terrific
   name: Mr. Terrific
   series: dc-comics
+- id: mu-zixuan
+  name: Mu Zixuan
+  series: court-of-sword-treading
 - id: multi-nanairo
   name: Multi Nanairo
   series: beyblade-burst
@@ -1337,6 +1364,10 @@
 - id: nana-hiiragi
   name: Nana Hiiragi
   series: talentless-nana
+  aliases:
+  - Hiiragi Nana
+  - Hiragi Nana
+  - Nana Hiragi
 - id: nanno
   name: Nanno
   series: girl-from-nowhere
@@ -1387,6 +1418,9 @@
 - id: nobody
   name: Nobody
   series: scp-foundation
+- id: noel-stollen
+  name: Noel Stollen
+  series: the-most-notorious-talker-runs-the-world-s-greatest-clan
 - id: noelle
   name: Noelle
   series: deltarune
@@ -1402,6 +1436,9 @@
 - id: notrick-case
   name: Notrick Case
   series: staffer-case
+- id: nowak
+  name: Nowak
+  series: orb-on-the-movements-of-the-earth
 - id: oberon-vortigern
   name: Oberon Vortigern
   series: fate
@@ -1456,6 +1493,8 @@
 - id: phoenix-wright
   name: Phoenix Wright
   series: ace-attorney
+  aliases:
+  - Pheonix Wright
 - id: phosphophyllite
   name: Phosphophyllite
   series: land-of-the-lustrous
@@ -1590,6 +1629,18 @@
 - id: rover
   name: Rover
   series: wuthering-waves
+- id: rum
+  name: Rum
+  series: case-closed
+  aliases:
+  - Kanenori Wakita
+  - Wakita Kanenori
+- id: rumi-wakasa
+  name: Rumi Wakasa
+  series: case-closed
+  aliases:
+  - Wakasa Rumi
+  - Rachel Asaka
 - id: ryan-heinrich
   name: Ryan Heinrich
   series: null
@@ -1693,6 +1744,9 @@
 - id: shiro
   name: Shiro
   series: no-game-no-life
+- id: shizuka-kuze
+  name: Shizuka Kuze
+  series: takopi-s-original-sin
 - id: shockwave
   name: Shockwave
   series: transformers
@@ -1702,6 +1756,14 @@
 - id: shu-renjun
   name: Shu Renjun
   series: 18-levels-of-hell
+- id: shuichi-akai
+  name: Shuichi Akai
+  series: case-closed
+  aliases:
+  - Akai Shuichi
+  - Subaru Okiya
+  - Rye
+  - Dai Moroboshi
 - id: shuichi-saihara
   name: Shuichi Saihara
   series: danganronpa
@@ -1809,6 +1871,11 @@
   series: prison-break
   aliases:
   - Theodore Bagwell
+- id: takeshi-yoshiki
+  name: Takeshi Yoshiki
+  series: detective-yoshiki
+  aliases:
+  - Yoshiki Takeshi
 - id: takiko-uchiyama
   name: Takiko Uchiyama
   series: danganronpa
@@ -1908,6 +1975,15 @@
 - id: tomu-shirasagi
   name: Tomu Shirasagi
   series: gamble-fish
+- id: tooru-amuro
+  name: Tooru Amuro
+  series: case-closed
+  aliases:
+  - Amuro Tooru
+  - Toru Amuro
+  - Rei Furuya
+  - Furuya Rei
+  - Bourbon
 - id: toua-tokuchi
   name: Toua Tokuchi
   series: one-outs
@@ -1932,6 +2008,9 @@
 - id: tyler-durden
   name: Tyler Durden
   series: fight-club
+- id: u-n-owen
+  name: U. N. Owen
+  series: and-then-there-were-none
 - id: ukai-zero
   name: Ukai Zero
   series: gambling-emperor-legend-zero

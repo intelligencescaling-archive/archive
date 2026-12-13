@@ -1,0 +1,59 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: musical-chairs-arc-has-literally-0-plot-conveniences-liar
+category: doc
+title: Musical Chairs Arc Has Literally 0 Plot Conveniences (Liar Game)
+alt_titles:
+- Musical Chairs Arc Has 0 Plot convenience.
+- Musical Chairs Arc Has Literally 0 Plot Conveniences.
+authors:
+- name: Enough-Champion-3805
+  reddit: Enough-Champion-3805
+  id: enough-champion-3805
+  source: reddit-post
+series:
+- liar-game
+characters:
+- akiyama-shinichi
+- yokoya-norihiko
+- harimoto-takashi
+- nao-kanzaki
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1P7PC76ah083jcQWAWE7eGSaQjSuQKRywfLmAWeTWeN4
+    google_id: 1P7PC76ah083jcQWAWE7eGSaQjSuQKRywfLmAWeTWeN4
+  capture:
+    status: complete
+    date: '2026-12-13'
+    pages: 20
+    words: 9200
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 312160
+      sha256: 0984756e833e7a1aae8d43f294af39f8dcc198b28839c3ece75b3ee198ebb616
+    - format: docx
+      name: document.docx
+      bytes: 30842
+      sha256: 335c3fcfa011621798e2489b1829bc55c0336b3f1566f5ecdd445ae9f601cd0a
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yis94a/
+  note: 'Shared by u/Enough-Champion-3805 in a post on 2026-12-12: Musical Chairs Arc Has Literally 0 Plot Conveniences.'
+added: '2026-12-12'
+review:
+  status: auto
+  check:
+  - characters
