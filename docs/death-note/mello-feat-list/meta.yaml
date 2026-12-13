@@ -9,6 +9,12 @@ authors:
 - name: Kiyokouji
   id: kiyokouji
   source: doc-text
+- name: Lloyaro
+  id: lloyaro
+  source: doc-text
+- name: Zenith
+  id: zenith
+  source: doc-text
 series:
 - death-note
 characters:
@@ -53,5 +59,4 @@ found_in:
 added: '2026-11-15'
 review:
   status: auto
-  check:
-  - authors
+  check: []

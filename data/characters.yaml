@@ -928,6 +928,10 @@
 - id: kaito-kuroba
   name: Kaito Kuroba
   series: magic-kaito
+  aliases:
+  - Kaito Kid
+  - Kaitou Kid
+  - Kuroba Kaito
 - id: kaito-oc
   name: Kaito
   series: null
@@ -1036,6 +1040,9 @@
 - id: kokichi-oma
   name: Kokichi Oma
   series: danganronpa
+  aliases:
+  - Kokichi Ouma
+  - Ouma Kokichi
 - id: koro-sensei
   name: Koro-sensei
   series: assassination-classroom
