@@ -32,12 +32,12 @@ parts:
     files:
     - format: pdf
       name: document.pdf
-      bytes: 44445
-      sha256: dffe4737c84cd357de3fbd0cb5242ebdc7f817619da532654fb65281a69f322d
+      bytes: 42595
+      sha256: 4145f354ade2dd064eb6b1692230b0a5e45cc2fe0484672b90f3fcd4d022d75a
     - format: docx
       name: document.docx
-      bytes: 11044
-      sha256: 5980fe8deaa0a1e985040e7b59df932f902bae37fc61fc8a4ce58826fcc4a0b9
+      bytes: 10730
+      sha256: 416f7731e0cd7d919d2c1d05899df3cc8fbdeb1f6175990cab1580e374079c3f
     text:
       file: text.txt
       method: google-export

@@ -29,16 +29,16 @@ parts:
     status: complete
     date: '2026-12-20'
     pages: 1
-    words: 53
+    words: 52
     files:
     - format: pdf
       name: document.pdf
-      bytes: 42202
-      sha256: 7d0ab37e6e8a7ca53c4c43ef4fcba9cc89539fcbe8a3eec5ce83d755b1f8defe
+      bytes: 40326
+      sha256: 754626e5e667f8642377edab1ebe1753939e61825ce872001879056dcdbd8f9e
     - format: docx
       name: document.docx
-      bytes: 10599
-      sha256: b73b71f49e0af1501de3a59478d9c69c874730acba26bf90630e7226529ef143
+      bytes: 10308
+      sha256: 8ffd9b14387af618716243904be9563eb1ee0cb4f351a885c4c289c5dbd69215
     text:
       file: text.txt
       method: google-export

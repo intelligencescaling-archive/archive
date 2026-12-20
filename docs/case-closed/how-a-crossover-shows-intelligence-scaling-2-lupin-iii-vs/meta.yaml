@@ -25,7 +25,7 @@ parts:
     type: reddit-post
     url: https://www.reddit.com/r/IntelligenceScaling/comments/1ymzzu7/how_a_crossover_shows_intelligence_scaling_2/
   capture:
-    status: complete
+    status: partial
     date: '2026-12-20'
     words: 3055
     files:
@@ -53,9 +53,123 @@ parts:
       - 1195
       bytes: 148033
       sha256: 1e51f460ea5f39beb2d83c6130a5a6c01681d0e51666ba46ad858336638749a5
+    - format: jpg
+      name: image-4.jpg
+      media_id: k25ithb1m38i1
+      px:
+      - 2607
+      - 3228
+      bytes: 490610
+      sha256: 5c3b5e1dee13dbbc06a827584b32dbe021add93ccf512b97d9010a8a4a56cab1
+    - format: jpg
+      name: image-5.jpg
+      media_id: 3vketau7m38i1
+      px:
+      - 1208
+      - 3264
+      bytes: 207099
+      sha256: fb6d00260a1b5198e4f91e6ed23ecf15e4f2c2ac042deac51adf64480cdbb751
+    - format: jpg
+      name: image-6.jpg
+      media_id: qgtuzhbgm38i1
+      px:
+      - 2068
+      - 3264
+      bytes: 463466
+      sha256: 5f98c81e5a5ea1bae3e4a717a5e3d2f20eb53229d81aeb20fd2f437574b1c546
+    - format: jpg
+      name: image-7.jpg
+      media_id: oh91jr02n38i1
+      px:
+      - 2101
+      - 3264
+      bytes: 475006
+      sha256: afd7426b6f72d7dd16d5a86ec988ef82817a352e16f0306b69c22c213c61197f
+    - format: jpg
+      name: image-8.jpg
+      media_id: vvtftdt7n38i1
+      px:
+      - 2032
+      - 3264
+      bytes: 345035
+      sha256: f9f69ee96e3e5728dc686711773aeeb640bcaab3b578639bc95dcbf5d12072f4
+    - format: jpg
+      name: image-9.jpg
+      media_id: ulikm5ain38i1
+      px:
+      - 2069
+      - 3264
+      bytes: 373555
+      sha256: f3fdc01086a0159bd90a7af183ce18f44a6e90c16bd77464f684b3eda6dc203d
+    - format: jpg
+      name: image-10.jpg
+      media_id: 8rio3exqn38i1
+      px:
+      - 2014
+      - 3264
+      bytes: 302248
+      sha256: ae53111c27254a688d6e0945db7eb2c1d4704bcd3e470e18fc7aa6677aa34c61
+    - format: jpg
+      name: image-11.jpg
+      media_id: damlg8hxn38i1
+      px:
+      - 2031
+      - 3264
+      bytes: 326663
+      sha256: 837b086c7ff830cce2b141e1395a3f51d51e285487a5590e552e74e56ec42812
+    - format: jpg
+      name: image-12.jpg
+      media_id: honqtir4o38i1
+      px:
+      - 1958
+      - 3264
+      bytes: 314989
+      sha256: b170d099cf5086f5cb98c2247ad2a3b4d414c1e53add5d9c8e6c83c17e134f39
+    - format: jpg
+      name: image-13.jpg
+      media_id: u5ea2ti9o38i1
+      px:
+      - 2010
+      - 3264
+      bytes: 387450
+      sha256: c69d0404fbb4dc6605483d8640e847d368bbaccca67b8d9a37ca93273ca8b830
+    - format: jpg
+      name: image-14.jpg
+      media_id: vjayw9kdo38i1
+      px:
+      - 1936
+      - 3264
+      bytes: 360812
+      sha256: 5305067cacab9fbcc245bbcab158ebde2b5a6c2d79129a7d492a4e34d09a0403
+    - format: jpg
+      name: image-15.jpg
+      media_id: sm186zhho38i1
+      px:
+      - 2910
+      - 3264
+      bytes: 454928
+      sha256: 0963b1ed75c166e8a4529a71aa1425ac1537786be2e14c0d760c66361713f55a
+    - format: jpg
+      name: image-16.jpg
+      media_id: 8nhg6x9lo38i1
+      px:
+      - 2910
+      - 3264
+      bytes: 321902
+      sha256: b4251b12bd2499cf72096e67f7a0b36acc056e9f53f9a58b3c48d5288a363979
+    - format: jpg
+      name: image-17.jpg
+      media_id: iq3tcomuo38i1
+      px:
+      - 2006
+      - 3264
+      bytes: 329812
+      sha256: 9de1cccb906bb685c5ef6fcd76e57c4be650df27994f546c5a93d47951a51569
     text:
       file: text.txt
       method: reddit-text
+    missing:
+      inline-images: 5 inline image(s) no longer online
 found_in: []
 added: '2026-12-20'
 review:

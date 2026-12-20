@@ -26,7 +26,143 @@ parts:
     status: partial
     date: '2026-12-20'
     words: 1858
-    files: []
+    files:
+    - format: jpg
+      name: image-3.jpg
+      media_id: so447dda8f7i1
+      px:
+      - 2340
+      - 1080
+      bytes: 149446
+      sha256: fdbdef187cf18abb05bbf2150365ee23c0884a7833c3b20b463b9eccc0080d7f
+    - format: jpg
+      name: image-4.jpg
+      media_id: tcjkybda8f7i1
+      px:
+      - 2340
+      - 1080
+      bytes: 147740
+      sha256: 756af439ff8d96d42b161ae5e74e8078a964f04b4a8b2840381797fcaf19b72c
+    - format: jpg
+      name: image-5.jpg
+      media_id: aaabv9da8f7i1
+      px:
+      - 2340
+      - 1080
+      bytes: 160152
+      sha256: d7e0395a0e387f63cc76b59c34c20f15a23bf0423a6c25b4d6984b39ac26373e
+    - format: jpg
+      name: image-6.jpg
+      media_id: rvlnedda8f7i1
+      px:
+      - 2340
+      - 1080
+      bytes: 163331
+      sha256: 0af0eaaac3a02e831239ec800453568fcda1c3cfc27dadc41b014ea91c13f3a6
+    - format: png
+      name: image-7.png
+      media_id: 2ik9t4hh8f7i1
+      px:
+      - 1798
+      - 1080
+      bytes: 753769
+      sha256: c91136238263de36706b4414c801539633853a5571131d09dcca338f58f3e706
+    - format: png
+      name: image-8.png
+      media_id: k7pt9uqt8f7i1
+      px:
+      - 916
+      - 422
+      bytes: 223056
+      sha256: 9111b0866a6a8c0ee65554e265db3ac59748c054d100428504639b6391fd358e
+    - format: jpg
+      name: image-9.jpg
+      media_id: 2q98ia789f7i1
+      px:
+      - 1804
+      - 1080
+      bytes: 95469
+      sha256: 1eb502e6133e60552f5355d84d6695f088a9f8715d2f620dd198e50e2a2580fe
+    - format: jpg
+      name: image-10.jpg
+      media_id: 6pgr6hkp9f7i1
+      px:
+      - 932
+      - 926
+      bytes: 75586
+      sha256: a117450c08f8b16e15fbffbc568e4d8c72e5f06621759e93f908a685aab23599
+    - format: jpg
+      name: image-11.jpg
+      media_id: u4s64p7gaf7i1
+      px:
+      - 1884
+      - 1080
+      bytes: 154026
+      sha256: 1825a36cea3f4bc76069a44299d36e8159ce99dcbf94e4964d54cf2008b3dc76
+    - format: jpg
+      name: image-12.jpg
+      media_id: ehh43itsaf7i1
+      px:
+      - 1889
+      - 1080
+      bytes: 128967
+      sha256: 0973b0d3db5279c103affd76ae3ff855dbe4e5a14b7d11f7af2467b91e8da9d4
+    - format: jpg
+      name: image-13.jpg
+      media_id: yd8a1okmhf7i1
+      px:
+      - 1807
+      - 1080
+      bytes: 113043
+      sha256: 2c480bf7355548bfa9a2397913168b09d9488926eeca1e7f22ca53c3a6040fb6
+    - format: jpg
+      name: image-14.jpg
+      media_id: 56wlxnkmhf7i1
+      px:
+      - 1757
+      - 1080
+      bytes: 111762
+      sha256: 789cac27812bdc8ea18e2338134663883d12bf691eff6b507780e15f27d09149
+    - format: jpg
+      name: image-15.jpg
+      media_id: pwyggpkmhf7i1
+      px:
+      - 1814
+      - 1080
+      bytes: 120680
+      sha256: 69e2ed7d2bc6fb281b4ebaf445008f732f6e5866383c66c444118fad64fafedb
+    - format: jpg
+      name: image-16.jpg
+      media_id: unpyf7hxbf7i1
+      px:
+      - 1807
+      - 1080
+      bytes: 113544
+      sha256: 6ad107fbafc8812884c43cfb472482e36f79e0d17db3e9d5ae089da0189b4319
+    - format: jpg
+      name: image-17.jpg
+      media_id: tq9bo6ajcf7i1
+      px:
+      - 1825
+      - 1080
+      bytes: 74856
+      sha256: b76ecaf1090fe5cd04b050f9976abe56123c1bc1c79200a36171b09c55df8ec7
+    - format: jpg
+      name: image-18.jpg
+      media_id: hv2yapr8ef7i1
+      px:
+      - 1873
+      - 1080
+      bytes: 76293
+      sha256: af085fbfed24e998c9ba23a97abda854463b13160844a0742a641c0c4460ff0c
+    - format: jpg
+      name: image-19.jpg
+      media_id: o4p60sfhef7i1
+      px:
+      - 1776
+      - 1080
+      bytes: 104374
+      sha256: 1800894bc175cf08170ba75cf7df9aeda2801f36e2833f43d9bddd3e3997df94
     text:
       file: text.txt
       method: reddit-text
