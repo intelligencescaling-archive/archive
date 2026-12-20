@@ -529,13 +529,13 @@ parts:
     google_id: 1EY2wgVPTjC2RZSThpmeeH0PRw7EXVs-L
   capture:
     status: complete
-    date: '2026-11-22'
+    date: '2026-12-20'
     words: 3635
     files:
     - format: docx
       name: THSE CHAPTER 5.0.docx
-      bytes: 151451
-      sha256: fb9150540756842efd7118ecce929689dcda448db0ff3a38a71e170f3b589c8a
+      bytes: 151716
+      sha256: df1ed03dea7baaa99e90f29e0066a78fed8626355a41bea6b863497b58df9d10
     text:
       file: text-22.txt
       method: docx-extract

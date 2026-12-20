@@ -1,0 +1,61 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: yuuichi-katagiri-games-one-through-three-tomodachi-game
+category: doc
+title: 'Yuuichi Katagiri: Games One Through Three (Tomodachi Game)'
+alt_titles:
+- First three games of Tomodachi game doc
+- Yuuchi's latest docs (lots of buffs, lots of new feats uncovered, clears lots of misconceptions and more…)
+authors:
+- name: Morreti_Amon
+  id: morreti-amon
+  source: doc-text
+shared_by:
+- name: christange_45
+  reddit: christange_45
+  id: christange-45
+  source: reddit-post
+series:
+- tomodachi-game
+characters:
+- yuuichi-katagiri
+tags:
+- feats
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=16i8pxZfW7bxqrxaUe0tKAj-1dbUgr1Ad3RGrz--ZXYc
+    google_id: 16i8pxZfW7bxqrxaUe0tKAj-1dbUgr1Ad3RGrz--ZXYc
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 28
+    words: 11415
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 416854
+      sha256: a8ece7258fc2e3a367c7bad9db2ba19141b017430aa2ac288dd4d64052a6331b
+    - format: docx
+      name: document.docx
+      bytes: 40760
+      sha256: 52ec99e6717a87ca75ec1280a7009c243dd904706be6da5103bb28514b7e6609
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ylq3km/
+  note: 'Shared by u/christange_45 in a post on 2026-12-15: Yuuchi''s latest docs (lots of buffs, lots of new feats uncovered, clears lots of misconceptions and '
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

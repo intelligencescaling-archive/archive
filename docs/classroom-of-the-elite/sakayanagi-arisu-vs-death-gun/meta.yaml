@@ -1,0 +1,53 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: sakayanagi-arisu-vs-death-gun
+category: doc
+title: Sakayanagi Arisu vs Death Gun
+alt_titles:
+- Sakayanagi Arisu vs. Death Gun
+authors:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: submission
+series:
+- classroom-of-the-elite
+- sword-art-online
+characters:
+- death-gun
+- arisu-sakayanagi
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1XwxgG8ESxlfUGgtiHAjIzoTagkmukuD681GUlnDpOhA
+    google_id: 1XwxgG8ESxlfUGgtiHAjIzoTagkmukuD681GUlnDpOhA
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 1
+    words: 56
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 41999
+      sha256: 697ce12dc73f0402a4cb7d7c84e6083179286dcc3320ba818591a29958974f2c
+    - format: docx
+      name: document.docx
+      bytes: 10632
+      sha256: 19129e9cbb8f4451f7c453c3e4d9e14d5aeb019e3fae84df574686c6169c949c
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

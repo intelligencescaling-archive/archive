@@ -1,0 +1,57 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: lucas-stark-five-boroughs-killer-doc-dexter
+category: doc
+title: 'Lucas Stark: Five Boroughs Killer Doc (Dexter)'
+alt_titles:
+- FBKS Five Boroughs Strategy
+- Five borough killer document early version
+authors:
+- name: United_Sleep_6357
+  reddit: United_Sleep_6357
+  id: united-sleep-6357
+  source: reddit-post
+series:
+- dexter
+characters:
+- lucas-stark
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1a03zJWdpvv7mSHe92cq9hFNP1ghLf6wRsKLJwNYyiys
+    google_id: 1a03zJWdpvv7mSHe92cq9hFNP1ghLf6wRsKLJwNYyiys
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 11
+    words: 4609
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 330168
+      sha256: 53430a2793a3af117fd395089db8922ad7c51bd405b9c534cdca85beecc2cccb
+    - format: docx
+      name: document.docx
+      bytes: 193729
+      sha256: 25bb3a8248174019e893403f4a613de2a8a05d5e0838be1861469b204e9afd21
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ylf00i/
+  note: 'Shared by u/United_Sleep_6357 in a post on 2026-12-15: Five borough killer document early version'
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

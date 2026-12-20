@@ -1,0 +1,64 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: how-a-crossover-shows-intelligence-scaling-2-lupin-iii-vs
+category: doc
+title: 'How a Crossover Shows Intelligence Scaling 2: Lupin III vs Detective Conan: The Special (Case Closed)'
+alt_titles:
+- 'How a Crossover Shows Intelligence Scaling 2 (Lupin III VS Detective Conan: THE SPECIAL)'
+authors:
+- name: Damper-Norson
+  reddit: Damper-Norson
+  id: damper-norson
+  source: reddit-post
+series:
+- case-closed
+characters:
+- conan-edogawa
+- lupin-iii
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ymzzu7/how_a_crossover_shows_intelligence_scaling_2/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 3055
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: prnt84g9p38i1
+      px:
+      - 1000
+      - 1500
+      bytes: 211538
+      sha256: 78ae2895ca5f32aad0204d1e35ad487c94244ebf1691929642314af1742b53ec
+    - format: jpg
+      name: image-2.jpg
+      media_id: clc3g2g9p38i1
+      px:
+      - 600
+      - 848
+      bytes: 106034
+      sha256: db8bc86db4dfa2d718bb3397228d66366ff3a7ffdb69f5755216563d22fd7bdf
+    - format: jpg
+      name: image-3.jpg
+      media_id: 2sp9t3g9p38i1
+      px:
+      - 2172
+      - 1195
+      bytes: 148033
+      sha256: 1e51f460ea5f39beb2d83c6130a5a6c01681d0e51666ba46ad858336638749a5
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

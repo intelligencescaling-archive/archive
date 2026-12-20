@@ -1,0 +1,46 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: tan-mo-s-marshall-family-massacre-scheme-quadruple-split-ch
+category: doc
+title: Tan Mo's Marshall Family Massacre Scheme (Quadruple Split ch. 300-565)
+alt_titles:
+- Tan Mo scheme (Marshall family massacre) - Quadruple split (300-565)
+authors:
+- name: Key_Arrival118
+  reddit: Key_Arrival118
+  id: key-arrival118
+  source: reddit-post
+series:
+- quadruple-split
+characters:
+- tan-mo
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ykh1ij/tan_mo_scheme_marshall_family_massacre_quadruple/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 3149
+    files:
+    - format: png
+      name: image-1.png
+      media_id: hrxwhf6r6h7i1
+      px:
+      - 1252
+      - 698
+      bytes: 45429
+      sha256: 966264e850642c4013bc806d1511557c6e14dfbb56cf1feafc75520bf1236f3b
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: what-ryuen-did-in-the-first-special-exam-classroom-of-the
+category: doc
+title: What Ryuen Did in the First Special Exam (Classroom of the Elite)
+alt_titles:
+- What ryuen did in first special exam, explanation
+authors:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series:
+- classroom-of-the-elite
+characters:
+- ryuen-kakeru
+- kiyotaka-ayanokoji
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yjydbj/what_ryuen_did_in_first_special_exam_explanation/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 1246
+    files:
+    - format: png
+      name: image-1.png
+      media_id: dnch28qsoc7i1
+      bytes: 448456
+      sha256: 6668a4818afa5af15c32ffe33183e970206b679ccbdd7dada220545544bdbe1b
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

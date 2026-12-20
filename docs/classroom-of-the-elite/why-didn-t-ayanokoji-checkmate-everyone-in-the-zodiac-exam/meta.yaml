@@ -1,0 +1,43 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: why-didn-t-ayanokoji-checkmate-everyone-in-the-zodiac-exam
+category: doc
+title: Why Didn't Ayanokoji Checkmate Everyone in the Zodiac Exam? (Classroom of the Elite)
+alt_titles:
+- Why didn't kiyotaka checkmate everyone during zodiac exam? explained
+authors:
+- name: Similar_Incident8433
+  reddit: Similar_Incident8433
+  id: similar-incident8433
+  source: reddit-post
+series:
+- classroom-of-the-elite
+characters:
+- kiyotaka-ayanokoji
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yjyef5/why_didnt_kiyotaka_checkmate_everyone_during/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 1287
+    files:
+    - format: png
+      name: image-1.png
+      media_id: cbf7a2q4pc7i1
+      bytes: 361569
+      sha256: f42d9c335f4afa706216412ad53b8ba559780528030e792e2b1c911be9a5ce1d
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

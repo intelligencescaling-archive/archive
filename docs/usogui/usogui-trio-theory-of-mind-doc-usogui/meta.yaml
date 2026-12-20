@@ -1,0 +1,59 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: usogui-trio-theory-of-mind-doc-usogui
+category: doc
+title: 'Usogui Trio: Theory of Mind Doc (Usogui)'
+alt_titles:
+- Usogui Trio Theory Of Mind Document
+- Usogui Trio Theory of Mind Doc
+authors:
+- name: RedDeathSwayOverAll
+  reddit: RedDeathSwayOverAll
+  id: reddeathswayoverall
+  source: reddit-post
+series:
+- usogui
+characters:
+- baku-madarame
+- kiruma-souichi
+- vincent-lalo
+tags:
+- analysis
+- feats
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1ZRzVfpRQust3hbmUaEVAUePQcIBc7xxmS2NZ0cp6U7g
+    google_id: 1ZRzVfpRQust3hbmUaEVAUePQcIBc7xxmS2NZ0cp6U7g
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 42
+    words: 20707
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 1777480
+      sha256: 88a1a0273616a4a7729520fd727013b518449fb15946ec58bddbc0dcb6fb5c63
+    - format: docx
+      name: document.docx
+      bytes: 1845485
+      sha256: ab06d2844c032fd9695e7b26af7f3d50809d164cac44ce4750c3267775554d0f
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ykqx5n/
+  note: 'Shared by u/RedDeathSwayOverAll in a post on 2026-12-14: Usogui Trio Theory of Mind Doc'
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

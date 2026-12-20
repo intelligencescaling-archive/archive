@@ -927,6 +927,12 @@
   name: Pyramid Game
   origin_language: ko
   origin_medium: webtoon
+- id: quadruple-split
+  name: Quadruple Split
+  aliases:
+  - 四重分裂
+  origin_language: zh
+  origin_medium: web-novel
 - id: raging-loop
   name: Raging Loop
   origin_language: ja
@@ -1106,6 +1112,12 @@
   name: Star Wars
   origin_language: en
   origin_medium: film
+- id: sword-art-online
+  name: Sword Art Online
+  aliases:
+  - SAO
+  origin_language: ja
+  origin_medium: light-novel
 - id: takopi-s-original-sin
   name: Takopi's Original Sin
   aliases:

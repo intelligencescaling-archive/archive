@@ -1,0 +1,57 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: 100m-yen-contraband-akiyama-vs-kimura-kei
+category: doc
+title: '[100m yen-] contraband Akiyama vs Kimura Kei'
+alt_titles:
+- '[100m yen-] contraband Akiyama vs Kimura Kei • u/IncidentIll7680'
+- '[100m yen-] contraband Akiyama vs Kimura'
+authors:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: reddit-post
+series:
+- liar-game
+characters:
+- akiyama-shinichi
+- kimura-kei
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=140Ylaq-itTe1G88Dwtqb73KmETUuT5OUWKxZm5G8EOA
+    google_id: 140Ylaq-itTe1G88Dwtqb73KmETUuT5OUWKxZm5G8EOA
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 1
+    words: 53
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 42202
+      sha256: 7d0ab37e6e8a7ca53c4c43ef4fcba9cc89539fcbe8a3eec5ce83d755b1f8defe
+    - format: docx
+      name: document.docx
+      bytes: 10599
+      sha256: b73b71f49e0af1501de3a59478d9c69c874730acba26bf90630e7226529ef143
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yk5hyz/
+  note: 'Shared by u/IncidentIll7680 in a post on 2026-12-13: [100m yen-] contraband Akiyama vs Kimura'
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

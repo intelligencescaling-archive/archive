@@ -30,13 +30,13 @@ parts:
     google_id: 1LVfqKN_3UPzFd8WtHPrZN_8BFgbRNr9K
   capture:
     status: complete
-    date: '2026-12-13'
-    words: 84301
+    date: '2026-12-20'
+    words: 84237
     files:
     - format: docx
       name: Death Note- God of The new World.docx
-      bytes: 989010
-      sha256: fd7a553aa106a30793c3f65dc9cc3b525b5980764a82aabc8ce97c8652dae2b6
+      bytes: 988666
+      sha256: 50076210bb1aaa96a75b1f9fe873ebd422f9011a696e3309c12e3f0ada614de2
     text:
       file: text.txt
       method: docx-extract

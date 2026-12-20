@@ -1,0 +1,44 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: ego-extreme-is-not-a-hax-it-should-be-valid-in-normal
+category: doc
+title: 'Ego Extreme Is Not a Hax: It Should Be Valid in Normal Scaling (18 Levels of Hell)'
+alt_titles:
+- '[18 LoH Post] No, Ego Extreme is not a hax, It should be valid in Normal Scaling'
+authors:
+- name: Simply_Amazing_1610
+  reddit: Simply_Amazing_1610
+  id: simply-amazing-1610
+  source: reddit-post
+series:
+- 18-levels-of-hell
+characters:
+- chen-ran
+tags:
+- debunk
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ykx2zm/18_loh_post_no_ego_extreme_is_not_a_hax_it_should/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 1129
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: qxwhz7k23l7i1
+      bytes: 84987
+      sha256: 2b843e6afa8479c2d66cfd9b498726b6d1e2ab0d3fecc32d6f83d517cbc636f8
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

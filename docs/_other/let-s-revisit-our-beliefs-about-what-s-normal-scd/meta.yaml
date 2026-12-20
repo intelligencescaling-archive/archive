@@ -1,0 +1,76 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: let-s-revisit-our-beliefs-about-what-s-normal-scd
+category: doc
+title: Let's Revisit Our Beliefs About What's Normal (SCD Methodology)
+alt_titles:
+- Let’s revisit our beliefs about what’s normal?
+authors:
+- name: Relevant_Bed_3767
+  reddit: Relevant_Bed_3767
+  id: relevant-bed-3767
+  source: reddit-post
+series: []
+characters: []
+tags:
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1ykoykq/lets_revisit_our_beliefs_about_whats_normal/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 676
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: 3iz6jxwmhj7i1
+      px:
+      - 1200
+      - 1180
+      bytes: 151325
+      sha256: a569d33973607e342b1d734b3509ac16ff81fdfae6d7482d5abe6ab61a175a29
+    - format: jpg
+      name: image-2.jpg
+      media_id: eop4suymhj7i1
+      px:
+      - 1200
+      - 2052
+      bytes: 159481
+      sha256: cce423f626769fa51f0635f886d8b83b9fecbaefd52589dab3fef44b8c7e4767
+    - format: jpg
+      name: image-3.jpg
+      media_id: b9645xwmhj7i1
+      px:
+      - 720
+      - 1280
+      bytes: 79908
+      sha256: da012cae4c0b18ae245dd2861b5d9a6141c2eb65ee0c85462b95ad187c130034
+    - format: jpg
+      name: image-4.jpg
+      media_id: 6bea2xwmhj7i1
+      px:
+      - 1200
+      - 1622
+      bytes: 141982
+      sha256: 719ec07f61c6dc49a35b19afa44d6015518c8ba57e79ba1549322651cfd96590
+    - format: jpg
+      name: image-5.jpg
+      media_id: srgjrywmhj7i1
+      px:
+      - 735
+      - 1095
+      bytes: 85773
+      sha256: 7bfe1dddb72fa56eefdace5c6b7940d65e8f45cf10e10498a9ec2b817945e874
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

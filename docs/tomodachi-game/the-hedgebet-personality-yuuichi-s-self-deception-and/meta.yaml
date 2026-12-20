@@ -1,0 +1,59 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: the-hedgebet-personality-yuuichi-s-self-deception-and
+category: doc
+title: 'The Hedgebet Personality: Yuuichi''s Self-Deception and Instinctive Planning (Tomodachi Game)'
+alt_titles:
+- Yuuchi's latest docs (lots of buffs, lots of new feats uncovered, clears lots of misconceptions and more…)
+authors:
+- name: Morreti_Amon
+  id: morreti-amon
+  source: doc-text
+shared_by:
+- name: christange_45
+  reddit: christange_45
+  id: christange-45
+  source: reddit-post
+series:
+- tomodachi-game
+characters:
+- yuuichi-katagiri
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=19fSZF0rouSy6DfKSg88B28o9AKQkbsL3oc9srmXpwvg
+    google_id: 19fSZF0rouSy6DfKSg88B28o9AKQkbsL3oc9srmXpwvg
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 50
+    words: 13761
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 551796
+      sha256: a9381f1fb8cb7a3a6fd89b41a4758bda147b2dd4c213e5deb9aca7932b75b79b
+    - format: docx
+      name: document.docx
+      bytes: 51122
+      sha256: ce2cb0632adba22545ad5cf6c4ebb8e25f554cda3441bb4cc4d377a8e04bcd77
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ylq3km/
+  note: 'Shared by u/christange_45 in a post on 2026-12-15: Yuuchi''s latest docs (lots of buffs, lots of new feats uncovered, clears lots of misconceptions and '
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

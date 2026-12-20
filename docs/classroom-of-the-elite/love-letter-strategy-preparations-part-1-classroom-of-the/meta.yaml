@@ -2,9 +2,10 @@
 schema_version: 1
 id: love-letter-strategy-preparations-part-1-classroom-of-the
 category: doc
-title: 'Love Letter Strategy: Preparations, Part 1 (Classroom of the Elite)'
+title: 'Love Letter Strategy: Preparations and Final Execution (Classroom of the Elite)'
 alt_titles:
 - 'Love letter strategy: preparations part 1'
+- 'Love letter strategy: preparation part 2 and final execution'
 authors:
 - name: Crafty_Collar_1076
   reddit: Crafty_Collar_1076
@@ -15,12 +16,14 @@ series:
 characters:
 - kiyotaka-ayanokoji
 - nagumo-miyabi
+- ryuen-kakeru
 tags:
 - analysis
 language: en
 completion: unknown
 parts:
-- source:
+- title: Preparations, Part 1
+  source:
     type: reddit-post
     url: https://www.reddit.com/r/IntelligenceScaling/comments/1xvvv52/love_letter_strategy_preparations_part_1/
   capture:
@@ -29,7 +32,43 @@ parts:
     words: 1884
     files: []
     text:
-      file: text.txt
+      file: text-1.txt
+      method: reddit-text
+- title: Preparations, Part 2, and Final Execution
+  source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yn2faf/love_letter_strategy_preparation_part_2_and_final/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 1249
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: iham74o2e48i1
+      px:
+      - 735
+      - 560
+      bytes: 94894
+      sha256: 1fba8986ac5fe92f03000794a54215cd83f84557ac6a7fdc181407208f1d34a6
+    - format: jpg
+      name: image-2.jpg
+      media_id: vdenaxt2e48i1
+      px:
+      - 735
+      - 588
+      bytes: 53259
+      sha256: 36bd40fbe620aa02fb2ea528187a37431b1fd873cd61394d1e890455efd357ce
+    - format: jpg
+      name: image-3.jpg
+      media_id: uawvrr03e48i1
+      px:
+      - 736
+      - 1053
+      bytes: 127310
+      sha256: f6a1c363fb64d0063b022faf5207bf6b0eb6400116c6979591e821d0f3cf49f2
+    text:
+      file: text-2.txt
       method: reddit-text
 found_in: []
 added: '2026-11-22'

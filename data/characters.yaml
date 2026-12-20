@@ -367,6 +367,11 @@
 - id: deadpool
   name: Deadpool
   series: marvel
+- id: death-gun
+  name: Death Gun
+  series: sword-art-online
+  aliases:
+  - Sterben
 - id: delta-akane
   name: Delta Akane
   series: beyblade-burst
@@ -474,6 +479,8 @@
 - id: fang-yuan
   name: Fang Yuan
   series: reverend-insanity
+  aliases:
+  - Fangyuan
 - id: fang-zheng
   name: Fang Zheng
   series: reverend-insanity
@@ -625,6 +632,11 @@
 - id: han-islat
   name: Han Islat
   series: pick-me-up-infinite-gacha
+- id: hanano-okazaki
+  name: Hanano Okazaki
+  series: danganronpa
+  aliases:
+  - Okazaki Hanano
 - id: hank-schrader
   name: Hank Schrader
   series: breaking-bad-better-call-saul
@@ -1160,6 +1172,13 @@
 - id: lotso
   name: Lotso
   series: toy-story
+- id: lucas-stark
+  name: Lucas Stark
+  series: dexter
+  aliases:
+  - Five Boroughs Killer
+  - Five Borough Killer
+  - FBK
 - id: lucifer
   name: Lucifer
   series: paradise-lost
@@ -1864,6 +1883,9 @@
 - id: suteguma-satoru
   name: Suteguma Satoru
   series: usogui
+  aliases:
+  - Sutegama Satoru
+  - Satoru Sutegama
 - id: suzuki-tagosaku
   name: Suzuki Tagosaku
   series: bakudan
@@ -1893,6 +1915,11 @@
   name: Talleyrand
   series: history
   real: true
+- id: tan-mo
+  name: Tan Mo
+  series: quadruple-split
+  aliases:
+  - Mo Tan
 - id: tanya-von-degurechaff
   name: Tanya von Degurechaff
   series: the-saga-of-tanya-the-evil
@@ -2076,6 +2103,9 @@
 - id: william-james-moriarty
   name: William James Moriarty
   series: moriarty-the-patriot
+  aliases:
+  - ويليام جيمس مورياتي
+  - ويليام جيمس موريارتي
 - id: winston-payne
   name: Winston Payne
   series: ace-attorney

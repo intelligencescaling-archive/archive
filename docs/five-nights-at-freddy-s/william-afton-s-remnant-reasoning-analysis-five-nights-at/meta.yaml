@@ -1,0 +1,38 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: william-afton-s-remnant-reasoning-analysis-five-nights-at
+category: doc
+title: William Afton's Remnant Reasoning Analysis (Five Nights at Freddy's)
+alt_titles:
+- William Afton’s Remnant Reasoning Analysis
+authors:
+- name: ConfidentFee5609
+  reddit: ConfidentFee5609
+  id: confidentfee5609
+  source: reddit-post
+series:
+- five-nights-at-freddy-s
+characters:
+- william-afton
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yjmxb8/william_aftons_remnant_reasoning_analysis/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 752
+    files: []
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,57 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: hanano-okazaki-s-scd-feats-danganronpa-tetro-danganronpa
+category: doc
+title: 'Hanano Okazaki''s SCD Feats (Danganronpa: Tetro Danganronpa PINK)'
+alt_titles:
+- Hanano Okazaki Feats Compilation
+- Hanano Okazaki's SCD Feats
+authors:
+- name: TheNoo
+  reddit: Due_Ad8334
+  id: due-ad8334
+  source: doc-text
+series:
+- danganronpa
+characters:
+- hanano-okazaki
+tags:
+- feats
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=188CkwDV1ORhRB9f_uZGD2rSXgcT74G4ub9c2ShtUmE8
+    google_id: 188CkwDV1ORhRB9f_uZGD2rSXgcT74G4ub9c2ShtUmE8
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 17
+    words: 2641
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 11717741
+      sha256: 1286b6e59b78cf6cd12a1e6d53d9870d65d412fe3e0b9420b0c20b00aa9df0a4
+    - format: docx
+      name: document.docx
+      bytes: 10508869
+      sha256: 2eef5c1bda9a291eceb5c8f96c023084d61ce0fae39778463273ff8ff7e316a5
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1yk5zvc/
+  note: 'Shared by u/Due_Ad8334 in a post on 2026-12-13: Hanano Okazaki''s SCD Feats'
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

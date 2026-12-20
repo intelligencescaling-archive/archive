@@ -1,0 +1,41 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: why-does-no-diff-exist-scd-methodology
+category: doc
+title: Why Does No Diff Exist? (SCD Methodology)
+alt_titles:
+- Why does No Diff exist?(Real answer)
+authors:
+- name: Ancient-End2474
+  reddit: Ancient-End2474
+  id: ancient-end2474
+  source: reddit-post
+series: []
+characters: []
+tags:
+- discussion
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yl8ac2/why_does_no_diff_existreal_answer/
+  capture:
+    status: complete
+    date: '2026-12-20'
+    words: 540
+    files:
+    - format: jpg
+      name: image-1.jpg
+      media_id: ombnova4qn7i1
+      bytes: 11860
+      sha256: 1c83c459b04da9d0b53bbeb247f49432834ecf847d938459dba1762c6f9c3cdd
+    text:
+      file: text.txt
+      method: reddit-text
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

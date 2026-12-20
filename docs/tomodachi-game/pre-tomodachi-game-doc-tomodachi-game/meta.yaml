@@ -1,0 +1,61 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: pre-tomodachi-game-doc-tomodachi-game
+category: doc
+title: Pre-Tomodachi Game Doc (Tomodachi Game)
+alt_titles:
+- Pre-Tomodachi game feats doc.
+- Yuuchi's latest docs (lots of buffs, lots of new feats uncovered, clears lots of misconceptions and more…)
+authors:
+- name: Morreti_Amon
+  id: morreti-amon
+  source: doc-text
+shared_by:
+- name: christange_45
+  reddit: christange_45
+  id: christange-45
+  source: reddit-post
+series:
+- tomodachi-game
+characters:
+- yuuichi-katagiri
+tags:
+- feats
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=19UO4Jp566VN29WFGclUfWv57Ox_cvM_4SBxC-H9KukU
+    google_id: 19UO4Jp566VN29WFGclUfWv57Ox_cvM_4SBxC-H9KukU
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 37
+    words: 13618
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 503388
+      sha256: dfda5a80bfd2d55a21c354a8e11c031a18aea33f0ffbe7af7f49b7e84642b64d
+    - format: docx
+      name: document.docx
+      bytes: 45975
+      sha256: 2c3fe75211ba66fea09ce66b26ac2cdcfcad80f402884d18c7671bbb22910e9a
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+links:
+- type: reddit-post
+  url: https://www.reddit.com/comments/1ylq3km/
+  note: 'Shared by u/christange_45 in a post on 2026-12-15: Yuuchi''s latest docs (lots of buffs, lots of new feats uncovered, clears lots of misconceptions and '
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

@@ -1,0 +1,51 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: downsizing-contraband-yokoya-vs-kaiji
+category: doc
+title: '[downsizing-] contraband Yokoya vs Kaiji'
+authors:
+- name: IncidentIll7680
+  reddit: IncidentIll7680
+  id: incidentill7680
+  source: submission
+series:
+- liar-game
+- kaiji
+characters:
+- yokoya-norihiko
+- kaiji-itou
+tags:
+- matchup
+language: en
+completion: unknown
+parts:
+- source:
+    type: google-doc
+    url: https://drive.google.com/open?id=1uj0w43295NrAX4Swq1E7c8WyuiisW9QyHqWhFMtEtfk
+    google_id: 1uj0w43295NrAX4Swq1E7c8WyuiisW9QyHqWhFMtEtfk
+  capture:
+    status: complete
+    date: '2026-12-20'
+    pages: 1
+    words: 51
+    files:
+    - format: pdf
+      name: document.pdf
+      bytes: 40550
+      sha256: 3d42cf127c9bb87ff000a7b64b5a9fff6b6d83110f99f2016f8e006012851150
+    - format: docx
+      name: document.docx
+      bytes: 10553
+      sha256: ec697d2e2599f334fbfeb18e6795c84fff5e3f088bbc55da13cea0c2f1dcbafc
+    text:
+      file: text.txt
+      method: google-export
+    blocks:
+      file: blocks.json
+      v: 1
+found_in: []
+added: '2026-12-20'
+review:
+  status: auto
+  check:
+  - characters

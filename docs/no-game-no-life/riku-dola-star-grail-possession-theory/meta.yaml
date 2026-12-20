@@ -4,6 +4,7 @@ id: riku-dola-star-grail-possession-theory
 category: doc
 title: Riku Dola (Star-Grail Possession Theory)
 alt_titles:
+- Riku Dola (Star-Grail Possession Fanfic)
 - Riku Dola [Star-Grail Possession Theory]
 authors:
 - name: Allied_Rgt
@@ -25,18 +26,18 @@ parts:
     google_id: 1wGvZpZXH7Tk8Ad6hr1bVDfaiPO-HvEVa5oKtxBQHKTM
   capture:
     status: complete
-    date: '2026-11-22'
-    pages: 11
-    words: 1135
+    date: '2026-12-20'
+    pages: 10
+    words: 1139
     files:
     - format: pdf
       name: document.pdf
-      bytes: 5673936
-      sha256: 5332aa631bf94358d74e162b953b261570cfca288c0eb0c77d7ff21e7b2f0198
+      bytes: 5673922
+      sha256: 621c99c6bdb79918e6a6a5d67a751b73e66de226557ca345f4d58299771cde56
     - format: docx
       name: document.docx
-      bytes: 5967575
-      sha256: 0a41adbdfee78884a2d33f773c90d84ccb618a228270ce6f26b4dc4bfb5c36de
+      bytes: 6836165
+      sha256: f85a8a4c9a93556881608e65f280dcf3bbda4403da6d24182f6388a9805e8732
     text:
       file: text.txt
       method: google-export

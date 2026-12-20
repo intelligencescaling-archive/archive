@@ -10,6 +10,9 @@ authors:
 - name: Ace7116
   id: ace7116
   source: doc-text
+- name: DAX PMFT
+  id: dax-pmft
+  source: doc-text
 series:
 - death-note
 characters:
@@ -27,18 +30,18 @@ parts:
     google_id: 1e7Jy2fTgLD180VUpYo8gviXFS7BuJq13Np7Sg_tCiAw
   capture:
     status: complete
-    date: '2026-11-15'
-    pages: 79
-    words: 26488
+    date: '2026-12-20'
+    pages: 77
+    words: 27108
     files:
     - format: pdf
       name: document.pdf
-      bytes: 1893141
-      sha256: 2659bf197123abdc036b88ac882905e44eeaa5d4efc23dcc1d1877c3d46951cb
+      bytes: 1953127
+      sha256: a326863bd6aee7929a80f65029356344a1c615389f0b3f31821c5ddc5be02845
     - format: docx
       name: document.docx
-      bytes: 1490641
-      sha256: 0e513ea51e0dd267806350cf170d03f8c41ee207f7ea5383401f061716ad77ed
+      bytes: 1495168
+      sha256: 6e2b4a9c39b98b3ccbf452700415460eebe5f4948e8a06074243da620742cd06
     text:
       file: text.txt
       method: google-export

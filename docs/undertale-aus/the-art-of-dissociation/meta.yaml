@@ -25,18 +25,18 @@ parts:
     google_id: 1Jv9bC1U_r-1DfyjNUJi8vOLtEnQh-SHrQExHBcFlByQ
   capture:
     status: complete
-    date: '2026-11-15'
-    pages: 105
-    words: 13499
+    date: '2026-12-20'
+    pages: 106
+    words: 13498
     files:
     - format: pdf
       name: document.pdf
-      bytes: 4871791
-      sha256: 1c3ce170a750c04da5bb568d51df3469533e1f39cdafa38c42431dbf49276aa8
+      bytes: 5048850
+      sha256: 8d02e8ec5555927d361a64e88c803ed9943a1ac8676316a405c6f86b71463cb3
     - format: docx
       name: document.docx
-      bytes: 6053675
-      sha256: 7b3385cd3025e7b27be0d35973ec411d590358e2093fbefccf43c397caa71362
+      bytes: 6803242
+      sha256: 28365a7123f87c88456e699b81f054c1f47c1bb96697e83d6a7ffddafd4bd13f
     text:
       file: text.txt
       method: google-export

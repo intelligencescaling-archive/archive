@@ -4,7 +4,7 @@ id: tokuchi-toua-vs-yokoya-norihiko
 category: doc
 title: Tokuchi Toua vs Yokoya Norihiko
 alt_titles:
-- Tokuchi Toua vs Yokoya Norihiko • u/IncidentIll7680
+- EOM Tokuchi vs EOM Yokoya • u/IncidentIll7680
 - EOM Tokuchi vs EOM Yokoya
 authors:
 - name: IncidentIll7680
@@ -28,18 +28,18 @@ parts:
     google_id: 1qFVFDL7_XQX8HynYiICNuccN0tJ2vRAHuViOofu3-00
   capture:
     status: complete
-    date: '2026-12-01'
+    date: '2026-12-20'
     pages: 1
-    words: 47
+    words: 49
     files:
     - format: pdf
       name: document.pdf
-      bytes: 39465
-      sha256: 1c279ced331b104b6244c0e2c3ba96491bebf7696cfec1d7f1948ff509d5e37e
+      bytes: 41512
+      sha256: 69b742b822ab893572065de37ffd540ef5ac5ea3b8e5f1ec3cf9e321d50ae550
     - format: docx
       name: document.docx
-      bytes: 10496
-      sha256: 55507e26b9efaebeb986877358041cbff20c9c3b4a274103d17ea5cabb57d1d5
+      bytes: 10671
+      sha256: d202d8ab84a157c0d8a168c63e53b6eaa335283ff1371b83bc95e090525ca6f4
     text:
       file: text.txt
       method: google-export
