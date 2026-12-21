@@ -1,12 +1,12 @@
 Senses - K
 Sensory - K
-Inference - K(>=)
+Inference - >=<
 Foresight - A
 Misdirection - A(>=)
 Bluffing - K(>=)
 Deception - A(>=)
 Strategy - A(>=)
-Planning - K
+Planning - K(>=)
 Trap Evasion - A(>=)
 Tactics - K
 Adaptability - K(>=)
@@ -14,7 +14,10 @@ Formulation Speed - A
 Versatility - K
 Higher Strengths - A(>=)
 Countering - >=<
-[100m yen-] contraband Akiyama ext diff(-) KK
+[100m yen-] contraband Akiyama v high-ext diff([?]+) KK
 MISCELLANEOUS: downsizing_cpi’s caption.
 both are heavily underrated especially Kimura
-eom_tokuchi_vs_eom_yokoya
+ayanokouji_vs_downsizing_contraband_yokoya
+akiyama_vs_baku
+contraband_akiyama_massive_upscale_uncovered
+https://intelscaling.com/characters/kimura-kei/
