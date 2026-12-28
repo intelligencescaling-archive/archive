@@ -1,0 +1,41 @@
+# Auto-filled from the community libraries and the doc text. Fields in review.check are guesses.
+schema_version: 1
+id: beyond-the-beef-the-courier-and-the-white-glove-society
+category: doc
+title: 'Beyond the Beef: The Courier and the White Glove Society (Fallout: New Vegas)'
+alt_titles:
+- Beyond the beef
+authors:
+- name: ifeel_invincible
+  reddit: ifeel_invincible
+  id: ifeel-invincible
+  source: reddit-post
+series:
+- fallout-new-vegas
+characters:
+- mortimer
+- the-courier
+tags:
+- analysis
+language: en
+completion: unknown
+parts:
+- source:
+    type: reddit-post
+    url: https://www.reddit.com/r/IntelligenceScaling/comments/1yjf9fk/beyond_the_beef/
+  capture:
+    status: partial
+    date: '2026-12-28'
+    words: 1516
+    files: []
+    text:
+      file: text.txt
+      method: reddit-text
+    missing:
+      image-1: not captured
+found_in: []
+added: '2026-12-27'
+review:
+  status: auto
+  check:
+  - characters
