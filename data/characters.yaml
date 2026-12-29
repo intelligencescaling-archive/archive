@@ -13,10 +13,6 @@
   series: counter-side
   aliases:
   - Supreme Administrator
-- id: adolf-hitler
-  name: Adolf Hitler
-  series: history
-  real: true
 - id: agent-47
   name: Agent 47
   series: hitman
